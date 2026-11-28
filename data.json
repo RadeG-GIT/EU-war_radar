@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T07:31:06.580358+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-11-28T16:42:46.391116+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
@@ -34,12 +34,12 @@
           "link": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine"
         },
         {
-          "title": "Russia kills four people and injures eight in Donetsk Oblast",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065080/"
+          "title": "Russian attack on Kyiv kills woman, injures child and damages office building and kindergarten",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065135/"
         },
         {
-          "title": "Austrian far-right leader proposes deporting Syrians and Afghans to Ukraine in exchange for aid",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065079/"
+          "title": "Zelenskyy wants Crimean Bridge completely destroyed, new strikes being prepared – The Telegraph",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065119/"
         }
       ]
     },
@@ -66,17 +66,12 @@
     {
       "id": "austria",
       "name": "Rakousko",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Austrian far-right leader proposes deporting Syrians and Afghans to Ukraine in exchange for aid",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065079/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "belgium",
@@ -151,17 +146,12 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 8,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
       "score_change": -3,
-      "headlines": [
-        {
-          "title": "Colombia’s president arrives at scene of supermarket hostage siege in tourist city",
-          "link": "https://www.theguardian.com/world/2026/nov/24/cartagena-colombia-hostages-supermarket"
-        }
-      ]
+      "headlines": []
     },
     {
       "id": "germany",
@@ -169,8 +159,8 @@
       "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju and Javokhir Sindarov play to 38-move draw – as it happened",
@@ -211,15 +201,15 @@
     {
       "id": "italy",
       "name": "Italie",
-      "score": 13,
+      "score": 17,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "up",
+      "score_change": 4,
       "headlines": [
         {
-          "title": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
-          "link": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss"
+          "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+          "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
         }
       ]
     },
@@ -296,17 +286,12 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 24,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Romania calls on NATO to help repel Russian hybrid attacks",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/27/8065029/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "slovakia",
@@ -314,8 +299,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -331,17 +316,12 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 14,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 5,
-      "headlines": [
-        {
-          "title": "At least eight found dead on migrant boat off Spain’s Canary Islands",
-          "link": "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands?traffic_source=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -11,
+      "headlines": []
     },
     {
       "id": "sweden",
@@ -355,20 +335,11 @@
     }
   ],
   "radiation": {
-    "score": 11,
+    "score": 5,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
-    "headlines": [
-      {
-        "title": "One person killed and five injured in Russian attacks on Zaporizhzhia Oblast",
-        "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065074/"
-      },
-      {
-        "title": "Woman and abandoned animals she cared for evacuated from Balabyne in Zaporizhzhia Oblast",
-        "link": "https://www.pravda.com.ua/eng/news/2026/11/27/8065039/"
-      }
-    ]
+    "trend": "down",
+    "score_change": -6,
+    "headlines": []
   }
 }
