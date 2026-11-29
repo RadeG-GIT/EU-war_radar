@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:05:12.171879+00:00",
+  "generated_at": "2026-11-29T13:03:47.176411+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-          "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+          "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
         },
         {
-          "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-          "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
+          "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+          "link": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss"
         },
         {
-          "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-          "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss"
+          "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+          "link": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes"
         },
         {
-          "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
-          "link": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine"
+          "title": "Ukrainian forces strike three fuel tankers in Russia's Bryansk Oblast – General Staff",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065205/"
         },
         {
-          "title": "Russian attack on Kyiv kills woman, injures child and damages office building and kindergarten",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065135/"
+          "title": "Russia has launched over 1,960 drones, 1,600 aerial bombs and 8 missiles in one week – Zelenskyy",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065189/"
         }
       ]
     },
@@ -86,17 +86,12 @@
     {
       "id": "bulgaria",
       "name": "Bulharsko",
-      "score": 14,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
-      "headlines": [
-        {
-          "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
-          "link": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "croatia",
@@ -131,15 +126,15 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 28,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 13,
+      "score": 24,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -4,
       "headlines": [
         {
-          "title": "European countries honour victims of 1932-1933 Holodomor in Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065133/"
+          "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+          "link": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes"
         }
       ]
     },
@@ -166,12 +161,17 @@
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 5,
+      "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 15,
+      "headlines": [
+        {
+          "title": "Germany fears war could spread to Baltic Sea following Ukrainian attacks on Russian vessels – Der Spiegel",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065187/"
+        }
+      ]
     },
     {
       "id": "greece",
@@ -209,39 +209,29 @@
       "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "latvia",
       "name": "Lotyssko",
-      "score": 28,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 13,
-      "headlines": [
-        {
-          "title": "European countries honour victims of 1932-1933 Holodomor in Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065133/"
-        }
-      ]
+      "score": 15,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -13,
+      "headlines": []
     },
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 28,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 13,
-      "headlines": [
-        {
-          "title": "European countries honour victims of 1932-1933 Holodomor in Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/28/8065133/"
-        }
-      ]
+      "score": 15,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -13,
+      "headlines": []
     },
     {
       "id": "luxembourg",
@@ -266,12 +256,17 @@
     {
       "id": "netherlands",
       "name": "Nizozemsko",
-      "score": 3,
+      "score": 16,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 13,
+      "headlines": [
+        {
+          "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+          "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+        }
+      ]
     },
     {
       "id": "poland",
@@ -336,21 +331,34 @@
     {
       "id": "sweden",
       "name": "Svedsko",
-      "score": 8,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Sweden's Saab receives radar systems order from Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065164/"
+        }
+      ]
     }
   ],
   "radiation": {
-    "score": 8,
+    "score": 14,
     "level": "nizke",
     "color": "#4C8C6B",
     "trend": "up",
-    "score_change": 3,
+    "score_change": 6,
     "headlines": [
+      {
+        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+        "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
+      },
+      {
+        "title": "Russia strikes Zaporizhzhia with guided aerial bombs: woman killed, child rescued from rubble",
+        "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065171/"
+      },
       {
         "title": "Favority na stavební práce v Dukovanech jsou podle KHNP dvě firmy",
         "link": "https://ct24.ceskatelevize.cz/clanek/domaci/favority-na-stavebni-prace-v-dukovanech-jsou-podle-khnp-dve-firmy-380041"
