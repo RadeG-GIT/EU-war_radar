@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:03:47.176411+00:00",
+  "generated_at": "2026-11-29T22:34:06.549271+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-          "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
+          "title": "Ukraine brought down or jammed 77% of Russian jet-powered Shaheds this week – General Staff",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065226/"
         },
         {
-          "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
-          "link": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss"
+          "title": "Zelenskyy on Kostiantynivka: \"We must do everything possible to continue destroying the occupiers\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065220/"
         },
         {
-          "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-          "link": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes"
+          "title": "Zelenskyy orders officials to contact Kyiv's partners over unfulfilled air defence pledges",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065218/"
+        },
+        {
+          "title": "Ukrainian intelligence strikes Russian explosives component maker with long-range drones",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065207/"
         },
         {
           "title": "Ukrainian forces strike three fuel tankers in Russia's Bryansk Oblast – General Staff",
           "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065205/"
-        },
-        {
-          "title": "Russia has launched over 1,960 drones, 1,600 aerial bombs and 8 missiles in one week – Zelenskyy",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065189/"
         }
       ]
     },
@@ -89,8 +89,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -126,15 +126,15 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 24,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -4,
+      "score_change": -6,
       "headlines": [
         {
-          "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-          "link": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes"
+          "title": "Estonian PM: \"How can you get tired of war sitting inside a heated room?\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065214/"
         }
       ]
     },
@@ -164,8 +164,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 15,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Germany fears war could spread to Baltic Sea following Ukrainian attacks on Russian vessels – Der Spiegel",
@@ -206,12 +206,17 @@
     {
       "id": "italy",
       "name": "Italie",
-      "score": 4,
+      "score": 7,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Putin dál blouzní o svaté válce proti Západu. A tu nesmí prohrát",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-putin-dal-blouzni-o-svate-valce-proti-zapadu-a-tu-nesmi-prohrat-321682"
+        }
+      ]
     },
     {
       "id": "latvia",
@@ -219,8 +224,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -229,8 +234,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -259,8 +264,8 @@
       "score": 16,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
@@ -331,34 +336,21 @@
     {
       "id": "sweden",
       "name": "Svedsko",
-      "score": 11,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Sweden's Saab receives radar systems order from Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065164/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     }
   ],
   "radiation": {
-    "score": 14,
+    "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 6,
+    "trend": "down",
+    "score_change": -6,
     "headlines": [
-      {
-        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-        "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss"
-      },
-      {
-        "title": "Russia strikes Zaporizhzhia with guided aerial bombs: woman killed, child rescued from rubble",
-        "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065171/"
-      },
       {
         "title": "Favority na stavební práce v Dukovanech jsou podle KHNP dvě firmy",
         "link": "https://ct24.ceskatelevize.cz/clanek/domaci/favority-na-stavebni-prace-v-dukovanech-jsou-podle-khnp-dve-firmy-380041"
