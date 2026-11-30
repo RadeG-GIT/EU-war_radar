@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T07:08:21.796399+00:00",
-  "overall_score": 11,
+  "generated_at": "2026-11-30T20:57:45.863036+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
@@ -8,12 +8,12 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
-          "title": "Česko podkopává vlastní obranu. Rusko chce zatím otestovat NATO",
-          "link": "https://www.seznamzpravy.cz/clanek/domaci-cesko-podkopava-vlastni-obranu-rusko-chce-zatim-otestovat-nato-321792"
+          "title": "Česko poslalo přihlášku do druhého kola programu SAFE s projekty za 56,5 miliard korun",
+          "link": "https://www.seznamzpravy.cz/clanek/domaci-politika-cesko-poslalo-prihlasku-do-druheho-kola-programu-safe-s-projekty-za-565-miliard-korun-321896"
         }
       ]
     },
@@ -27,24 +27,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russia attacks Ukraine with nearly 140 drones: air defences down 104, hits recorded",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065282/"
+          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+          "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
         },
         {
-          "title": "Kremlin hopes for trilateral talks on Ukraine by end of year",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065281/"
+          "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+          "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russia loses 2,878 soldiers and 36 artillery systems over past day",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065277/"
+          "title": "Ukrainian negotiator says Europeans and Russians will hold video call ahead of Abu Dhabi peace talks",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065415/"
         },
         {
-          "title": "Ukraine brought down or jammed 77% of Russian jet-powered Shaheds this week – General Staff",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065226/"
+          "title": "Kyiv rejects Iranian claims that Ukraine was involved in Kuwait attack",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065408/"
         },
         {
-          "title": "Zelenskyy on Kostiantynivka: \"We must do everything possible to continue destroying the occupiers\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/29/8065220/"
+          "title": "Italy and Germany warn Ukraine against \"expanding war\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065382/"
         }
       ]
     },
@@ -131,12 +131,29 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 15,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "score": 27,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 12,
+      "headlines": [
+        {
+          "title": "Estonia prepares to close Russian border crossings, deepening rift",
+          "link": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
+        },
+        {
+          "title": "Ukrainian foreign minister urges European countries to follow Estonia's example and take decisive action against Russia",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065405/"
+        },
+        {
+          "title": "ONLINE: Estonsko uzavřelo nejméně na půl roku hraniční přechody s Ruskem. Země spojují jen vlaky",
+          "link": "https://www.irozhlas.cz/zpravy-svet/online-estonsko-uzavrelo-nejmene-na-pul-roku-hranicni-prechody-s-ruskem-zeme_2611301916_dci"
+        },
+        {
+          "title": "Estonsko uzavřelo hraniční přechody s Ruskem",
+          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-estonsko-uzavrelo-hranicni-prechody-s-ruskem-40611319"
+        }
+      ]
     },
     {
       "id": "finland",
@@ -151,22 +168,36 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 5,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+          "link": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 5,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -15,
-      "headlines": []
+      "trend": "up",
+      "score_change": 6,
+      "headlines": [
+        {
+          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+          "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+        },
+        {
+          "title": "Italy and Germany warn Ukraine against \"expanding war\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065382/"
+        }
+      ]
     },
     {
       "id": "greece",
@@ -191,22 +222,36 @@
     {
       "id": "ireland",
       "name": "Irsko",
-      "score": 2,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
+          "link": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "italy",
       "name": "Italie",
-      "score": 4,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 6,
+      "headlines": [
+        {
+          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+          "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+        },
+        {
+          "title": "Italy and Germany warn Ukraine against \"expanding war\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065382/"
+        }
+      ]
     },
     {
       "id": "latvia",
@@ -258,8 +303,8 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-          "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+          "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+          "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
         }
       ]
     },
@@ -316,12 +361,17 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Zelenskyy expects Spain's new government to continue defence cooperation with Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065350/"
+        }
+      ]
     },
     {
       "id": "sweden",
@@ -335,20 +385,11 @@
     }
   ],
   "radiation": {
-    "score": 11,
+    "score": 5,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 3,
-    "headlines": [
-      {
-        "title": "Russian forces strike Zaporizhzhia, injuring several people, including two children",
-        "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065269/"
-      },
-      {
-        "title": "Favority na stavební práce v Dukovanech jsou podle KHNP dvě firmy",
-        "link": "https://ct24.ceskatelevize.cz/clanek/domaci/favority-na-stavebni-prace-v-dukovanech-jsou-podle-khnp-dve-firmy-380041"
-      }
-    ]
+    "trend": "down",
+    "score_change": -6,
+    "headlines": []
   }
 }
