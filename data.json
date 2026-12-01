@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-11-30T20:57:45.863036+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-01T15:05:02.478816+00:00",
+  "overall_score": 18,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Česko poslalo přihlášku do druhého kola programu SAFE s projekty za 56,5 miliard korun",
-          "link": "https://www.seznamzpravy.cz/clanek/domaci-politika-cesko-poslalo-prihlasku-do-druheho-kola-programu-safe-s-projekty-za-565-miliard-korun-321896"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -27,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-          "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+          "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+          "link": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss"
         },
         {
-          "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-          "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss"
+          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
         },
         {
-          "title": "Ukrainian negotiator says Europeans and Russians will hold video call ahead of Abu Dhabi peace talks",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065415/"
+          "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+          "link": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
         },
         {
-          "title": "Kyiv rejects Iranian claims that Ukraine was involved in Kuwait attack",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065408/"
+          "title": "Power and water outages hit Kyiv, 11 hospitals running on generators",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/01/8065521/"
         },
         {
-          "title": "Italy and Germany warn Ukraine against \"expanding war\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065382/"
+          "title": "Jet-powered drones attack Kyiv in daytime, hitting kindergarten and infrastructure facility",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/01/8065517/"
         }
       ]
     },
@@ -81,12 +76,17 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 3,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 11,
+      "headlines": [
+        {
+          "title": "NATO chief: There is no consensus on shooting down Russian missiles over Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/01/8065499/"
+        }
+      ]
     },
     {
       "id": "bulgaria",
@@ -131,27 +131,27 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 27,
-      "level": "mirne",
-      "color": "#C98A3B",
+      "score": 100,
+      "level": "kriticke",
+      "color": "#9C3B37",
       "trend": "up",
-      "score_change": 12,
+      "score_change": 73,
       "headlines": [
         {
-          "title": "Estonia prepares to close Russian border crossings, deepening rift",
-          "link": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
+          "title": "Why is Estonia closing all border crossings with Russia?",
+          "link": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss"
         },
         {
-          "title": "Ukrainian foreign minister urges European countries to follow Estonia's example and take decisive action against Russia",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065405/"
+          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
         },
         {
-          "title": "ONLINE: Estonsko uzavřelo nejméně na půl roku hraniční přechody s Ruskem. Země spojují jen vlaky",
-          "link": "https://www.irozhlas.cz/zpravy-svet/online-estonsko-uzavrelo-nejmene-na-pul-roku-hranicni-prechody-s-ruskem-zeme_2611301916_dci"
+          "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+          "link": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
         },
         {
-          "title": "Estonsko uzavřelo hraniční přechody s Ruskem",
-          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-estonsko-uzavrelo-hranicni-prechody-s-ruskem-40611319"
+          "title": "Kazlauskas: Panují obavy, že ekonomické dopady uzavření hranic na Narvu budou velké",
+          "link": "https://www.irozhlas.cz/zpravy-svet/kazlauskas-panuji-obavy-ze-ekonomicke-dopady-uzavreni-hranic-na-narvu-budou_2612011332_dci"
         }
       ]
     },
@@ -168,34 +168,34 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 14,
-      "level": "nizke",
-      "color": "#4C8C6B",
+      "score": 56,
+      "level": "zvysene",
+      "color": "#C98A3B",
       "trend": "up",
-      "score_change": 9,
+      "score_change": 42,
       "headlines": [
         {
-          "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-          "link": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss"
+          "title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+          "link": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss"
+        },
+        {
+          "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+          "link": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
         }
       ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 11,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 6,
+      "trend": "down",
+      "score_change": -3,
       "headlines": [
         {
-          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-          "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
-        },
-        {
-          "title": "Italy and Germany warn Ukraine against \"expanding war\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065382/"
+          "title": "Steinmeier: Německo setrvá v české muniční iniciativě",
+          "link": "https://www.novinky.cz/clanek/domaci-steinmeier-nemecko-setrva-v-ceske-municni-iniciative-40611479"
         }
       ]
     },
@@ -222,34 +222,25 @@
     {
       "id": "ireland",
       "name": "Irsko",
-      "score": 5,
+      "score": 2,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
-          "link": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "italy",
       "name": "Italie",
-      "score": 10,
+      "score": 19,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 6,
+      "score_change": 9,
       "headlines": [
         {
-          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-          "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
-        },
-        {
-          "title": "Italy and Germany warn Ukraine against \"expanding war\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065382/"
+          "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+          "link": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
         }
       ]
     },
@@ -311,12 +302,21 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 48,
+      "level": "zvysene",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 28,
+      "headlines": [
+        {
+          "title": "NATO chief: There is no consensus on shooting down Russian missiles over Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/01/8065499/"
+        },
+        {
+          "title": "Poland suspends operations at two airports due to Russian missile attack on Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/01/8065473/"
+        }
+      ]
     },
     {
       "id": "portugal",
@@ -361,15 +361,15 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 6,
+      "score": 16,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 3,
+      "score_change": 10,
       "headlines": [
         {
-          "title": "Zelenskyy expects Spain's new government to continue defence cooperation with Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065350/"
+          "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
+          "link": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss"
         }
       ]
     },
@@ -388,8 +388,8 @@
     "score": 5,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -6,
+    "trend": "same",
+    "score_change": 0,
     "headlines": []
   }
 }
