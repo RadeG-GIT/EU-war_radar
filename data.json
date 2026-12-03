@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T13:40:37.179862+00:00",
-  "overall_score": 24,
+  "generated_at": "2026-12-03T17:56:56.305904+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Rubio warns of growing Russia-Ukraine war spillover threats",
-          "link": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats?traffic_source=rss"
+          "title": "Four killed in Russian attack on Kyiv shopping centre",
+          "link": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss"
         },
         {
-          "title": "At least six killed in Russian strike on Ukraine’s Kharkiv",
-          "link": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-          "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+          "link": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
           "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-          "link": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin"
         }
       ]
     },
@@ -76,27 +76,15 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 100,
-      "level": "kriticke",
-      "color": "#9C3B37",
-      "trend": "up",
-      "score_change": 86,
+      "score": 6,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -94,
       "headlines": [
         {
-          "title": "Russia’s war against Ukraine could spread across the globe, US warns",
-          "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
-        },
-        {
-          "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-          "link": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
-        },
-        {
-          "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
-          "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
-        },
-        {
-          "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
-          "link": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates"
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -146,60 +134,47 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -85,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 13,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Finland backs downing Russian drones over Ukraine but wants to avoid becoming party to war",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065671/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 100,
-      "level": "kriticke",
-      "color": "#9C3B37",
-      "trend": "up",
-      "score_change": 44,
+      "score": 14,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -86,
       "headlines": [
         {
-          "title": "Russia’s war against Ukraine could spread across the globe, US warns",
-          "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
-        },
-        {
-          "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-          "link": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
-        },
-        {
-          "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
-          "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+          "title": "Syrian ex-general accused over chemical weapons use held in France",
+          "link": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan"
         }
       ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 67,
-      "level": "zvysene",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 59,
+      "score": 8,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -59,
       "headlines": [
         {
-          "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
-          "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+          "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
         }
       ]
     },
@@ -239,32 +214,19 @@
       "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -15,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "latvia",
       "name": "Lotyssko",
-      "score": 100,
-      "level": "kriticke",
-      "color": "#9C3B37",
-      "trend": "up",
-      "score_change": 85,
-      "headlines": [
-        {
-          "title": "Russia’s war against Ukraine could spread across the globe, US warns",
-          "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
-        },
-        {
-          "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-          "link": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
-        },
-        {
-          "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
-          "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
-        }
-      ]
+      "score": 15,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -85,
+      "headlines": []
     },
     {
       "id": "lithuania",
@@ -302,38 +264,22 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 100,
-      "level": "kriticke",
-      "color": "#9C3B37",
-      "trend": "up",
-      "score_change": 52,
+      "score": 41,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "down",
+      "score_change": -59,
       "headlines": [
         {
-          "title": "Russia’s war against Ukraine could spread across the globe, US warns",
-          "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
-        },
-        {
-          "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-          "link": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
-        },
-        {
-          "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
-          "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
-        },
-        {
-          "title": "Finland backs downing Russian drones over Ukraine but wants to avoid becoming party to war",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065671/"
-        },
-        {
-          "title": "Rubio backs Poland's right to down Russian missiles over Ukraine if coordinated with Kyiv",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/02/8065657/"
+          "title": "Kremlin threatens Poland with \"symmetrical measures\" if it shoots down Russian missiles over Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/03/8065863/"
         }
       ]
     },
@@ -380,12 +326,17 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "sweden",
