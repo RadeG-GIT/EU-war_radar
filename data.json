@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:09:34.522661+00:00",
+  "generated_at": "2026-12-04T20:30:28.423561+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
+          "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+          "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
+        },
+        {
           "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
           "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Rubio warns Ukraine war risks spreading into other countries",
-          "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+          "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+          "link": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
         },
         {
-          "title": "UK foreign secretary says Russia’s claims over ‘fake phone call’ are ‘ridiculous nonsense’ – Europe live",
-          "link": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+          "title": "Explosions heard in Kyiv: Russia launches ballistic missile attack, damage reported in Dniprovskyi district",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066136/"
         },
         {
-          "title": "Kyiv declares day of mourning",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066022/"
-        },
-        {
-          "title": "Russia attacks Ukraine with over 70 drones, hits recorded at 12 locations",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066011/"
+          "title": "Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/"
         }
       ]
     },
@@ -66,27 +66,27 @@
     {
       "id": "austria",
       "name": "Rakousko",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Rakousko kvůli válce prodlouží povinnou vojenskou službu",
+          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-rakousko-kvuli-valce-prodlouzi-povinnou-vojenskou-sluzbu-40612160"
+        }
+      ]
     },
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Rubio warns Ukraine war risks spreading into other countries",
-          "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "bulgaria",
@@ -131,78 +131,55 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 24,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
-      "headlines": [
-        {
-          "title": "Estonia threatens to close Baltic Sea to Russia if it attacks NATO",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066016/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 19,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
-      "headlines": [
-        {
-          "title": "Estonia threatens to close Baltic Sea to Russia if it attacks NATO",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066016/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 20,
+      "score": 16,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 6,
+      "trend": "down",
+      "score_change": -4,
       "headlines": [
         {
-          "title": "UK foreign secretary says Russia’s claims over ‘fake phone call’ are ‘ridiculous nonsense’ – Europe live",
-          "link": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+          "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+          "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
         },
         {
-          "title": "Syrian ex-general accused over chemical weapons use held in France",
-          "link": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan"
+          "title": "France and UK officially deny Moscow's claims regarding Kaliningrad \"conversation\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066126/"
         },
         {
-          "title": "Trump's envoys discuss end to war in Ukraine with UK, France and Germany",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8065994/"
+          "title": "V Paříži jednali zástupci 40 zemí o boji proti ruské stínové flotile. Moskva je využívá k obcházení sankcí",
+          "link": "https://www.irozhlas.cz/zpravy-svet/v-parizi-jednali-zastupci-40-zemi-o-boji-proti-ruske-stinove-flotile-moskva-je_2612042009_vsn"
         }
       ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 22,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 14,
-      "headlines": [
-        {
-          "title": "Trump's envoys discuss end to war in Ukraine with UK, France and Germany",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8065994/"
-        },
-        {
-          "title": "Germany to urgently supply Ukraine with additional IRIS-T missiles from Bundeswehr stocks",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/03/8065922/"
-        },
-        {
-          "title": "Německo pošle Ukrajině další rakety pro systém Iris-T, uvedlo jeho ministerstvo",
-          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-nemecko-posle-ukrajine-dalsi-rakety-pro-system-iris-t-uvedlo-jeho-ministerstvo-322169"
-        }
-      ]
+      "trend": "down",
+      "score_change": -17,
+      "headlines": []
     },
     {
       "id": "greece",
@@ -257,17 +234,12 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 22,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 7,
-      "headlines": [
-        {
-          "title": "Lithuania suspends deployment of additional troops to border with Russia's Kaliningrad Oblast",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066030/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -7,
+      "headlines": []
     },
     {
       "id": "luxembourg",
@@ -302,15 +274,19 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 23,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -18,
+      "score": 44,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 21,
       "headlines": [
         {
-          "title": "Polsko chce mít největší pozemní armádu na světě. Počet vojáků zdvojnásobí",
-          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-polsko-chce-mit-nejvetsi-pozemni-armadu-na-svete-pocet-vojaku-zdvojnasobi-40612003"
+          "title": "Trump says it's up to Poland whether to shoot down Russian missiles over Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066090/"
+        },
+        {
+          "title": "Polsko potřetí v týdnu zachytilo nad Baltským mořem ruský průzkumný letoun",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-polsko-potreti-v-tydnu-zachytilo-nad-baltskym-morem-rusky-pruzkumny-letoun-322241"
         }
       ]
     },
@@ -360,8 +336,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -376,26 +352,30 @@
     }
   ],
   "radiation": {
-    "score": 23,
+    "score": 20,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 18,
+    "trend": "down",
+    "score_change": -3,
     "headlines": [
       {
-        "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-        "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+        "title": "Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/"
       },
       {
-        "title": "Ukrainian paratroopers liberate 37 settlements on Oleksandrivka front during Operation Kyt",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066029/"
+        "title": "Pokud by došlo k uvolnění radioaktivity, monitorovací síť by to zachytila, říká expert o nehodě v Rusku",
+        "link": "https://www.irozhlas.cz/zpravy-svet/pokud-doslo-k-uvolneni-radioaktivity-monitorovaci-sit-zachytila-rika-expert-o_2612042030_bod"
       },
       {
-        "title": "Úřad pro jadernou bezpečnost: Aktuální údaje nebezpečí pro obyvatele ČR nenaznačují",
-        "link": "https://www.novinky.cz/clanek/domaci-urad-pro-jadernou-bezpecnost-aktualni-udaje-nebezpeci-pro-obyvatele-cr-nenaznacuji-40612044"
+        "title": "Rusko hlásí vážnou nehodu v jaderném středisku. Na místě je pět mrtvých",
+        "link": "https://www.seznamzpravy.cz/clanek/zahranicni-ve-stredisku-kde-rusko-vyrabi-jaderne-zbrane-doslo-k-vaznemu-incidentu-322188"
       },
       {
-        "title": "Rusko tvrdí, že při incidentu v jaderném středisku v Sarově zemřelo pět lidí",
+        "title": "Co když Rusko lže? Expert vysvětluje, jak se ověřuje incident v Sarově",
+        "link": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-co-kdyz-rusko-lze-expert-vysvetluje-jak-se-overuje-incident-v-sarove-322224"
+      },
+      {
+        "title": "Rusko tvrdí, že v Sarově vybuchla nálož v nejaderném provozu střediska",
         "link": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-jaderne-stredisko-v-sarove-tvrdi-ze-v-nem-doslo-k-vaznemu-incidentu-380199"
       }
     ]
