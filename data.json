@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:56:56.305904+00:00",
+  "generated_at": "2026-12-04T10:09:34.522661+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -22,10 +22,6 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Four killed in Russian attack on Kyiv shopping centre",
-          "link": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss"
-        },
-        {
           "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
           "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
         },
@@ -34,12 +30,16 @@
           "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-          "link": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss"
+          "title": "UK foreign secretary says Russia’s claims over ‘fake phone call’ are ‘ridiculous nonsense’ – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
         },
         {
-          "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-          "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
+          "title": "Kyiv declares day of mourning",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066022/"
+        },
+        {
+          "title": "Russia attacks Ukraine with over 70 drones, hits recorded at 12 locations",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066011/"
         }
       ]
     },
@@ -79,8 +79,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -94,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Rubio warns Ukraine war risks spreading into other countries",
@@ -131,50 +131,76 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 15,
+      "score": 24,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Estonia threatens to close Baltic Sea to Russia if it attacks NATO",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066016/"
+        }
+      ]
     },
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 10,
+      "score": 19,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Estonia threatens to close Baltic Sea to Russia if it attacks NATO",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066016/"
+        }
+      ]
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 14,
+      "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -86,
+      "trend": "up",
+      "score_change": 6,
       "headlines": [
+        {
+          "title": "UK foreign secretary says Russia’s claims over ‘fake phone call’ are ‘ridiculous nonsense’ – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+        },
         {
           "title": "Syrian ex-general accused over chemical weapons use held in France",
           "link": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan"
+        },
+        {
+          "title": "Trump's envoys discuss end to war in Ukraine with UK, France and Germany",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8065994/"
         }
       ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 8,
+      "score": 22,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -59,
+      "trend": "up",
+      "score_change": 14,
       "headlines": [
         {
-          "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+          "title": "Trump's envoys discuss end to war in Ukraine with UK, France and Germany",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8065994/"
+        },
+        {
+          "title": "Germany to urgently supply Ukraine with additional IRIS-T missiles from Bundeswehr stocks",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/03/8065922/"
+        },
+        {
+          "title": "Německo pošle Ukrajině další rakety pro systém Iris-T, uvedlo jeho ministerstvo",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-nemecko-posle-ukrajine-dalsi-rakety-pro-system-iris-t-uvedlo-jeho-ministerstvo-322169"
         }
       ]
     },
@@ -224,19 +250,24 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -85,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 15,
+      "score": 22,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 7,
+      "headlines": [
+        {
+          "title": "Lithuania suspends deployment of additional troops to border with Russia's Kaliningrad Oblast",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066030/"
+        }
+      ]
     },
     {
       "id": "luxembourg",
@@ -271,15 +302,15 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 41,
-      "level": "mirne",
-      "color": "#C98A3B",
+      "score": 23,
+      "level": "nizke",
+      "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -59,
+      "score_change": -18,
       "headlines": [
         {
-          "title": "Kremlin threatens Poland with \"symmetrical measures\" if it shoots down Russian missiles over Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/03/8065863/"
+          "title": "Polsko chce mít největší pozemní armádu na světě. Počet vojáků zdvojnásobí",
+          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-polsko-chce-mit-nejvetsi-pozemni-armadu-na-svete-pocet-vojaku-zdvojnasobi-40612003"
         }
       ]
     },
@@ -326,17 +357,12 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "sweden",
@@ -350,11 +376,28 @@
     }
   ],
   "radiation": {
-    "score": 5,
+    "score": 23,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
-    "headlines": []
+    "trend": "up",
+    "score_change": 18,
+    "headlines": [
+      {
+        "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+        "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+      },
+      {
+        "title": "Ukrainian paratroopers liberate 37 settlements on Oleksandrivka front during Operation Kyt",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066029/"
+      },
+      {
+        "title": "Úřad pro jadernou bezpečnost: Aktuální údaje nebezpečí pro obyvatele ČR nenaznačují",
+        "link": "https://www.novinky.cz/clanek/domaci-urad-pro-jadernou-bezpecnost-aktualni-udaje-nebezpeci-pro-obyvatele-cr-nenaznacuji-40612044"
+      },
+      {
+        "title": "Rusko tvrdí, že při incidentu v jaderném středisku v Sarově zemřelo pět lidí",
+        "link": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-jaderne-stredisko-v-sarove-tvrdi-ze-v-nem-doslo-k-vaznemu-incidentu-380199"
+      }
+    ]
   }
 }
