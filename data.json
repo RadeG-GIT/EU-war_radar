@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T20:30:28.423561+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-05T06:49:21.537084+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
-          "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
-        },
-        {
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+          "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+          "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
         },
         {
           "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
           "link": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
         },
         {
-          "title": "Explosions heard in Kyiv: Russia launches ballistic missile attack, damage reported in Dniprovskyi district",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066136/"
+          "title": "Russians attack Zakarpattia Oblast with drones",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066156/"
         },
         {
-          "title": "Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/"
+          "title": "Russia loses 2,667 soldiers and 38 artillery systems over past day",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066152/"
+        },
+        {
+          "title": "Russian strike on Kyiv damages building, leaves people injured",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066149/"
         }
       ]
     },
@@ -66,17 +66,12 @@
     {
       "id": "austria",
       "name": "Rakousko",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Rakousko kvůli válce prodlouží povinnou vojenskou službu",
-          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-rakousko-kvuli-valce-prodlouzi-povinnou-vojenskou-sluzbu-40612160"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "belgium",
@@ -84,8 +79,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -134,8 +129,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -144,30 +139,22 @@
       "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 16,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -4,
+      "score_change": -8,
       "headlines": [
-        {
-          "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
-          "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
-        },
         {
           "title": "France and UK officially deny Moscow's claims regarding Kaliningrad \"conversation\"",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066126/"
-        },
-        {
-          "title": "V Paříži jednali zástupci 40 zemí o boji proti ruské stínové flotile. Moskva je využívá k obcházení sankcí",
-          "link": "https://www.irozhlas.cz/zpravy-svet/v-parizi-jednali-zastupci-40-zemi-o-boji-proti-ruske-stinove-flotile-moskva-je_2612042009_vsn"
         }
       ]
     },
@@ -177,8 +164,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -17,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -237,8 +224,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -7,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -274,16 +261,12 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 44,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 21,
+      "score": 23,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -21,
       "headlines": [
-        {
-          "title": "Trump says it's up to Poland whether to shoot down Russian missiles over Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066090/"
-        },
         {
           "title": "Polsko potřetí v týdnu zachytilo nad Baltským mořem ruský průzkumný letoun",
           "link": "https://www.seznamzpravy.cz/clanek/zahranicni-polsko-potreti-v-tydnu-zachytilo-nad-baltskym-morem-rusky-pruzkumny-letoun-322241"
@@ -352,27 +335,19 @@
     }
   ],
   "radiation": {
-    "score": 20,
+    "score": 14,
     "level": "nizke",
     "color": "#4C8C6B",
     "trend": "down",
-    "score_change": -3,
+    "score_change": -6,
     "headlines": [
       {
         "title": "Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
         "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/"
       },
       {
-        "title": "Pokud by došlo k uvolnění radioaktivity, monitorovací síť by to zachytila, říká expert o nehodě v Rusku",
-        "link": "https://www.irozhlas.cz/zpravy-svet/pokud-doslo-k-uvolneni-radioaktivity-monitorovaci-sit-zachytila-rika-expert-o_2612042030_bod"
-      },
-      {
         "title": "Rusko hlásí vážnou nehodu v jaderném středisku. Na místě je pět mrtvých",
         "link": "https://www.seznamzpravy.cz/clanek/zahranicni-ve-stredisku-kde-rusko-vyrabi-jaderne-zbrane-doslo-k-vaznemu-incidentu-322188"
-      },
-      {
-        "title": "Co když Rusko lže? Expert vysvětluje, jak se ověřuje incident v Sarově",
-        "link": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-co-kdyz-rusko-lze-expert-vysvetluje-jak-se-overuje-incident-v-sarove-322224"
       },
       {
         "title": "Rusko tvrdí, že v Sarově vybuchla nálož v nejaderném provozu střediska",
