@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T06:49:21.537084+00:00",
-  "overall_score": 11,
+  "generated_at": "2026-12-05T16:54:24.592340+00:00",
+  "overall_score": 10,
   "hotspots": [
     {
       "id": "czechia",
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-          "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+          "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
+          "link": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience"
         },
         {
-          "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-          "link": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
+          "title": "A 40 kg weight loss, a mined road and shrapnel lodged in the head: 29 more Ukrainians leave Russian occupation",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066218/"
         },
         {
-          "title": "Russians attack Zakarpattia Oblast with drones",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066156/"
+          "title": "Paid for but held up: Pentagon chief behind delay in Patriot missile deliveries to Ukraine – NBC News",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066214/"
         },
         {
-          "title": "Russia loses 2,667 soldiers and 38 artillery systems over past day",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066152/"
+          "title": "UK \"does not yet see any serious sign\" Russia wants peace talks – UK ambassador to Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066198/"
         },
         {
-          "title": "Russian strike on Kyiv damages building, leaves people injured",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066149/"
+          "title": "Ukrainian PM: Russian attacks hit 13 regions of Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066194/"
         }
       ]
     },
@@ -69,8 +69,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -146,17 +146,12 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 8,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -8,
-      "headlines": [
-        {
-          "title": "France and UK officially deny Moscow's claims regarding Kaliningrad \"conversation\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066126/"
-        }
-      ]
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "germany",
@@ -261,17 +256,12 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 23,
+      "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -21,
-      "headlines": [
-        {
-          "title": "Polsko potřetí v týdnu zachytilo nad Baltským mořem ruský průzkumný letoun",
-          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-polsko-potreti-v-tydnu-zachytilo-nad-baltskym-morem-rusky-pruzkumny-letoun-322241"
-        }
-      ]
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "portugal",
@@ -335,19 +325,31 @@
     }
   ],
   "radiation": {
-    "score": 14,
+    "score": 23,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -6,
+    "trend": "up",
+    "score_change": 9,
     "headlines": [
       {
-        "title": "Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/"
+        "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+        "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
       },
       {
-        "title": "Rusko hlásí vážnou nehodu v jaderném středisku. Na místě je pět mrtvých",
-        "link": "https://www.seznamzpravy.cz/clanek/zahranicni-ve-stredisku-kde-rusko-vyrabi-jaderne-zbrane-doslo-k-vaznemu-incidentu-322188"
+        "title": "Russians drop three-tonne bomb on former underground school in Zaporizhzhia Oblast, killing two – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066221/"
+      },
+      {
+        "title": "Estonian foreign minister says Russian strike on people near Zaporizhzhia Christmas tree is absolutely horrific",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066210/"
+      },
+      {
+        "title": "Three killed and homes devastated in Russian attack on another district in Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066199/"
+      },
+      {
+        "title": "Russian drone strikes near Zaporizhzhia Christmas tree and injure children, Zelenskyy says – photo, video",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066195/"
       },
       {
         "title": "Rusko tvrdí, že v Sarově vybuchla nálož v nejaderném provozu střediska",
