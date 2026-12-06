@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:00:11.487777+00:00",
+  "generated_at": "2026-12-06T22:41:15.778265+00:00",
   "overall_score": 11,
   "hotspots": [
     {
@@ -26,20 +26,20 @@
           "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
         },
         {
-          "title": "Zelenskyy: Russia is preparing new strikes to plunge Ukraine into blackout",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066292/"
+          "title": "Ukraine's casualty figures have fallen by 25% in four months, says commander-in-chief",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066339/"
         },
         {
-          "title": "The Kremlin's African foothold: How Russia is using Libya in its war against Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066290/"
+          "title": "\"I was entrusted with preventing defeat\": Ukraine’s military chief outlines priorities for first time",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066335/"
         },
         {
-          "title": "\"Is that realistic?\": Trump official recalls former US ambassador's call for Ukraine to regain its 1991 borders",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066285/"
+          "title": "Ukraine's military chief satisfied with assault regiment reforms: still some negativity, but much less",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066330/"
         },
         {
-          "title": "Ukraine prepares for worst-case scenarios amid Russian strikes on bridges, PM says",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066274/"
+          "title": "Ukraine's military chief believes defence forces can still clear Kostiantynivka of Russian troops",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066329/"
         }
       ]
     },
@@ -49,8 +49,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -66,17 +66,12 @@
     {
       "id": "austria",
       "name": "Rakousko",
-      "score": 12,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
-      "headlines": [
-        {
-          "title": "Ukrainian investigative outlet Slidstvo.Info reports attack on its journalists near Vienna – photos",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066246/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "belgium",
@@ -151,12 +146,17 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 5,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Putin's spokesman accuses France and UK of planning nuclear war, citing fake transcript",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066323/"
+        }
+      ]
     },
     {
       "id": "germany",
@@ -269,8 +269,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -21,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -335,27 +335,15 @@
     }
   ],
   "radiation": {
-    "score": 17,
+    "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
     "trend": "down",
     "score_change": -9,
     "headlines": [
       {
-        "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
-        "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
-      },
-      {
         "title": "Russians continue attacks on Zaporizhzhia: fuel tanker catches fire, people injured – photo",
         "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066295/"
-      },
-      {
-        "title": "Five killed and 40 injured, including six children, in Russian attacks on Zaporizhzhia Oblast",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066265/"
-      },
-      {
-        "title": "Russians attack Zaporizhzhia again: 23 injured, including four children – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066247/"
       }
     ]
   }
