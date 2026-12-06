@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T16:54:24.592340+00:00",
-  "overall_score": 10,
+  "generated_at": "2026-12-06T01:32:25.457711+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
@@ -26,32 +26,37 @@
           "link": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience"
         },
         {
+          "title": "MI6 chief: Over 600,000 Russian troops killed in war in Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066235/"
+        },
+        {
+          "title": "Russians kill four civilians and injure 12 in Donetsk Oblast in one day",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066234/"
+        },
+        {
+          "title": "UK backs Poland's call to shoot down Russian missiles over Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066233/"
+        },
+        {
           "title": "A 40 kg weight loss, a mined road and shrapnel lodged in the head: 29 more Ukrainians leave Russian occupation",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066218/"
-        },
-        {
-          "title": "Paid for but held up: Pentagon chief behind delay in Patriot missile deliveries to Ukraine – NBC News",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066214/"
-        },
-        {
-          "title": "UK \"does not yet see any serious sign\" Russia wants peace talks – UK ambassador to Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066198/"
-        },
-        {
-          "title": "Ukrainian PM: Russian attacks hit 13 regions of Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066194/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 20,
+      "score": 23,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+          "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "moldova",
@@ -149,8 +154,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -166,12 +171,17 @@
     {
       "id": "greece",
       "name": "Recko",
-      "score": 6,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Greece tax site temporarily taken offline over cyber-attack",
+          "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
       "id": "hungary",
@@ -256,12 +266,17 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "score": 41,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 21,
+      "headlines": [
+        {
+          "title": "UK backs Poland's call to shoot down Russian missiles over Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066233/"
+        }
+      ]
     },
     {
       "id": "portugal",
@@ -325,15 +340,19 @@
     }
   ],
   "radiation": {
-    "score": 23,
-    "level": "nizke",
-    "color": "#4C8C6B",
+    "score": 26,
+    "level": "mirne",
+    "color": "#C98A3B",
     "trend": "up",
-    "score_change": 9,
+    "score_change": 3,
     "headlines": [
       {
         "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
         "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+      },
+      {
+        "title": "Local ceasefire takes effect at Zaporizhzhia nuclear plant to restore external power",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066228/"
       },
       {
         "title": "Russians drop three-tonne bomb on former underground school in Zaporizhzhia Oblast, killing two – photos",
