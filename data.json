@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:32:25.457711+00:00",
+  "generated_at": "2026-12-06T13:00:11.487777+00:00",
   "overall_score": 11,
   "hotspots": [
     {
@@ -22,41 +22,36 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
-          "link": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience"
+          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+          "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
         },
         {
-          "title": "MI6 chief: Over 600,000 Russian troops killed in war in Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066235/"
+          "title": "Zelenskyy: Russia is preparing new strikes to plunge Ukraine into blackout",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066292/"
         },
         {
-          "title": "Russians kill four civilians and injure 12 in Donetsk Oblast in one day",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066234/"
+          "title": "The Kremlin's African foothold: How Russia is using Libya in its war against Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066290/"
         },
         {
-          "title": "UK backs Poland's call to shoot down Russian missiles over Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066233/"
+          "title": "\"Is that realistic?\": Trump official recalls former US ambassador's call for Ukraine to regain its 1991 borders",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066285/"
         },
         {
-          "title": "A 40 kg weight loss, a mined road and shrapnel lodged in the head: 29 more Ukrainians leave Russian occupation",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066218/"
+          "title": "Ukraine prepares for worst-case scenarios amid Russian strikes on bridges, PM says",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066274/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 23,
+      "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-          "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "moldova",
@@ -71,12 +66,17 @@
     {
       "id": "austria",
       "name": "Rakousko",
-      "score": 3,
+      "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Ukrainian investigative outlet Slidstvo.Info reports attack on its journalists near Vienna – photos",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066246/"
+        }
+      ]
     },
     {
       "id": "belgium",
@@ -174,8 +174,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Greece tax site temporarily taken offline over cyber-attack",
@@ -266,17 +266,12 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 41,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 21,
-      "headlines": [
-        {
-          "title": "UK backs Poland's call to shoot down Russian missiles over Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066233/"
-        }
-      ]
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -21,
+      "headlines": []
     },
     {
       "id": "portugal",
@@ -340,39 +335,27 @@
     }
   ],
   "radiation": {
-    "score": 26,
-    "level": "mirne",
-    "color": "#C98A3B",
-    "trend": "up",
-    "score_change": 3,
+    "score": 17,
+    "level": "nizke",
+    "color": "#4C8C6B",
+    "trend": "down",
+    "score_change": -9,
     "headlines": [
       {
         "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
         "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
       },
       {
-        "title": "Local ceasefire takes effect at Zaporizhzhia nuclear plant to restore external power",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066228/"
+        "title": "Russians continue attacks on Zaporizhzhia: fuel tanker catches fire, people injured – photo",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066295/"
       },
       {
-        "title": "Russians drop three-tonne bomb on former underground school in Zaporizhzhia Oblast, killing two – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066221/"
+        "title": "Five killed and 40 injured, including six children, in Russian attacks on Zaporizhzhia Oblast",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066265/"
       },
       {
-        "title": "Estonian foreign minister says Russian strike on people near Zaporizhzhia Christmas tree is absolutely horrific",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066210/"
-      },
-      {
-        "title": "Three killed and homes devastated in Russian attack on another district in Zaporizhzhia",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066199/"
-      },
-      {
-        "title": "Russian drone strikes near Zaporizhzhia Christmas tree and injure children, Zelenskyy says – photo, video",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/05/8066195/"
-      },
-      {
-        "title": "Rusko tvrdí, že v Sarově vybuchla nálož v nejaderném provozu střediska",
-        "link": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-jaderne-stredisko-v-sarove-tvrdi-ze-v-nem-doslo-k-vaznemu-incidentu-380199"
+        "title": "Russians attack Zaporizhzhia again: 23 injured, including four children – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066247/"
       }
     ]
   }
