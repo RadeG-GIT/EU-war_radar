@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T07:06:27.301924+00:00",
-  "overall_score": 11,
+  "generated_at": "2026-12-07T21:33:01.868828+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "'They hate you,' Zelensky warns UK about Russia",
-          "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+          "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+          "link": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss"
         },
         {
-          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-          "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+          "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+          "link": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
         },
         {
-          "title": "Ukraine's air defences down 88 out of 114 Russian drones: strikes recorded at 19 locations, debris falls at six",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066383/"
+          "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+          "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
         },
         {
-          "title": "Zelenskyy on UK \"nuclear umbrella\" for Ukraine: without deterrence, \"Putin will come again\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066382/"
+          "title": "Trump threatens to end aid to Ukraine and withdraw troops from Europe in event of government shutdown",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066550/"
         },
         {
-          "title": "Russia loses 2,667 soldiers and 41 artillery systems over past day",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066377/"
+          "title": "Netherlands allocates €350m for US weapons for Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066534/"
         }
       ]
     },
@@ -76,12 +76,17 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 3,
+      "score": 16,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 13,
+      "headlines": [
+        {
+          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+          "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
+        }
+      ]
     },
     {
       "id": "bulgaria",
@@ -126,17 +131,12 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 18,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Estonsko uzavřelo hranice, Lotyšsko ne. Provoz do Ruska a Běloruska bude záviset na hrozbách",
-          "link": "https://www.irozhlas.cz/zpravy-svet/estonsko-uzavrelo-hranice-lotyssko-ne-provoz-do-ruska-a-beloruska-bude-zaviset_2612070800_tez"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "finland",
@@ -151,21 +151,12 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 15,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 7,
-      "headlines": [
-        {
-          "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
-          "link": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france"
-        },
-        {
-          "title": "Putin's spokesman accuses France and UK of planning nuclear war, citing fake transcript",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066323/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -10,
+      "headlines": []
     },
     {
       "id": "germany",
@@ -180,17 +171,12 @@
     {
       "id": "greece",
       "name": "Recko",
-      "score": 15,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Greece tax site temporarily taken offline over cyber-attack",
-          "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "hungary",
@@ -205,42 +191,37 @@
     {
       "id": "ireland",
       "name": "Irsko",
-      "score": 2,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
-    },
-    {
-      "id": "italy",
-      "name": "Italie",
-      "score": 11,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 7,
-      "headlines": [
-        {
-          "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
-          "link": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france"
-        }
-      ]
-    },
-    {
-      "id": "latvia",
-      "name": "Lotyssko",
-      "score": 18,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
       "score_change": 3,
       "headlines": [
         {
-          "title": "Estonsko uzavřelo hranice, Lotyšsko ne. Provoz do Ruska a Běloruska bude záviset na hrozbách",
-          "link": "https://www.irozhlas.cz/zpravy-svet/estonsko-uzavrelo-hranice-lotyssko-ne-provoz-do-ruska-a-beloruska-bude-zaviset_2612070800_tez"
+          "title": "Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks"
         }
       ]
+    },
+    {
+      "id": "italy",
+      "name": "Italie",
+      "score": 4,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -7,
+      "headlines": []
+    },
+    {
+      "id": "latvia",
+      "name": "Lotyssko",
+      "score": 15,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "lithuania",
@@ -275,12 +256,17 @@
     {
       "id": "netherlands",
       "name": "Nizozemsko",
-      "score": 3,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 11,
+      "headlines": [
+        {
+          "title": "Netherlands allocates €350m for US weapons for Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066534/"
+        }
+      ]
     },
     {
       "id": "poland",
@@ -305,12 +291,17 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 15,
+      "score": 22,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 7,
+      "headlines": [
+        {
+          "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+          "link": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "slovakia",
@@ -354,15 +345,19 @@
     }
   ],
   "radiation": {
-    "score": 8,
+    "score": 11,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
+    "trend": "up",
+    "score_change": 3,
     "headlines": [
       {
-        "title": "Russian forces advance near Novodanylivka – DeepState",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066358/"
+        "title": "None of Zaporizhzhia Oblast's 24 underground schools could withstand direct hit by guided aerial bomb",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066508/"
+      },
+      {
+        "title": "One killed and three injured in Russian attacks on Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066493/"
       }
     ]
   }
