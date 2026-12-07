@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:41:15.778265+00:00",
+  "generated_at": "2026-12-07T07:06:27.301924+00:00",
   "overall_score": 11,
   "hotspots": [
     {
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
+          "title": "'They hate you,' Zelensky warns UK about Russia",
+          "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
           "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
         },
         {
-          "title": "Ukraine's casualty figures have fallen by 25% in four months, says commander-in-chief",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066339/"
+          "title": "Ukraine's air defences down 88 out of 114 Russian drones: strikes recorded at 19 locations, debris falls at six",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066383/"
         },
         {
-          "title": "\"I was entrusted with preventing defeat\": Ukraine’s military chief outlines priorities for first time",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066335/"
+          "title": "Zelenskyy on UK \"nuclear umbrella\" for Ukraine: without deterrence, \"Putin will come again\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066382/"
         },
         {
-          "title": "Ukraine's military chief satisfied with assault regiment reforms: still some negativity, but much less",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066330/"
-        },
-        {
-          "title": "Ukraine's military chief believes defence forces can still clear Kostiantynivka of Russian troops",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066329/"
+          "title": "Russia loses 2,667 soldiers and 41 artillery systems over past day",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066377/"
         }
       ]
     },
@@ -69,8 +69,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -126,12 +126,17 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Estonsko uzavřelo hranice, Lotyšsko ne. Provoz do Ruska a Běloruska bude záviset na hrozbách",
+          "link": "https://www.irozhlas.cz/zpravy-svet/estonsko-uzavrelo-hranice-lotyssko-ne-provoz-do-ruska-a-beloruska-bude-zaviset_2612070800_tez"
+        }
+      ]
     },
     {
       "id": "finland",
@@ -146,12 +151,16 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 8,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 3,
+      "score_change": 7,
       "headlines": [
+        {
+          "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
+          "link": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france"
+        },
         {
           "title": "Putin's spokesman accuses France and UK of planning nuclear war, citing fake transcript",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066323/"
@@ -206,22 +215,32 @@
     {
       "id": "italy",
       "name": "Italie",
-      "score": 4,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 7,
+      "headlines": [
+        {
+          "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
+          "link": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france"
+        }
+      ]
     },
     {
       "id": "latvia",
       "name": "Lotyssko",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Estonsko uzavřelo hranice, Lotyšsko ne. Provoz do Ruska a Běloruska bude záviset na hrozbách",
+          "link": "https://www.irozhlas.cz/zpravy-svet/estonsko-uzavrelo-hranice-lotyssko-ne-provoz-do-ruska-a-beloruska-bude-zaviset_2612070800_tez"
+        }
+      ]
     },
     {
       "id": "lithuania",
@@ -338,12 +357,12 @@
     "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -9,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
-        "title": "Russians continue attacks on Zaporizhzhia: fuel tanker catches fire, people injured – photo",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/06/8066295/"
+        "title": "Russian forces advance near Novodanylivka – DeepState",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066358/"
       }
     ]
   }
