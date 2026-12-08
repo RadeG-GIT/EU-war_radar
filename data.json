@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-08T10:22:15.610960+00:00",
+  "generated_at": "2026-12-08T23:18:38.801979+00:00",
   "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Armáda neplní většinu cílů, vnitřní dluh roste, zkoumala Bilance ČT",
+          "link": "https://ct24.ceskatelevize.cz/clanek/domaci/armada-neplni-vetsinu-cilu-vnitrni-dluh-roste-380302"
+        }
+      ]
     },
     {
       "id": "ukraine",
@@ -26,20 +31,20 @@
           "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-          "link": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+          "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+          "link": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
         },
         {
-          "title": "US Congress proposes punishing Russia, not Ukraine, in the event of a shutdown",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066622/"
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
         },
         {
-          "title": "\"You are not attacking anyone\": Zelenskyy on partners shooting down Russian missiles",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066617/"
+          "title": "Zelenskyy and Stubb discuss Ukraine's satellite communications progress with Nokia and Iceye",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066760/"
         },
         {
-          "title": "UK defence secretary says sending Storm Shadow missiles to Ukraine is response to Putin",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066600/"
+          "title": "Amphibious robots: Ukraine is developing ground drones that can operate on land and water",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066646/"
         }
       ]
     },
@@ -76,17 +81,12 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 16,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-          "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
-        }
-      ]
+      "trend": "down",
+      "score_change": -13,
+      "headlines": []
     },
     {
       "id": "bulgaria",
@@ -131,42 +131,78 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 15,
+      "score": 24,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+          "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 10,
+      "score": 13,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 5,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 6,
+      "headlines": [
+        {
+          "title": "German migrant organisations call for protection as far-right premier elected",
+          "link": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
+        },
+        {
+          "title": "„Umírám.“ 28letá Morgane ve Francii přes hodinu marně čekala na záchranku, zemřela s telefonem v ruce",
+          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-umiram-28leta-morgane-ve-francii-pres-hodinu-marne-cekala-na-zachranku-zemrela-s-telefonem-v-ruce-40612796"
+        }
+      ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 5,
+      "score": 17,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 12,
+      "headlines": [
+        {
+          "title": "Far right takes power in German state for first time since World War Two",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        },
+        {
+          "title": "German migrant organisations call for protection as far-right premier elected",
+          "link": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
+        },
+        {
+          "title": "Far-right politician elected as German state premier for first time since 1945",
+          "link": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        }
+      ]
     },
     {
       "id": "greece",
@@ -194,8 +230,8 @@
       "score": 2,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -254,26 +290,22 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 52,
-      "level": "zvysene",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 32,
+      "score": 23,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -29,
       "headlines": [
         {
-          "title": "\"You are not attacking anyone\": Zelenskyy on partners shooting down Russian missiles",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066617/"
-        },
-        {
-          "title": "Poland will not shoot down Russian missiles over Ukraine on its own – defence minister",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066591/"
+          "title": "Polsko chce sestřelovat ruské drony už nad Ukrajinou. ‚Velmi konfrontační krok,‘ reagoval Kreml",
+          "link": "https://www.irozhlas.cz/zpravy-svet/polsko-chce-sestrelovat-ruske-drony-uz-nad-ukrajinou-velmi-konfrontacni-krok_2612081722_kvr"
         }
       ]
     },
@@ -293,8 +325,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -7,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -330,28 +362,29 @@
     {
       "id": "sweden",
       "name": "Svedsko",
-      "score": 8,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        }
+      ]
     }
   ],
   "radiation": {
-    "score": 11,
+    "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
+    "trend": "down",
+    "score_change": -3,
     "headlines": [
       {
-        "title": "Russians attack medical facility in Zaporizhzhia, ambulance hits explosive device in Sumy Oblast – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066586/"
-      },
-      {
-        "title": "Russians attack Zaporizhzhia, damaging medical facility – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066569/"
+        "title": "Broken windows and destroyed equipment: Russian attack damages outpatient clinic in Zaporizhzhia – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066687/"
       }
     ]
   }
