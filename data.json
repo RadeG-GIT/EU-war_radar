@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:33:01.868828+00:00",
+  "generated_at": "2026-12-08T10:22:15.610960+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
-          "link": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss"
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
           "link": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
         },
         {
-          "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
-          "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+          "title": "US Congress proposes punishing Russia, not Ukraine, in the event of a shutdown",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066622/"
         },
         {
-          "title": "Trump threatens to end aid to Ukraine and withdraw troops from Europe in event of government shutdown",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066550/"
+          "title": "\"You are not attacking anyone\": Zelenskyy on partners shooting down Russian missiles",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066617/"
         },
         {
-          "title": "Netherlands allocates €350m for US weapons for Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066534/"
+          "title": "UK defence secretary says sending Storm Shadow missiles to Ukraine is response to Putin",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066600/"
         }
       ]
     },
@@ -79,8 +79,8 @@
       "score": 16,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
@@ -134,8 +134,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -154,8 +154,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -10,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -174,8 +174,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -191,17 +191,12 @@
     {
       "id": "ireland",
       "name": "Irsko",
-      "score": 5,
+      "score": 2,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Counter-terrorism police return to Oxfordshire barracks after more suspicious packages found",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "italy",
@@ -209,8 +204,8 @@
       "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -7,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -219,8 +214,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -256,27 +251,31 @@
     {
       "id": "netherlands",
       "name": "Nizozemsko",
-      "score": 14,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 11,
-      "headlines": [
-        {
-          "title": "Netherlands allocates €350m for US weapons for Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066534/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -11,
+      "headlines": []
     },
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 52,
+      "level": "zvysene",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 32,
+      "headlines": [
+        {
+          "title": "\"You are not attacking anyone\": Zelenskyy on partners shooting down Russian missiles",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066617/"
+        },
+        {
+          "title": "Poland will not shoot down Russian missiles over Ukraine on its own – defence minister",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066591/"
+        }
+      ]
     },
     {
       "id": "portugal",
@@ -291,17 +290,12 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 22,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 7,
-      "headlines": [
-        {
-          "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
-          "link": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -7,
+      "headlines": []
     },
     {
       "id": "slovakia",
@@ -348,16 +342,16 @@
     "score": 11,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 3,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
-        "title": "None of Zaporizhzhia Oblast's 24 underground schools could withstand direct hit by guided aerial bomb",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066508/"
+        "title": "Russians attack medical facility in Zaporizhzhia, ambulance hits explosive device in Sumy Oblast – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066586/"
       },
       {
-        "title": "One killed and three injured in Russian attacks on Zaporizhzhia",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/07/8066493/"
+        "title": "Russians attack Zaporizhzhia, damaging medical facility – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066569/"
       }
     ]
   }
