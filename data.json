@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T23:18:38.801979+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-09T10:26:54.937613+00:00",
+  "overall_score": 13,
   "hotspots": [
     {
       "id": "czechia",
@@ -8,8 +8,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Armáda neplní většinu cílů, vnitřní dluh roste, zkoumala Bilance ČT",
@@ -27,24 +27,24 @@
       "score_change": 0,
       "headlines": [
         {
+          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
           "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+          "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+        },
+        {
           "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
           "link": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
-        },
-        {
-          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
-        },
-        {
-          "title": "Zelenskyy and Stubb discuss Ukraine's satellite communications progress with Nokia and Iceye",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066760/"
-        },
-        {
-          "title": "Amphibious robots: Ukraine is developing ground drones that can operate on land and water",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066646/"
         }
       ]
     },
@@ -61,32 +61,47 @@
     {
       "id": "moldova",
       "name": "Moldova - Podnestri",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Two Russian drones violate Moldova's airspace",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066817/"
+        }
+      ]
     },
     {
       "id": "austria",
       "name": "Rakousko",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Rakousko chystá prodloužení povinné vojenské služby, změny se dotknou i fungování zdravotnictví",
+          "link": "https://www.irozhlas.cz/zpravy-svet/rakousko-chysta-prodlouzeni-povinne-vojenske-sluzby-zmeny-se-dotknou-i-fungovani_2612090920_elv"
+        }
+      ]
     },
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 3,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
-      "headlines": []
+      "trend": "up",
+      "score_change": 7,
+      "headlines": [
+        {
+          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "bulgaria",
@@ -134,8 +149,8 @@
       "score": 24,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
@@ -149,8 +164,8 @@
       "score": 13,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
@@ -161,46 +176,37 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 11,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 6,
-      "headlines": [
-        {
-          "title": "German migrant organisations call for protection as far-right premier elected",
-          "link": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
-        },
-        {
-          "title": "„Umírám.“ 28letá Morgane ve Francii přes hodinu marně čekala na záchranku, zemřela s telefonem v ruce",
-          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-umiram-28leta-morgane-ve-francii-pres-hodinu-marne-cekala-na-zachranku-zemrela-s-telefonem-v-ruce-40612796"
-        }
-      ]
+      "trend": "down",
+      "score_change": -6,
+      "headlines": []
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 17,
+      "score": 21,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 12,
+      "score_change": 4,
       "headlines": [
         {
           "title": "Far right takes power in German state for first time since World War Two",
           "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+          "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+        },
+        {
           "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
-        },
-        {
-          "title": "German migrant organisations call for protection as far-right premier elected",
-          "link": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
-        },
-        {
-          "title": "Far-right politician elected as German state premier for first time since 1945",
-          "link": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
         }
       ]
     },
@@ -297,15 +303,15 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 23,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -29,
+      "score": 31,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 8,
       "headlines": [
         {
-          "title": "Polsko chce sestřelovat ruské drony už nad Ukrajinou. ‚Velmi konfrontační krok,‘ reagoval Kreml",
-          "link": "https://www.irozhlas.cz/zpravy-svet/polsko-chce-sestrelovat-ruske-drony-uz-nad-ukrajinou-velmi-konfrontacni-krok_2612081722_kvr"
+          "title": "NATO chief says it is still unclear whether Russia deliberately targeted Poland with missiles",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066823/"
         }
       ]
     },
@@ -332,12 +338,17 @@
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 5,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Fico se dál odvrací od Západu. A Slovensko táhne s sebou",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-fico-se-dal-odvraci-od-evropske-unie-a-slovensko-tahne-s-sebou-322458"
+        }
+      ]
     },
     {
       "id": "slovenia",
@@ -362,12 +373,16 @@
     {
       "id": "sweden",
       "name": "Svedsko",
-      "score": 11,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 3,
+      "score_change": 7,
       "headlines": [
+        {
+          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+        },
         {
           "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
@@ -379,12 +394,12 @@
     "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -3,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
-        "title": "Broken windows and destroyed equipment: Russian attack damages outpatient clinic in Zaporizhzhia – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/08/8066687/"
+        "title": "Russian forces strike civilian car in Zaporizhzhia Oblast, killing 70-year-old man",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066828/"
       }
     ]
   }
