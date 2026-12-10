@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-10T02:39:16.378769+00:00",
+  "generated_at": "2026-12-10T19:21:42.509976+00:00",
   "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "up",
+      "score_change": 6,
       "headlines": [
         {
-          "title": "Armáda neplní většinu cílů, vnitřní dluh roste, zkoumala Bilance ČT",
-          "link": "https://ct24.ceskatelevize.cz/clanek/domaci/armada-neplni-vetsinu-cilu-vnitrni-dluh-roste-380302"
+          "title": "Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
+          "link": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258"
         }
       ]
     },
@@ -27,24 +27,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Ukraine, US and Europe weigh peace talks with Russia",
-          "link": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss"
+          "title": "Deadly Russian air strike hits northern Ukraine shopping centre",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss"
+        },
+        {
+          "title": "Putin refuses to give timeline for ending Ukraine war",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
+        },
+        {
+          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
           "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
           "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
         }
       ]
     },
@@ -61,17 +61,12 @@
     {
       "id": "moldova",
       "name": "Moldova - Podnestri",
-      "score": 18,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Police say drone that crashed in Moldova is Russian Geran",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066925/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "austria",
@@ -94,8 +89,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -7,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -141,17 +136,12 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 24,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-          "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "finland",
@@ -159,39 +149,29 @@
       "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 8,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Ukraine receives additional Mirage fighter jets and ammunition from France – defence minister",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066965/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 8,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -13,
-      "headlines": [
-        {
-          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
-        }
-      ]
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "greece",
@@ -246,12 +226,17 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Lithuania sets priorities for EU Council presidency, including Ukraine's accession",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/10/8067156/"
+        }
+      ]
     },
     {
       "id": "luxembourg",
@@ -286,15 +271,19 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 23,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -8,
+      "score": 26,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 3,
       "headlines": [
         {
-          "title": "Drone wreckage found on Polish beach",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066948/"
+          "title": "Poland not surprised by Putin's troop plans in Kaliningrad Oblast: \"We are building East Shield\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/10/8067176/"
+        },
+        {
+          "title": "Polsko chtělo bránit alianční nebe už nad Ukrajinou. Narazilo",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-polsko-chtelo-branit-aliancni-nebe-uz-nad-ukrajinou-narazilo-322643"
         }
       ]
     },
@@ -324,8 +313,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -351,37 +340,36 @@
     {
       "id": "sweden",
       "name": "Svedsko",
-      "score": 11,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -7,
-      "headlines": [
-        {
-          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
-        }
-      ]
+      "score_change": -3,
+      "headlines": []
     }
   ],
   "radiation": {
-    "score": 14,
+    "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
     "trend": "up",
-    "score_change": 6,
+    "score_change": 3,
     "headlines": [
       {
-        "title": "Pivden Group of Forces comments on Russia's boastful claims that its troops are \"approaching Zaporizhzhia\"",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066973/"
+        "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+        "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light"
       },
       {
-        "title": "Zelenskyy bestows title of Hero City on Zaporizhzhia",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066939/"
+        "title": "Russians attack Zaporizhzhia, injuring five, damaging shopping centre and apartment buildings – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/10/8067152/"
       },
       {
-        "title": "Orikhiv is not occupied, Ukraine's defence forces are holding the line",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066930/"
+        "title": "Ukraine identifies settlements in Kherson and Zaporizhzhia oblasts in need of humanitarian missions – Ukrainian human rights commissioner",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/10/8067120/"
+      },
+      {
+        "title": "České firmy podepsaly memoranda o spolupráci při dostavbě Dukovan, řekl Havlíček",
+        "link": "https://ct24.ceskatelevize.cz/clanek/domaci/ceske-firmy-podepsaly-memoranda-o-spolupraci-pri-dostavbe-dukovan-rekl-havlicek-380354"
       }
     ]
   }
