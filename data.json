@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T10:26:54.937613+00:00",
-  "overall_score": 13,
+  "generated_at": "2026-12-10T02:39:16.378769+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
@@ -27,8 +27,12 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-          "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss"
+          "title": "Ukraine, US and Europe weigh peace talks with Russia",
+          "link": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss"
+        },
+        {
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
@@ -39,12 +43,8 @@
           "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
-        },
-        {
-          "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-          "link": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
         }
       ]
     },
@@ -64,12 +64,12 @@
       "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
-          "title": "Two Russian drones violate Moldova's airspace",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066817/"
+          "title": "Police say drone that crashed in Moldova is Russian Geran",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066925/"
         }
       ]
     },
@@ -79,29 +79,24 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
-          "title": "Rakousko chystá prodloužení povinné vojenské služby, změny se dotknou i fungování zdravotnictví",
-          "link": "https://www.irozhlas.cz/zpravy-svet/rakousko-chysta-prodlouzeni-povinne-vojenske-sluzby-zmeny-se-dotknou-i-fungovani_2612090920_elv"
+          "title": "Rakousko prodloužilo povinnou vojenskou službu",
+          "link": "https://ct24.ceskatelevize.cz/clanek/svet/rakousko-prodlouzilo-povinnou-vojenskou-sluzbu-380348"
         }
       ]
     },
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 10,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 7,
-      "headlines": [
-        {
-          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
-          "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
-        }
-      ]
+      "trend": "down",
+      "score_change": -7,
+      "headlines": []
     },
     {
       "id": "bulgaria",
@@ -161,52 +156,40 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 13,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 5,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -6,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Ukraine receives additional Mirage fighter jets and ammunition from France – defence minister",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066965/"
+        }
+      ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 21,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 4,
+      "trend": "down",
+      "score_change": -13,
       "headlines": [
         {
-          "title": "Far right takes power in German state for first time since World War Two",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-          "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
-        },
-        {
-          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
         }
       ]
     },
@@ -303,15 +286,15 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 31,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 8,
+      "score": 23,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -8,
       "headlines": [
         {
-          "title": "NATO chief says it is still unclear whether Russia deliberately targeted Poland with missiles",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066823/"
+          "title": "Drone wreckage found on Polish beach",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066948/"
         }
       ]
     },
@@ -338,17 +321,12 @@
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 8,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Fico se dál odvrací od Západu. A Slovensko táhne s sebou",
-          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-fico-se-dal-odvraci-od-evropske-unie-a-slovensko-tahne-s-sebou-322458"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "slovenia",
@@ -373,33 +351,37 @@
     {
       "id": "sweden",
       "name": "Svedsko",
-      "score": 18,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 7,
+      "trend": "down",
+      "score_change": -7,
       "headlines": [
         {
-          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
-        },
-        {
-          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
         }
       ]
     }
   ],
   "radiation": {
-    "score": 8,
+    "score": 14,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
+    "trend": "up",
+    "score_change": 6,
     "headlines": [
       {
-        "title": "Russian forces strike civilian car in Zaporizhzhia Oblast, killing 70-year-old man",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066828/"
+        "title": "Pivden Group of Forces comments on Russia's boastful claims that its troops are \"approaching Zaporizhzhia\"",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066973/"
+      },
+      {
+        "title": "Zelenskyy bestows title of Hero City on Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066939/"
+      },
+      {
+        "title": "Orikhiv is not occupied, Ukraine's defence forces are holding the line",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/09/8066930/"
       }
     ]
   }
