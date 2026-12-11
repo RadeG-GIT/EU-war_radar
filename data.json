@@ -1,19 +1,27 @@
 {
-  "generated_at": "2026-12-10T19:21:42.509976+00:00",
-  "overall_score": 11,
+  "generated_at": "2026-12-11T10:01:19.145008+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 12,
+      "score": 24,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 6,
+      "score_change": 12,
       "headlines": [
         {
-          "title": "Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
-          "link": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258"
+          "title": "Odstávka webů ministerstva vnitra je po kyberútoku preventivní, uvedl Metnar. Data nejspíš neunikla",
+          "link": "https://www.irozhlas.cz/zpravy-domov/zive-ministr-vnitra-metnar-o-dusledcich-kybernetickeho-utoku-a-nasledne-odstavky_2612111000_cen"
+        },
+        {
+          "title": "Rychlíky přes Vysočinu zežloutnou, RegioJetu ale budou chybět nové vlaky minimálně do února",
+          "link": "https://www.novinky.cz/clanek/domaci-zpravy-kraj-vysocina-rychliky-pres-vysocinu-zezloutnou-regiojetu-ale-budou-chybet-nove-vlaky-minimalne-do-unora-40613249"
+        },
+        {
+          "title": "Vnitro po kyberútoku zprovoznilo základní registry, nefunguje vydávání dokladů",
+          "link": "https://ct24.ceskatelevize.cz/clanek/domaci/weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-nevyridi-prukazy-380392"
         }
       ]
     },
@@ -27,24 +35,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Deadly Russian air strike hits northern Ukraine shopping centre",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss"
-        },
-        {
-          "title": "Putin refuses to give timeline for ending Ukraine war",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
-        },
-        {
           "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
           "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+          "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-          "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss"
+          "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+        },
+        {
+          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+          "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+        },
+        {
+          "title": "Russia loses 2,275 soldiers over past day",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/11/8067225/"
         }
       ]
     },
@@ -64,8 +72,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -139,8 +147,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -156,12 +164,17 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 5,
+      "score": 22,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 17,
+      "headlines": [
+        {
+          "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "germany",
@@ -169,8 +182,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -226,17 +239,12 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 18,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Lithuania sets priorities for EU Council presidency, including Ukraine's accession",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/10/8067156/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "luxembourg",
@@ -271,21 +279,12 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 26,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Poland not surprised by Putin's troop plans in Kaliningrad Oblast: \"We are building East Shield\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/10/8067176/"
-        },
-        {
-          "title": "Polsko chtělo bránit alianční nebe už nad Ukrajinou. Narazilo",
-          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-polsko-chtelo-branit-aliancni-nebe-uz-nad-ukrajinou-narazilo-322643"
-        }
-      ]
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -6,
+      "headlines": []
     },
     {
       "id": "portugal",
@@ -343,29 +342,21 @@
       "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     }
   ],
   "radiation": {
-    "score": 17,
+    "score": 11,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 3,
+    "trend": "down",
+    "score_change": -6,
     "headlines": [
       {
         "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
         "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light"
-      },
-      {
-        "title": "Russians attack Zaporizhzhia, injuring five, damaging shopping centre and apartment buildings – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/10/8067152/"
-      },
-      {
-        "title": "Ukraine identifies settlements in Kherson and Zaporizhzhia oblasts in need of humanitarian missions – Ukrainian human rights commissioner",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/10/8067120/"
       },
       {
         "title": "České firmy podepsaly memoranda o spolupráci při dostavbě Dukovan, řekl Havlíček",
