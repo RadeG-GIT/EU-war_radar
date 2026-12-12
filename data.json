@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-12T05:29:13.420330+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-12T23:50:13.592628+00:00",
+  "overall_score": 14,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 21,
+      "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -3,
+      "score_change": -9,
       "headlines": [
-        {
-          "title": "Reagoval stát pozdě? Microsoft opravil kritickou chybu dva dny před útokem na Česko",
-          "link": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-reagoval-stat-pozde-microsoft-opravil-kritickou-chybu-dva-dny-pred-utokem-na-cesko-40613479"
-        },
         {
           "title": "Vnitro po kyberútoku zprovoznilo základní registry, nefunguje vydávání dokladů",
           "link": "https://ct24.ceskatelevize.cz/clanek/domaci/weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-nevyridi-prukazy-380392"
@@ -31,36 +27,57 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-          "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
-        },
-        {
-          "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+          "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
         },
         {
           "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
           "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
           "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+          "link": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+        },
+        {
+          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+          "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 100,
+      "level": "kriticke",
+      "color": "#9C3B37",
+      "trend": "up",
+      "score_change": 80,
+      "headlines": [
+        {
+          "title": "Belgrade rallies to help victims of deadly factory explosions",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss"
+        },
+        {
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+          "link": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "moldova",
@@ -78,24 +95,19 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Trump's envoy Kushner says US, Ukraine and Europe discussed size of Ukraine's post-war military",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/11/8067333/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "bulgaria",
@@ -150,45 +162,51 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 10,
+      "score": 13,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Finnish Army chief explains how Finland plans to defend itself against Russia",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067461/"
+        }
+      ]
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 46,
-      "level": "zvysene",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 24,
+      "score": 8,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -38,
       "headlines": [
         {
           "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
           "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
-        },
-        {
-          "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday"
-        },
-        {
-          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
         }
       ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 5,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 6,
+      "headlines": [
+        {
+          "title": "Vrána k vráně sedá",
+          "link": "https://www.irozhlas.cz/komentare/vrana-k-vrane-seda_2612121630_cen"
+        },
+        {
+          "title": "Bombardování německých měst za války byl zločin proti lidskosti, prohlásila šéfka AfD",
+          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-bombardovani-nemeckych-mest-za-valky-byl-zlocin-proti-lidskosti-prohlasila-sefka-afd-40613540"
+        }
+      ]
     },
     {
       "id": "greece",
@@ -223,12 +241,17 @@
     {
       "id": "italy",
       "name": "Italie",
-      "score": 4,
+      "score": 7,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+          "link": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "latvia",
@@ -352,31 +375,27 @@
     }
   ],
   "radiation": {
-    "score": 20,
-    "level": "nizke",
-    "color": "#4C8C6B",
+    "score": 29,
+    "level": "mirne",
+    "color": "#C98A3B",
     "trend": "up",
     "score_change": 9,
     "headlines": [
       {
-        "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+        "title": "Medics, photographer and local official: what we know about those killed in Russian attacks on Zaporizhzhia – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067467/"
       },
       {
-        "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-        "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+        "title": "Two injured in yet another Russian attack on Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067456/"
       },
       {
-        "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-        "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+        "title": "Two hydrometeorologists killed in Russian strike on bus in Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067451/"
       },
       {
-        "title": "Russians attack Zaporizhzhia again: residential building hit, 12 people injured",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/11/8067349/"
-      },
-      {
-        "title": "České firmy podepsaly memoranda o spolupráci při dostavbě Dukovan, řekl Havlíček",
-        "link": "https://ct24.ceskatelevize.cz/clanek/domaci/ceske-firmy-podepsaly-memoranda-o-spolupraci-pri-dostavbe-dukovan-rekl-havlicek-380354"
+        "title": "Zelenskyy: Seven people in a serious condition after Russian attacks on public transport in Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/12/8067437/"
       }
     ]
   }
