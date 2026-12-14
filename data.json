@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:27:38.813238+00:00",
+  "generated_at": "2026-12-14T06:11:27.938997+00:00",
   "overall_score": 14,
   "hotspots": [
     {
@@ -8,8 +8,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -6,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Česko vyměnilo MiGy za Sokoly. Vrtulníky už třicet let pomáhají zachraňovat životy",
@@ -27,24 +27,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
           "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-          "link": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+          "link": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
         },
         {
-          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-          "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+          "title": "Former Ukrainian defence minister Fedorov on possible presidential bid: Ask me next year",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067584/"
         },
         {
-          "title": "Polish foreign minister calls for support for shooting down missiles over Ukraine \"before anyone is killed\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067534/"
+          "title": "Three Ukrainian nationals among passengers in FlixBus crash in Germany",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067580/"
         }
       ]
     },
@@ -58,12 +58,12 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "What we know about the deadly Serbia factory blast",
-          "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -74,8 +74,8 @@
           "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
-          "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+          "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+          "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
         }
       ]
     },
@@ -102,17 +102,12 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Can Europe create a rival to Elon Musk’s Starlink?",
-          "link": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "bulgaria",
@@ -170,8 +165,8 @@
       "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -192,12 +187,17 @@
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 5,
+      "score": 21,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -6,
-      "headlines": []
+      "trend": "up",
+      "score_change": 16,
+      "headlines": [
+        {
+          "title": "Three Ukrainian nationals among passengers in FlixBus crash in Germany",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067580/"
+        }
+      ]
     },
     {
       "id": "greece",
@@ -232,12 +232,17 @@
     {
       "id": "italy",
       "name": "Italie",
-      "score": 4,
+      "score": 7,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Italian opposition leader accuses Zelenskyy of dragging Italy into war and calls for end to military aid",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067577/"
+        }
+      ]
     },
     {
       "id": "latvia",
@@ -292,17 +297,12 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 41,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 21,
-      "headlines": [
-        {
-          "title": "Polish foreign minister calls for support for shooting down missiles over Ukraine \"before anyone is killed\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067534/"
-        }
-      ]
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -21,
+      "headlines": []
     },
     {
       "id": "portugal",
@@ -369,12 +369,20 @@
     "score": 14,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -15,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
-        "title": "\"It was like a horror film\": survivors of attacks on public transport in Zaporizhzhia recount their experiences",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067532/"
+        "title": "Russian forces attack Zaporizhzhia again, injuring three more people – photos, video",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067591/"
+      },
+      {
+        "title": "Six injured in Russian attack on medical facility in Zaporizhzhia – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067566/"
+      },
+      {
+        "title": "Russia destroys shipping museum that housed unique historic vessels on Khortytsia Island in Zaporizhzhia – photo, video",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067550/"
       }
     ]
   }
