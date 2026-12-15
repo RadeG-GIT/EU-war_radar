@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-14T06:11:27.938997+00:00",
-  "overall_score": 14,
+  "generated_at": "2026-12-15T04:42:13.438350+00:00",
+  "overall_score": 15,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Česko vyměnilo MiGy za Sokoly. Vrtulníky už třicet let pomáhají zachraňovat životy",
-          "link": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-vymenilo-migy-za-sokoly-vrtulniky-uz-tricet-let-pomahaji-zachranovat-zivoty-380433"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -27,35 +22,35 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Burnham will call out Putin if he joins G20 via video",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-          "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+          "title": "EU split over Russian tourism ban – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
         },
         {
-          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-          "link": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+          "title": "German chancellor: Putin is stalling and inventing new excuses to prolong war in Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067762/"
         },
         {
-          "title": "Former Ukrainian defence minister Fedorov on possible presidential bid: Ask me next year",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067584/"
+          "title": "\"The Russians are near Zaporizhzhia, but there's a catch\": Ukraine's Defence Intelligence posts video of captured soldiers",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067759/"
         },
         {
-          "title": "Three Ukrainian nationals among passengers in FlixBus crash in Germany",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067580/"
+          "title": "UK PM on war in Ukraine: One person could stop the killing now",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067753/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 100,
+      "score": 97,
       "level": "kriticke",
       "color": "#9C3B37",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "down",
+      "score_change": -3,
       "headlines": [
         {
           "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
@@ -66,16 +61,12 @@
           "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+          "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+          "link": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return"
         },
         {
-          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-          "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
+          "title": "EU split over Russian tourism ban – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
         }
       ]
     },
@@ -102,12 +93,17 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 3,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 11,
+      "headlines": [
+        {
+          "title": "EU split over Russian tourism ban – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "bulgaria",
@@ -142,12 +138,17 @@
     {
       "id": "denmark",
       "name": "Dansko",
-      "score": 4,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 11,
+      "headlines": [
+        {
+          "title": "EU split over Russian tourism ban – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "estonia",
@@ -162,12 +163,17 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 10,
+      "score": 21,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 11,
+      "headlines": [
+        {
+          "title": "EU split over Russian tourism ban – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "france",
@@ -187,17 +193,12 @@
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 21,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 16,
-      "headlines": [
-        {
-          "title": "Three Ukrainian nationals among passengers in FlixBus crash in Germany",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067580/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -16,
+      "headlines": []
     },
     {
       "id": "greece",
@@ -232,17 +233,12 @@
     {
       "id": "italy",
       "name": "Italie",
-      "score": 7,
+      "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Italian opposition leader accuses Zelenskyy of dragging Italy into war and calls for end to military aid",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067577/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "latvia",
@@ -297,12 +293,17 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 20,
+      "score": 23,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -21,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Pozornost upřená na Polsko. Výbuch v Srbsku odhalil evropskou slabinu",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-pozornost-uprena-na-polsko-vybuch-v-srbsku-odhalil-evropskou-slabinu-322882"
+        }
+      ]
     },
     {
       "id": "portugal",
@@ -347,12 +348,17 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 3,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 11,
+      "headlines": [
+        {
+          "title": "EU split over Russian tourism ban – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "sweden",
@@ -366,23 +372,19 @@
     }
   ],
   "radiation": {
-    "score": 14,
+    "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
+    "trend": "up",
+    "score_change": 3,
     "headlines": [
       {
-        "title": "Russian forces attack Zaporizhzhia again, injuring three more people – photos, video",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067591/"
+        "title": "\"The Russians are near Zaporizhzhia, but there's a catch\": Ukraine's Defence Intelligence posts video of captured soldiers",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067759/"
       },
       {
-        "title": "Six injured in Russian attack on medical facility in Zaporizhzhia – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067566/"
-      },
-      {
-        "title": "Russia destroys shipping museum that housed unique historic vessels on Khortytsia Island in Zaporizhzhia – photo, video",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/13/8067550/"
+        "title": "Four emergency workers injured in Russian drone strike on their vehicle in Zaporizhzhia Oblast",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067698/"
       }
     ]
   }
