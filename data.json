@@ -1,19 +1,27 @@
 {
-  "generated_at": "2026-12-16T15:10:57.700141+00:00",
+  "generated_at": "2026-12-16T22:57:05.693933+00:00",
   "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "up",
+      "score_change": 6,
       "headlines": [
         {
-          "title": "Sněmovna schválila snížení počtu vojáků pro východní křídlo NATO",
-          "link": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-ma-na-programu-zahranicni-mise-armady-380494"
+          "title": "Tusk hodlá přesvědčit V4, aby v nejkritičtější době války podpořila námluvy Ukrajiny s EU",
+          "link": "https://www.novinky.cz/clanek/zahranicni-tusk-chce-presvedcit-lidry-zemi-v4-aby-podporili-rozsireni-pristupovych-rozhovoru-s-ukrajinou-40614314"
+        },
+        {
+          "title": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
+          "link": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154"
+        },
+        {
+          "title": "Česko bude letos nejhorší v NATO, napsal Rutte Babišovi",
+          "link": "https://ct24.ceskatelevize.cz/clanek/svet/cesko-bude-letos-nejhorsi-v-nato-napsal-rutte-babisovi-380540"
         }
       ]
     },
@@ -27,41 +35,36 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-          "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss"
-        },
-        {
-          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-          "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss"
-        },
-        {
           "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
           "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+          "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+          "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+        },
+        {
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
         },
         {
-          "title": "Macron defends Zelenskyy after Trump accuses him of unwillingness to end war",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068042/"
+          "title": "Latvian PM says Trump's accusations against Zelenskyy are a smokescreen",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068101/"
+        },
+        {
+          "title": "Kushner and Witkoff again sidestep question on Russia's invasion of Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068072/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 29,
-      "level": "mirne",
-      "color": "#C98A3B",
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -10,
-      "headlines": [
-        {
-          "title": "The Times: Serbian plant exploded two days before shipping 16 tonnes of explosives to company that supplies weapons to Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068035/"
-        }
-      ]
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "moldova",
@@ -156,23 +159,19 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 14,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "down",
+      "score_change": -11,
       "headlines": [
         {
-          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
         },
         {
           "title": "Macron defends Zelenskyy after Trump accuses him of unwillingness to end war",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068042/"
-        },
-        {
-          "title": "Meeting of anti-ballistic coalition opens in France with Macron and Zelenskyy in attendance",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068027/"
         }
       ]
     },
@@ -182,8 +181,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -199,12 +198,17 @@
     {
       "id": "hungary",
       "name": "Madarsko",
-      "score": 4,
+      "score": 7,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Tusk hodlá přesvědčit V4, aby v nejkritičtější době války podpořila námluvy Ukrajiny s EU",
+          "link": "https://www.novinky.cz/clanek/zahranicni-tusk-chce-presvedcit-lidry-zemi-v4-aby-podporili-rozsireni-pristupovych-rozhovoru-s-ukrajinou-40614314"
+        }
+      ]
     },
     {
       "id": "ireland",
@@ -242,8 +246,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -309,12 +313,17 @@
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 5,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Tusk hodlá přesvědčit V4, aby v nejkritičtější době války podpořila námluvy Ukrajiny s EU",
+          "link": "https://www.novinky.cz/clanek/zahranicni-tusk-chce-presvedcit-lidry-zemi-v4-aby-podporili-rozsireni-pristupovych-rozhovoru-s-ukrajinou-40614314"
+        }
+      ]
     },
     {
       "id": "slovenia",
@@ -332,8 +341,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -348,16 +357,11 @@
     }
   ],
   "radiation": {
-    "score": 8,
+    "score": 5,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
-    "headlines": [
-      {
-        "title": "One killed and three injured in Russian strikes on Zaporizhzhia and surrounding district",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068029/"
-      }
-    ]
+    "trend": "down",
+    "score_change": -3,
+    "headlines": []
   }
 }
