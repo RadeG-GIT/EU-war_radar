@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-16T03:33:35.424437+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-16T15:10:57.700141+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 9,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 6,
+      "trend": "down",
+      "score_change": -3,
       "headlines": [
-        {
-          "title": "Sněmovna schválila plán zahraničních misí. Počet vojáků na obranu východního křídla NATO klesne",
-          "link": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv"
-        },
         {
           "title": "Sněmovna schválila snížení počtu vojáků pro východní křídlo NATO",
           "link": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-ma-na-programu-zahranicni-mise-armady-380494"
@@ -31,39 +27,39 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
+          "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+          "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss"
         },
         {
-          "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss"
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss"
         },
         {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-          "link": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
         },
         {
-          "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-          "link": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
+          "title": "Macron defends Zelenskyy after Trump accuses him of unwillingness to end war",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068042/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 39,
+      "score": 29,
       "level": "mirne",
       "color": "#C98A3B",
       "trend": "down",
-      "score_change": -58,
+      "score_change": -10,
       "headlines": [
         {
-          "title": "Residents return to wrecked homes after deadly Serbia factory blast",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss"
+          "title": "The Times: Serbian plant exploded two days before shipping 16 tonnes of explosives to company that supplies weapons to Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068035/"
         }
       ]
     },
@@ -93,8 +89,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -133,8 +129,8 @@
       "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -153,34 +149,42 @@
       "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
+      "score": 14,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+        },
+        {
+          "title": "Macron defends Zelenskyy after Trump accuses him of unwillingness to end war",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068042/"
+        },
+        {
+          "title": "Meeting of anti-ballistic coalition opens in France with Macron and Zelenskyy in attendance",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068027/"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "name": "Nemecko",
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
       "score_change": -3,
       "headlines": []
-    },
-    {
-      "id": "germany",
-      "name": "Nemecko",
-      "score": 8,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Apartment evictions spark violent clashes in Berlin",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss"
-        }
-      ]
     },
     {
       "id": "greece",
@@ -235,17 +239,12 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 18,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Zelenskyj přehání. Rusové si nemůžou dovolit v Kaliningradu nasadit 40 tisíc vojáků, tvrdí Litva",
-          "link": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-prehani-rusove-si-nemuzou-dovolit-v-kaliningradu-nasadit-40-tisic-vojaku-tvrdi-litva-40614003"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "luxembourg",
@@ -283,8 +282,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -310,17 +309,12 @@
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 8,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Ve válce nejvíc trpí nevinní, proto nepodpoříme další půjčku Kyjevu, říká slovenský poslanec Kéry",
-          "link": "https://www.irozhlas.cz/zpravy-svet/ve-valce-nejvic-trpi-nevinni-proto-nepodporime-dalsi-pujcku-kyjevu-rika_2612151820_elv"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "slovenia",
@@ -335,17 +329,12 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 12,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -2,
-      "headlines": [
-        {
-          "title": "Barcelona team bus attacked by Zaragoza fans",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss"
-        }
-      ]
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "sweden",
@@ -362,12 +351,12 @@
     "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -9,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
-        "title": "Russia attacks Zaporizhzhia again: public transport and city centre hit, several injured – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/15/8067921/"
+        "title": "One killed and three injured in Russian strikes on Zaporizhzhia and surrounding district",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068029/"
       }
     ]
   }
