@@ -1,16 +1,25 @@
 {
-  "generated_at": "2026-12-15T04:42:13.438350+00:00",
-  "overall_score": 15,
+  "generated_at": "2026-12-16T03:33:35.424437+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 3,
+      "score": 9,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 6,
+      "headlines": [
+        {
+          "title": "Sněmovna schválila plán zahraničních misí. Počet vojáků na obranu východního křídla NATO klesne",
+          "link": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv"
+        },
+        {
+          "title": "Sněmovna schválila snížení počtu vojáků pro východní křídlo NATO",
+          "link": "https://ct24.ceskatelevize.cz/clanek/domaci/snemovna-ma-na-programu-zahranicni-mise-armady-380494"
+        }
+      ]
     },
     {
       "id": "ukraine",
@@ -22,51 +31,39 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
         },
         {
-          "title": "EU split over Russian tourism ban – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+          "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss"
         },
         {
-          "title": "German chancellor: Putin is stalling and inventing new excuses to prolong war in Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067762/"
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "\"The Russians are near Zaporizhzhia, but there's a catch\": Ukraine's Defence Intelligence posts video of captured soldiers",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067759/"
+          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+          "link": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
         },
         {
-          "title": "UK PM on war in Ukraine: One person could stop the killing now",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067753/"
+          "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+          "link": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 97,
-      "level": "kriticke",
-      "color": "#9C3B37",
+      "score": 39,
+      "level": "mirne",
+      "color": "#C98A3B",
       "trend": "down",
-      "score_change": -3,
+      "score_change": -58,
       "headlines": [
         {
-          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
-          "link": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return"
-        },
-        {
-          "title": "EU split over Russian tourism ban – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+          "title": "Residents return to wrecked homes after deadly Serbia factory blast",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss"
         }
       ]
     },
@@ -93,17 +90,12 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 14,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 11,
-      "headlines": [
-        {
-          "title": "EU split over Russian tourism ban – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
-        }
-      ]
+      "trend": "down",
+      "score_change": -11,
+      "headlines": []
     },
     {
       "id": "bulgaria",
@@ -138,17 +130,12 @@
     {
       "id": "denmark",
       "name": "Dansko",
-      "score": 15,
+      "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 11,
-      "headlines": [
-        {
-          "title": "EU split over Russian tourism ban – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
-        }
-      ]
+      "trend": "down",
+      "score_change": -11,
+      "headlines": []
     },
     {
       "id": "estonia",
@@ -163,42 +150,37 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 21,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 11,
-      "headlines": [
-        {
-          "title": "EU split over Russian tourism ban – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
-        }
-      ]
+      "trend": "down",
+      "score_change": -11,
+      "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 8,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
-        }
-      ]
-    },
-    {
-      "id": "germany",
-      "name": "Nemecko",
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -16,
+      "score_change": -3,
       "headlines": []
+    },
+    {
+      "id": "germany",
+      "name": "Nemecko",
+      "score": 8,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Apartment evictions spark violent clashes in Berlin",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "greece",
@@ -236,8 +218,8 @@
       "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -253,12 +235,17 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Zelenskyj přehání. Rusové si nemůžou dovolit v Kaliningradu nasadit 40 tisíc vojáků, tvrdí Litva",
+          "link": "https://www.novinky.cz/clanek/valka-na-ukrajine-zelenskyj-prehani-rusove-si-nemuzou-dovolit-v-kaliningradu-nasadit-40-tisic-vojaku-tvrdi-litva-40614003"
+        }
+      ]
     },
     {
       "id": "luxembourg",
@@ -293,17 +280,12 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 23,
+      "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Pozornost upřená na Polsko. Výbuch v Srbsku odhalil evropskou slabinu",
-          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-pozornost-uprena-na-polsko-vybuch-v-srbsku-odhalil-evropskou-slabinu-322882"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "portugal",
@@ -328,12 +310,17 @@
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 5,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Ve válce nejvíc trpí nevinní, proto nepodpoříme další půjčku Kyjevu, říká slovenský poslanec Kéry",
+          "link": "https://www.irozhlas.cz/zpravy-svet/ve-valce-nejvic-trpi-nevinni-proto-nepodporime-dalsi-pujcku-kyjevu-rika_2612151820_elv"
+        }
+      ]
     },
     {
       "id": "slovenia",
@@ -348,15 +335,15 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 14,
+      "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 11,
+      "trend": "down",
+      "score_change": -2,
       "headlines": [
         {
-          "title": "EU split over Russian tourism ban – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+          "title": "Barcelona team bus attacked by Zaragoza fans",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss"
         }
       ]
     },
@@ -372,19 +359,15 @@
     }
   ],
   "radiation": {
-    "score": 17,
+    "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 3,
+    "trend": "down",
+    "score_change": -9,
     "headlines": [
       {
-        "title": "\"The Russians are near Zaporizhzhia, but there's a catch\": Ukraine's Defence Intelligence posts video of captured soldiers",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067759/"
-      },
-      {
-        "title": "Four emergency workers injured in Russian drone strike on their vehicle in Zaporizhzhia Oblast",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/14/8067698/"
+        "title": "Russia attacks Zaporizhzhia again: public transport and city centre hit, several injured – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/15/8067921/"
       }
     ]
   }
