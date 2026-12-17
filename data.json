@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:57:05.693933+00:00",
+  "generated_at": "2026-12-17T05:10:30.252228+00:00",
   "overall_score": 11,
   "hotspots": [
     {
@@ -8,8 +8,8 @@
       "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 6,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Tusk hodlá přesvědčit V4, aby v nejkritičtější době války podpořila námluvy Ukrajiny s EU",
@@ -43,16 +43,16 @@
           "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
         },
         {
+          "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+          "link": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives"
+        },
+        {
           "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
         },
         {
           "title": "Latvian PM says Trump's accusations against Zelenskyy are a smokescreen",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068101/"
-        },
-        {
-          "title": "Kushner and Witkoff again sidestep question on Russia's invasion of Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068072/"
         }
       ]
     },
@@ -62,8 +62,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -162,8 +162,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
@@ -201,8 +201,8 @@
       "score": 7,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Tusk hodlá přesvědčit V4, aby v nejkritičtější době války podpořila námluvy Ukrajiny s EU",
@@ -316,8 +316,8 @@
       "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Tusk hodlá přesvědčit V4, aby v nejkritičtější době války podpořila námluvy Ukrajiny s EU",
@@ -360,8 +360,8 @@
     "score": 5,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -3,
+    "trend": "same",
+    "score_change": 0,
     "headlines": []
   }
 }
