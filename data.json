@@ -1,23 +1,19 @@
 {
-  "generated_at": "2026-12-17T05:10:30.252228+00:00",
+  "generated_at": "2026-12-17T14:56:49.480585+00:00",
   "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 12,
+      "score": 9,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "down",
+      "score_change": -3,
       "headlines": [
         {
-          "title": "Tusk hodlá přesvědčit V4, aby v nejkritičtější době války podpořila námluvy Ukrajiny s EU",
-          "link": "https://www.novinky.cz/clanek/zahranicni-tusk-chce-presvedcit-lidry-zemi-v4-aby-podporili-rozsireni-pristupovych-rozhovoru-s-ukrajinou-40614314"
-        },
-        {
-          "title": "Jste nejhorší v NATO, vyčinil Rutte Babišově vládě nízké výdaje na obranu",
-          "link": "https://www.seznamzpravy.cz/clanek/domaci-politika-jste-nejhorsi-v-nato-vycinil-rutte-babisove-vlade-nizke-vydaje-na-obranu-323154"
+          "title": "Babiš vyhrál volby s velkou lží, říká Fiala",
+          "link": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-jsme-opet-cernym-pasazerem-nato-fiala-odpovida-323156"
         },
         {
           "title": "Česko bude letos nejhorší v NATO, napsal Rutte Babišovi",
@@ -28,43 +24,48 @@
     {
       "id": "ukraine",
       "name": "Ukrajina",
-      "score": 100,
+      "score": 88,
       "level": "kriticke",
       "color": "#9C3B37",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "down",
+      "score_change": -12,
       "headlines": [
         {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+          "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+          "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
         },
         {
-          "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-          "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
         },
         {
-          "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
-          "link": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives"
+          "title": "Ukrainian Premier League office in Kyiv damaged in Russian attack – photos",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068212/"
         },
         {
-          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+          "title": "Ukrainian anti-corruption agencies sign memorandum of cooperation with 3rd Army Corps' foundation",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068189/"
         },
         {
-          "title": "Latvian PM says Trump's accusations against Zelenskyy are a smokescreen",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068101/"
+          "title": "Ukrainian forces strike Ryazan oil refinery: two crude distillation units catch fire",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068187/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 25,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 5,
+      "headlines": [
+        {
+          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+        }
+      ]
     },
     {
       "id": "moldova",
@@ -89,12 +90,21 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 3,
+      "score": 13,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 10,
+      "headlines": [
+        {
+          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+        },
+        {
+          "title": "EU approves 22nd Russia sanctions package and extends restrictions until December 2029",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068190/"
+        }
+      ]
     },
     {
       "id": "bulgaria",
@@ -159,21 +169,12 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 3,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
-        },
-        {
-          "title": "Macron defends Zelenskyy after Trump accuses him of unwillingness to end war",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/16/8068042/"
-        }
-      ]
+      "trend": "up",
+      "score_change": 2,
+      "headlines": []
     },
     {
       "id": "germany",
@@ -198,17 +199,12 @@
     {
       "id": "hungary",
       "name": "Madarsko",
-      "score": 7,
+      "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Tusk hodlá přesvědčit V4, aby v nejkritičtější době války podpořila námluvy Ukrajiny s EU",
-          "link": "https://www.novinky.cz/clanek/zahranicni-tusk-chce-presvedcit-lidry-zemi-v4-aby-podporili-rozsireni-pristupovych-rozhovoru-s-ukrajinou-40614314"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ireland",
@@ -313,17 +309,12 @@
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 8,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Tusk hodlá přesvědčit V4, aby v nejkritičtější době války podpořila námluvy Ukrajiny s EU",
-          "link": "https://www.novinky.cz/clanek/zahranicni-tusk-chce-presvedcit-lidry-zemi-v4-aby-podporili-rozsireni-pristupovych-rozhovoru-s-ukrajinou-40614314"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "slovenia",
@@ -357,11 +348,20 @@
     }
   ],
   "radiation": {
-    "score": 5,
+    "score": 11,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
-    "headlines": []
+    "trend": "up",
+    "score_change": 6,
+    "headlines": [
+      {
+        "title": "Russians attack three districts of Zaporizhzhia: eight injured, kindergarten hit – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068188/"
+      },
+      {
+        "title": "Ukraine's Air Assault Forces commander on Russian general's falsified reports: If I were him, I would have shot myself",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068164/"
+      }
+    ]
   }
 }
