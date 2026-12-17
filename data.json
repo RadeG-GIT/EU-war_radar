@@ -1,19 +1,23 @@
 {
-  "generated_at": "2026-12-17T14:56:49.480585+00:00",
+  "generated_at": "2026-12-17T20:23:37.995871+00:00",
   "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 9,
+      "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "up",
+      "score_change": 3,
       "headlines": [
         {
-          "title": "Babiš vyhrál volby s velkou lží, říká Fiala",
-          "link": "https://www.seznamzpravy.cz/clanek/audio-podcast-ptam-se-ja-jsme-opet-cernym-pasazerem-nato-fiala-odpovida-323156"
+          "title": "Macinka poslal na obranu diplomatku z NATO",
+          "link": "https://www.novinky.cz/clanek/domaci-macinka-poslal-na-obranu-diplomatku-z-nato-40614484"
+        },
+        {
+          "title": "Jsme nejhorší, uznal Babiš po výtce šéfa NATO Rutteho",
+          "link": "https://www.seznamzpravy.cz/clanek/domaci-politika-jsme-nejhorsi-uznal-babis-po-vytce-sefa-nato-rutteho-323258"
         },
         {
           "title": "Česko bude letos nejhorší v NATO, napsal Rutte Babišovi",
@@ -24,31 +28,31 @@
     {
       "id": "ukraine",
       "name": "Ukrajina",
-      "score": 88,
+      "score": 100,
       "level": "kriticke",
       "color": "#9C3B37",
-      "trend": "down",
-      "score_change": -12,
+      "trend": "up",
+      "score_change": 12,
       "headlines": [
         {
-          "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-          "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
-        },
-        {
-          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
         },
         {
-          "title": "Ukrainian Premier League office in Kyiv damaged in Russian attack – photos",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068212/"
+          "title": "European Commission to allocate another €3.2bn in loans for defence projects with Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068264/"
         },
         {
-          "title": "Ukrainian anti-corruption agencies sign memorandum of cooperation with 3rd Army Corps' foundation",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068189/"
+          "title": "Putin decorates Russians responsible for war crimes in Ukraine – investigation",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068254/"
         },
         {
-          "title": "Ukrainian forces strike Ryazan oil refinery: two crude distillation units catch fire",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068187/"
+          "title": "Israel increases defence export licences to Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068252/"
+        },
+        {
+          "title": "Ukrainian strike on Morozov Plant in Russia disrupts production of 250 Iskander and Yars missiles",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068235/"
         }
       ]
     },
@@ -58,11 +62,11 @@
       "score": 25,
       "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 5,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
-          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
         }
       ]
@@ -93,11 +97,11 @@
       "score": 13,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 10,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
-          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
           "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
         },
         {
@@ -172,8 +176,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 2,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -202,8 +206,8 @@
       "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -299,12 +303,17 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Rumunsko překazilo několik pokusů o sabotáž. Za plánovanými útoky má stát Moskva",
+          "link": "https://www.irozhlas.cz/zpravy-svet/rumunsko-prekazilo-nekolik-pokusu-o-sabotaz-za-planovanymi-utoky-ma-stat-moskva_2612172115_bod"
+        }
+      ]
     },
     {
       "id": "slovakia",
@@ -312,8 +321,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -351,16 +360,16 @@
     "score": 11,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 6,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
+      {
+        "title": "Russian forces target rescue workers in repeat strike in Zaporizhzhia, injuring five",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068261/"
+      },
       {
         "title": "Russians attack three districts of Zaporizhzhia: eight injured, kindergarten hit – photos",
         "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068188/"
-      },
-      {
-        "title": "Ukraine's Air Assault Forces commander on Russian general's falsified reports: If I were him, I would have shot myself",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068164/"
       }
     ]
   }
