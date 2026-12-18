@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:47:16.576828+00:00",
-  "overall_score": 11,
+  "generated_at": "2026-12-18T20:23:44.424232+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
@@ -8,8 +8,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -22,14 +22,6 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-          "link": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss"
-        },
-        {
-          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-          "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
-        },
-        {
           "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
           "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
         },
@@ -38,20 +30,33 @@
           "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
         },
         {
-          "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-          "link": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
+          "title": "One killed and four injured in Russian bombardment on Donetsk Oblast",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068431/"
+        },
+        {
+          "title": "Journalists identify two Russian influencer pilots who hit Ukraine with guided aerial bombs",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068418/"
+        },
+        {
+          "title": "Zelenskyy: Ukraine has received new package of interceptor missiles from partners",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068420/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -5,
-      "headlines": []
+      "score": 39,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 19,
+      "headlines": [
+        {
+          "title": "Serbia raises death toll from arms factory explosions to 16 people",
+          "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "moldova",
@@ -79,8 +84,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -10,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -146,25 +151,30 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 5,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Kanada odmítla vydat do Francie muže odsouzeného za útok na synagogu z roku 1980",
+          "link": "https://www.irozhlas.cz/zpravy-svet/kanada-odmitla-vydat-do-francie-muze-odsouzeneho-za-utok-na-synagogu-z-roku-1980_2612182048_cen"
+        }
+      ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 12,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 7,
+      "trend": "down",
+      "score_change": -4,
       "headlines": [
         {
-          "title": "Over 30,000 Ukrainian troops trained in Germany since autumn 2022",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068323/"
+          "title": "Miliband warns US against renewing hostilities against Iran",
+          "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
         }
       ]
     },
@@ -281,12 +291,21 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 15,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -15,
-      "headlines": []
+      "score": 41,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 26,
+      "headlines": [
+        {
+          "title": "Drone strikes tanker in Black Sea off coast of Romania",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068438/"
+        },
+        {
+          "title": "Romania reports violation of airspace by two objects",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068409/"
+        }
+      ]
     },
     {
       "id": "slovakia",
@@ -330,23 +349,15 @@
     }
   ],
   "radiation": {
-    "score": 14,
+    "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 6,
+    "trend": "down",
+    "score_change": -6,
     "headlines": [
       {
-        "title": "Ballet dancer Natalia Korobochka killed in Russian attack on Zaporizhzhia",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068375/"
-      },
-      {
-        "title": "Three injured in Russian strikes on Zaporizhzhia",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068361/"
-      },
-      {
-        "title": "Russia keeps Zaporizhzhia Nuclear Power Plant in unsafe condition while bringing it under Russian law",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068354/"
+        "title": "Russian strike sets wooden Ukrainian church ablaze",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss"
       }
     ]
   }
