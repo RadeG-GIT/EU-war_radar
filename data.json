@@ -1,29 +1,16 @@
 {
-  "generated_at": "2026-12-18T04:37:39.240451+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-18T14:47:16.576828+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 12,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Macinka poslal na obranu diplomatku z NATO",
-          "link": "https://www.novinky.cz/clanek/domaci-macinka-poslal-na-obranu-diplomatku-z-nato-40614484"
-        },
-        {
-          "title": "Jsme nejhorší, uznal Babiš po výtce šéfa NATO Rutteho",
-          "link": "https://www.seznamzpravy.cz/clanek/domaci-politika-jsme-nejhorsi-uznal-babis-po-vytce-sefa-nato-rutteho-323258"
-        },
-        {
-          "title": "Česko bude letos nejhorší v NATO, napsal Rutte Babišovi",
-          "link": "https://ct24.ceskatelevize.cz/clanek/svet/cesko-bude-letos-nejhorsi-v-nato-napsal-rutte-babisovi-380540"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -35,41 +22,36 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+          "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+          "link": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss"
         },
         {
-          "title": "European Commission to allocate another €3.2bn in loans for defence projects with Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068264/"
+          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
         },
         {
-          "title": "Putin decorates Russians responsible for war crimes in Ukraine – investigation",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068254/"
+          "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+          "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
         },
         {
-          "title": "Israel increases defence export licences to Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068252/"
+          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+          "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
         },
         {
-          "title": "Ukrainian strike on Morozov Plant in Russia disrupts production of 250 Iskander and Yars missiles",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068235/"
+          "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+          "link": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 25,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
-        }
-      ]
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -5,
+      "headlines": []
     },
     {
       "id": "moldova",
@@ -94,21 +76,12 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 13,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
-        },
-        {
-          "title": "EU approves 22nd Russia sanctions package and extends restrictions until December 2029",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068190/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -10,
+      "headlines": []
     },
     {
       "id": "bulgaria",
@@ -183,12 +156,17 @@
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 5,
+      "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 7,
+      "headlines": [
+        {
+          "title": "Over 30,000 Ukrainian troops trained in Germany since autumn 2022",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068323/"
+        }
+      ]
     },
     {
       "id": "greece",
@@ -303,25 +281,12 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 30,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 12,
-      "headlines": [
-        {
-          "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
-          "link": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss"
-        },
-        {
-          "title": "Romania uncovers Russian attempts to attack defence and energy facilities",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068276/"
-        },
-        {
-          "title": "Rumunsko překazilo několik pokusů o sabotáž. Za plánovanými útoky má stát Moskva",
-          "link": "https://www.irozhlas.cz/zpravy-svet/rumunsko-prekazilo-nekolik-pokusu-o-sabotaz-za-planovanymi-utoky-ma-stat-moskva_2612172115_bod"
-        }
-      ]
+      "score": 15,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -15,
+      "headlines": []
     },
     {
       "id": "slovakia",
@@ -365,15 +330,23 @@
     }
   ],
   "radiation": {
-    "score": 8,
+    "score": 14,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -3,
+    "trend": "up",
+    "score_change": 6,
     "headlines": [
       {
-        "title": "Russian forces target rescue workers in repeat strike in Zaporizhzhia, injuring five",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/17/8068261/"
+        "title": "Ballet dancer Natalia Korobochka killed in Russian attack on Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068375/"
+      },
+      {
+        "title": "Three injured in Russian strikes on Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068361/"
+      },
+      {
+        "title": "Russia keeps Zaporizhzhia Nuclear Power Plant in unsafe condition while bringing it under Russian law",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068354/"
       }
     ]
   }
