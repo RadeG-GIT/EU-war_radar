@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-19T13:55:37.794728+00:00",
-  "overall_score": 11,
+  "generated_at": "2026-12-19T19:37:11.800266+00:00",
+  "overall_score": 13,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Slovinsko po Rutteho výtce přidalo na obranu. Česko zatím chystá odpověď",
+          "link": "https://www.novinky.cz/clanek/domaci-slovinsko-po-rutteho-vytce-pridalo-na-obranu-cesko-zatim-chysta-odpoved-40614685"
+        }
+      ]
     },
     {
       "id": "ukraine",
@@ -26,32 +31,37 @@
           "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
         },
         {
-          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-          "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-          "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Zaporizhzhia's air defence strengthened – Ukrainian military",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068513/"
+          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+          "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
         },
         {
-          "title": "Over 10,000 Russian casualties from Ukraine's Unmanned Systems Forces in December so far",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068505/"
+          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+          "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 29,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "US intelligence blames Russia's GRU for detonation at Serbian explosives plant – NYT",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068537/"
+        }
+      ]
     },
     {
       "id": "moldova",
@@ -146,15 +156,19 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 8,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -6,
+      "trend": "up",
+      "score_change": 3,
       "headlines": [
         {
-          "title": "France deploys police nationwide ahead of cost-of-living protests",
+          "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
           "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
+        },
+        {
+          "title": "Police and courts crack down on France’s pre-Christmas protests",
+          "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
         }
       ]
     },
@@ -164,8 +178,8 @@
       "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Miliband warns US against renewing hostilities against Iran",
@@ -290,12 +304,20 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 37,
-      "level": "mirne",
+      "score": 59,
+      "level": "zvysene",
       "color": "#C98A3B",
-      "trend": "down",
-      "score_change": -13,
+      "trend": "up",
+      "score_change": 22,
       "headlines": [
+        {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Romanian pilots shoot down drone over Black Sea",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068526/"
+        },
         {
           "title": "Attack on three ships near Romania proves Russia doesn't want to end war, says Ukrainian foreign minister",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068495/"
@@ -303,6 +325,10 @@
         {
           "title": "Romania holds security meeting with president after drone strikes on three ships",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068487/"
+        },
+        {
+          "title": "Rumunsko nad Černým mořem sestřelilo dron. Země kvůli útokům opakovaně kritizuje Rusko",
+          "link": "https://www.irozhlas.cz/zpravy-svet/rumunsko-nad-cernym-morem-sestrelilo-dron-zeme-kvuli-utokum-opakovane-kritizuje_2612191610_jos"
         }
       ]
     },
@@ -319,12 +345,17 @@
     {
       "id": "slovenia",
       "name": "Slovinsko",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Slovinsko po Rutteho výtce přidalo na obranu. Česko zatím chystá odpověď",
+          "link": "https://www.novinky.cz/clanek/domaci-slovinsko-po-rutteho-vytce-pridalo-na-obranu-cesko-zatim-chysta-odpoved-40614685"
+        }
+      ]
     },
     {
       "id": "spain",
@@ -348,15 +379,23 @@
     }
   ],
   "radiation": {
-    "score": 17,
+    "score": 23,
     "level": "nizke",
     "color": "#4C8C6B",
     "trend": "up",
-    "score_change": 12,
+    "score_change": 6,
     "headlines": [
+      {
+        "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
+      },
       {
         "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
         "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
+      },
+      {
+        "title": "Russia attacks Zaporizhzhia again: apartment building catches fire, houses damaged, one death and injuries reported – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068530/"
       },
       {
         "title": "Zaporizhzhia's air defence strengthened – Ukrainian military",
