@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T04:29:47.624106+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-19T13:55:37.794728+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
+          "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+          "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
+        },
+        {
+          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+          "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+        },
+        {
           "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
           "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
         },
         {
-          "title": "One killed and four injured in Russian bombardment on Donetsk Oblast",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068431/"
+          "title": "Zaporizhzhia's air defence strengthened – Ukrainian military",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068513/"
         },
         {
-          "title": "Journalists identify two Russian influencer pilots who hit Ukraine with guided aerial bombs",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068418/"
-        },
-        {
-          "title": "Zelenskyy: Ukraine has received new package of interceptor missiles from partners",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068420/"
-        },
-        {
-          "title": "Ukrainian troops destroy Arctic version of Tor surface-to-air missile system in Russia with drone – video",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068394/"
+          "title": "Over 10,000 Russian casualties from Ukraine's Unmanned Systems Forces in December so far",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068505/"
         }
       ]
     },
@@ -49,8 +49,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -19,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -146,30 +146,34 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 14,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "down",
+      "score_change": -6,
       "headlines": [
         {
-          "title": "Kanada odmítla vydat do Francie muže odsouzeného za útok na synagogu z roku 1980",
-          "link": "https://www.irozhlas.cz/zpravy-svet/kanada-odmitla-vydat-do-francie-muze-odsouzeneho-za-utok-na-synagogu-z-roku-1980_2612182048_cen"
+          "title": "France deploys police nationwide ahead of cost-of-living protests",
+          "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
         }
       ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 8,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "up",
+      "score_change": 3,
       "headlines": [
         {
           "title": "Miliband warns US against renewing hostilities against Iran",
           "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
+        },
+        {
+          "title": "Německo dělá vše pro bezpečí na vánočních trzích, uvedl Merz na výročí atentátu",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-nemecko-dela-vse-pro-bezpeci-na-vanocnich-trzich-uvedl-merz-na-vyroci-atentatu-323392"
         }
       ]
     },
@@ -286,23 +290,19 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 50,
-      "level": "zvysene",
+      "score": 37,
+      "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "down",
+      "score_change": -13,
       "headlines": [
         {
-          "title": "Drones hit three ships off Romania, leaving one captain missing",
-          "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+          "title": "Attack on three ships near Romania proves Russia doesn't want to end war, says Ukrainian foreign minister",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068495/"
         },
         {
-          "title": "Drone strikes tanker in Black Sea off coast of Romania",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068438/"
-        },
-        {
-          "title": "Romania reports violation of airspace by two objects",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068409/"
+          "title": "Romania holds security meeting with president after drone strikes on three ships",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068487/"
         }
       ]
     },
@@ -348,11 +348,28 @@
     }
   ],
   "radiation": {
-    "score": 5,
+    "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -3,
-    "headlines": []
+    "trend": "up",
+    "score_change": 12,
+    "headlines": [
+      {
+        "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+        "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
+      },
+      {
+        "title": "Zaporizhzhia's air defence strengthened – Ukrainian military",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068513/"
+      },
+      {
+        "title": "One person killed, three injured in two more Russian attacks on Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068508/"
+      },
+      {
+        "title": "Russians attack mobile air defence unit in Zaporizhzhia with self-guided drone – videos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068490/"
+      }
+    ]
   }
 }
