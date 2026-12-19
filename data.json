@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:23:44.424232+00:00",
+  "generated_at": "2026-12-19T04:29:47.624106+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -22,10 +22,6 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-          "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
-        },
-        {
           "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
           "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
         },
@@ -40,23 +36,22 @@
         {
           "title": "Zelenskyy: Ukraine has received new package of interceptor missiles from partners",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068420/"
+        },
+        {
+          "title": "Ukrainian troops destroy Arctic version of Tor surface-to-air missile system in Russia with drone – video",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068394/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 39,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 19,
-      "headlines": [
-        {
-          "title": "Serbia raises death toll from arms factory explosions to 16 people",
-          "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss"
-        }
-      ]
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -19,
+      "headlines": []
     },
     {
       "id": "moldova",
@@ -154,8 +149,8 @@
       "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Kanada odmítla vydat do Francie muže odsouzeného za útok na synagogu z roku 1980",
@@ -169,8 +164,8 @@
       "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -4,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Miliband warns US against renewing hostilities against Iran",
@@ -291,12 +286,16 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 41,
-      "level": "mirne",
+      "score": 50,
+      "level": "zvysene",
       "color": "#C98A3B",
       "trend": "up",
-      "score_change": 26,
+      "score_change": 9,
       "headlines": [
+        {
+          "title": "Drones hit three ships off Romania, leaving one captain missing",
+          "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+        },
         {
           "title": "Drone strikes tanker in Black Sea off coast of Romania",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/18/8068438/"
@@ -349,16 +348,11 @@
     }
   ],
   "radiation": {
-    "score": 8,
+    "score": 5,
     "level": "nizke",
     "color": "#4C8C6B",
     "trend": "down",
-    "score_change": -6,
-    "headlines": [
-      {
-        "title": "Russian strike sets wooden Ukrainian church ablaze",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss"
-      }
-    ]
+    "score_change": -3,
+    "headlines": []
   }
 }
