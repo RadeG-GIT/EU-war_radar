@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:37:11.800266+00:00",
+  "generated_at": "2026-12-19T22:51:30.027787+00:00",
   "overall_score": 13,
   "hotspots": [
     {
@@ -8,8 +8,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Slovinsko po Rutteho výtce přidalo na obranu. Česko zatím chystá odpověď",
@@ -27,10 +27,6 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-          "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
-        },
-        {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         },
@@ -45,6 +41,10 @@
         {
           "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
           "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+        },
+        {
+          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+          "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
         }
       ]
     },
@@ -54,8 +54,8 @@
       "score": 29,
       "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "US intelligence blames Russia's GRU for detonation at Serbian explosives plant – NYT",
@@ -156,21 +156,12 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 11,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
-          "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
-        },
-        {
-          "title": "Police and courts crack down on France’s pre-Christmas protests",
-          "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
-        }
-      ]
+      "trend": "down",
+      "score_change": -6,
+      "headlines": []
     },
     {
       "id": "germany",
@@ -307,8 +298,8 @@
       "score": 59,
       "level": "zvysene",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 22,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -348,8 +339,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Slovinsko po Rutteho výtce přidalo na obranu. Česko zatím chystá odpověď",
@@ -360,12 +351,17 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+          "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "sweden",
@@ -379,19 +375,15 @@
     }
   ],
   "radiation": {
-    "score": 23,
+    "score": 20,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 6,
+    "trend": "down",
+    "score_change": -3,
     "headlines": [
       {
         "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
         "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
-      },
-      {
-        "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-        "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
       },
       {
         "title": "Russia attacks Zaporizhzhia again: apartment building catches fire, houses damaged, one death and injuries reported – photos",
