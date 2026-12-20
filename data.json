@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-20T04:14:56.610524+00:00",
-  "overall_score": 13,
+  "generated_at": "2026-12-20T14:10:18.497133+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Slovinsko po Rutteho výtce přidalo na obranu. Česko zatím chystá odpověď",
-          "link": "https://www.novinky.cz/clanek/domaci-slovinsko-po-rutteho-vytce-pridalo-na-obranu-cesko-zatim-chysta-odpoved-40614685"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -27,6 +22,10 @@
       "score_change": 0,
       "headlines": [
         {
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss"
+        },
+        {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         },
@@ -35,35 +34,27 @@
           "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+        },
+        {
           "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
           "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
-        },
-        {
-          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-          "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
-        },
-        {
-          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-          "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 48,
-      "level": "zvysene",
+      "score": 39,
+      "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 19,
+      "trend": "down",
+      "score_change": -9,
       "headlines": [
         {
           "title": "Serbia seeks international help to investigate factory explosion",
           "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "US intelligence blames Russia's GRU for detonation at Serbian explosives plant – NYT",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068537/"
         }
       ]
     },
@@ -130,12 +121,17 @@
     {
       "id": "denmark",
       "name": "Dansko",
-      "score": 4,
+      "score": 7,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Británie jedná s Estonskem a Litvou o společné obranné iniciativě. Spustit ji chce už v příštím roce",
+          "link": "https://www.irozhlas.cz/zpravy-svet/britanie-jedna-s-estonskem-a-litvou-o-spolecne-obranne-iniciative-spustit-ji_2612200946_tez"
+        }
+      ]
     },
     {
       "id": "estonia",
@@ -170,19 +166,15 @@
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 11,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "down",
+      "score_change": -3,
       "headlines": [
         {
-          "title": "Miliband warns US against renewing hostilities against Iran",
-          "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
-        },
-        {
-          "title": "Německo dělá vše pro bezpečí na vánočních trzích, uvedl Merz na výročí atentátu",
-          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-nemecko-dela-vse-pro-bezpeci-na-vanocnich-trzich-uvedl-merz-na-vyroci-atentatu-323392"
+          "title": "Británie jedná s Estonskem a Litvou o společné obranné iniciativě. Spustit ji chce už v příštím roce",
+          "link": "https://www.irozhlas.cz/zpravy-svet/britanie-jedna-s-estonskem-a-litvou-o-spolecne-obranne-iniciative-spustit-ji_2612200946_tez"
         }
       ]
     },
@@ -229,12 +221,17 @@
     {
       "id": "latvia",
       "name": "Lotyssko",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Latvia hands back historical documents taken from Ukraine by Nazis during World War II",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068608/"
+        }
+      ]
     },
     {
       "id": "lithuania",
@@ -279,12 +276,21 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 26,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 6,
+      "headlines": [
+        {
+          "title": "Británie jedná s Estonskem a Litvou o společné obranné iniciativě. Spustit ji chce už v příštím roce",
+          "link": "https://www.irozhlas.cz/zpravy-svet/britanie-jedna-s-estonskem-a-litvou-o-spolecne-obranne-iniciative-spustit-ji_2612200946_tez"
+        },
+        {
+          "title": "Deset minut před zásahem odešli z ložnice. Polští manželé už mají nový dům",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-deset-minut-pred-zasahem-odesli-z-loznice-polsti-manzele-uz-maji-novy-dum-323395"
+        }
+      ]
     },
     {
       "id": "portugal",
@@ -299,31 +305,19 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 59,
-      "level": "zvysene",
-      "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
+      "score": 21,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -38,
       "headlines": [
         {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Romanian pilots shoot down drone over Black Sea",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068526/"
-        },
-        {
-          "title": "Attack on three ships near Romania proves Russia doesn't want to end war, says Ukrainian foreign minister",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068495/"
-        },
-        {
-          "title": "Romania holds security meeting with president after drone strikes on three ships",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068487/"
-        },
-        {
-          "title": "Rumunsko nad Černým mořem sestřelilo dron. Země kvůli útokům opakovaně kritizuje Rusko",
-          "link": "https://www.irozhlas.cz/zpravy-svet/rumunsko-nad-cernym-morem-sestrelilo-dron-zeme-kvuli-utokum-opakovane-kritizuje_2612191610_jos"
+          "title": "Rumunsko sestřelilo ve svém vzdušném prostoru dron",
+          "link": "https://ct24.ceskatelevize.cz/clanek/svet/rumunsko-sestrelilo-ve-svem-vzdusnem-prostoru-dron-380615"
         }
       ]
     },
@@ -340,32 +334,22 @@
     {
       "id": "slovenia",
       "name": "Slovinsko",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Slovinsko po Rutteho výtce přidalo na obranu. Česko zatím chystá odpověď",
-          "link": "https://www.novinky.cz/clanek/domaci-slovinsko-po-rutteho-vytce-pridalo-na-obranu-cesko-zatim-chysta-odpoved-40614685"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-          "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "sweden",
@@ -382,24 +366,24 @@
     "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -3,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
-        "title": "Russia attacks Zaporizhzhia again: apartment building catches fire, houses damaged, one death and injuries reported – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068530/"
+        "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+        "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss"
       },
       {
-        "title": "Zaporizhzhia's air defence strengthened – Ukrainian military",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068513/"
+        "title": "Russian drone attack on Zaporizhzhia kills man and woman in car",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068587/"
       },
       {
-        "title": "One person killed, three injured in two more Russian attacks on Zaporizhzhia",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068508/"
+        "title": "Zelenskyy: Over 40,000 consumers left without power in Zaporizhzhia – video",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068583/"
       },
       {
-        "title": "Russians attack mobile air defence unit in Zaporizhzhia with self-guided drone – videos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068490/"
+        "title": "Death toll from Russian strike on Zaporizhzhia apartment building rises to two, 17 injured – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068599/"
       }
     ]
   }
