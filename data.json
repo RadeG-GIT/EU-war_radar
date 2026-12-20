@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-20T19:51:23.544219+00:00",
+  "generated_at": "2026-12-20T23:11:43.850829+00:00",
   "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 12,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
-      "headlines": [
-        {
-          "title": "Vrbětice i Skripal. Sabotáží ruské GRU přibývá, srbská továrna může být podle Američanů další ze seznamu",
-          "link": "https://www.irozhlas.cz/zpravy-svet/vrbetice-i-skripal-sabotazi-ruske-gru-pribyva-srbska-tovarna-muze-byt-podle_2612201320_pik"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -129,8 +124,8 @@
       "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -159,8 +154,8 @@
       "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
@@ -174,8 +169,8 @@
       "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Germany's future chief of defence outlines priorities for cooperation with Ukrainian armed forces",
@@ -248,8 +243,8 @@
       "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Litva řeší problém s protileteckými kryty. Nikdo je nestihne otevřít včas",
@@ -293,8 +288,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -6,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -332,8 +327,8 @@
       "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Slovak PM blames Ukraine for prolonging war",
@@ -376,8 +371,8 @@
     "score": 14,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -3,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
         "title": "Head of Zaporizhzhia says there is no threat of Russian offensive on city",
