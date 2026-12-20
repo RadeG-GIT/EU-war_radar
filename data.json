@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-20T14:10:18.497133+00:00",
+  "generated_at": "2026-12-20T19:51:23.544219+00:00",
   "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 3,
+      "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Vrbětice i Skripal. Sabotáží ruské GRU přibývá, srbská továrna může být podle Američanů další ze seznamu",
+          "link": "https://www.irozhlas.cz/zpravy-svet/vrbetice-i-skripal-sabotazi-ruske-gru-pribyva-srbska-tovarna-muze-byt-podle_2612201320_pik"
+        }
+      ]
     },
     {
       "id": "ukraine",
@@ -22,16 +27,12 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-          "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss"
+          "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+          "link": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
         },
         {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
@@ -40,6 +41,10 @@
         {
           "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
           "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+        },
+        {
+          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+          "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
         }
       ]
     },
@@ -49,8 +54,8 @@
       "score": 39,
       "level": "mirne",
       "color": "#C98A3B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Serbia seeks international help to investigate factory explosion",
@@ -121,17 +126,12 @@
     {
       "id": "denmark",
       "name": "Dansko",
-      "score": 7,
+      "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Británie jedná s Estonskem a Litvou o společné obranné iniciativě. Spustit ji chce už v příštím roce",
-          "link": "https://www.irozhlas.cz/zpravy-svet/britanie-jedna-s-estonskem-a-litvou-o-spolecne-obranne-iniciative-spustit-ji_2612200946_tez"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "estonia",
@@ -156,25 +156,34 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 5,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+          "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 8,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "up",
+      "score_change": 3,
       "headlines": [
         {
-          "title": "Británie jedná s Estonskem a Litvou o společné obranné iniciativě. Spustit ji chce už v příštím roce",
-          "link": "https://www.irozhlas.cz/zpravy-svet/britanie-jedna-s-estonskem-a-litvou-o-spolecne-obranne-iniciative-spustit-ji_2612200946_tez"
+          "title": "Germany's future chief of defence outlines priorities for cooperation with Ukrainian armed forces",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068638/"
+        },
+        {
+          "title": "Zelenskyy says Ukraine has received another IRIS-T system",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068615/"
         }
       ]
     },
@@ -224,8 +233,8 @@
       "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Latvia hands back historical documents taken from Ukraine by Nazis during World War II",
@@ -236,12 +245,17 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Litva řeší problém s protileteckými kryty. Nikdo je nestihne otevřít včas",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-za-tu-dobu-muzete-vstat-z-mrtvych-litva-chce-automatizovat-otevirani-krytu-323437"
+        }
+      ]
     },
     {
       "id": "luxembourg",
@@ -276,21 +290,12 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 26,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 6,
-      "headlines": [
-        {
-          "title": "Británie jedná s Estonskem a Litvou o společné obranné iniciativě. Spustit ji chce už v příštím roce",
-          "link": "https://www.irozhlas.cz/zpravy-svet/britanie-jedna-s-estonskem-a-litvou-o-spolecne-obranne-iniciative-spustit-ji_2612200946_tez"
-        },
-        {
-          "title": "Deset minut před zásahem odešli z ložnice. Polští manželé už mají nový dům",
-          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-deset-minut-pred-zasahem-odesli-z-loznice-polsti-manzele-uz-maji-novy-dum-323395"
-        }
-      ]
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -6,
+      "headlines": []
     },
     {
       "id": "portugal",
@@ -308,8 +313,8 @@
       "score": 21,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -38,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -324,12 +329,17 @@
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 5,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Slovak PM blames Ukraine for prolonging war",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068616/"
+        }
+      ]
     },
     {
       "id": "slovenia",
@@ -337,8 +347,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -347,8 +357,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -363,27 +373,23 @@
     }
   ],
   "radiation": {
-    "score": 17,
+    "score": 14,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
+    "trend": "down",
+    "score_change": -3,
     "headlines": [
       {
-        "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-        "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss"
+        "title": "Head of Zaporizhzhia says there is no threat of Russian offensive on city",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068639/"
       },
       {
-        "title": "Russian drone attack on Zaporizhzhia kills man and woman in car",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068587/"
+        "title": "Russia hits Zaporizhzhia yet again: five killed and 12 injured since morning – photo",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
       },
       {
-        "title": "Zelenskyy: Over 40,000 consumers left without power in Zaporizhzhia – video",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068583/"
-      },
-      {
-        "title": "Death toll from Russian strike on Zaporizhzhia apartment building rises to two, 17 injured – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068599/"
+        "title": "Zelenskyy: Russians are simply tormenting Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068613/"
       }
     ]
   }
