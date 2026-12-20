@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:51:30.027787+00:00",
+  "generated_at": "2026-12-20T04:14:56.610524+00:00",
   "overall_score": 13,
   "hotspots": [
     {
@@ -51,12 +51,16 @@
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 29,
-      "level": "mirne",
+      "score": 48,
+      "level": "zvysene",
       "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "up",
+      "score_change": 19,
       "headlines": [
+        {
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "US intelligence blames Russia's GRU for detonation at Serbian explosives plant – NYT",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068537/"
@@ -159,8 +163,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -6,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -354,8 +358,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
@@ -375,16 +379,12 @@
     }
   ],
   "radiation": {
-    "score": 20,
+    "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
     "trend": "down",
     "score_change": -3,
     "headlines": [
-      {
-        "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
-      },
       {
         "title": "Russia attacks Zaporizhzhia again: apartment building catches fire, houses damaged, one death and injuries reported – photos",
         "link": "https://www.pravda.com.ua/eng/news/2026/12/19/8068530/"
