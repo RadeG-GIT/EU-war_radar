@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-22T01:59:47.172689+00:00",
-  "overall_score": 15,
+  "generated_at": "2026-12-22T11:09:38.097240+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "FOTO: Tři roky od tragédie na fakultě. Čtrnáct životů, na které Česko nezapomíná",
-          "link": "https://www.novinky.cz/clanek/domaci-foto-tri-roky-od-tragedie-na-fakulte-ctrnact-zivotu-na-ktere-cesko-nezapomina-40615023"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -27,51 +22,39 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-          "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+          "title": "Russian attacks cause power outages in six Ukrainian oblasts",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068884/"
         },
         {
-          "title": "Russia preparing new missile strikes against Ukraine, Zelenskyy says",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068801/"
+          "title": "Zelenskyy: Ukrainian FP-7 ballistic missile successfully strikes Russian military site – video",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068858/"
         },
         {
-          "title": "Two killed and three injured in Russian attack on utility workers in Sloviansk",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068793/"
+          "title": "German chancellor says chance for peace in Ukraine could emerge as early as spring",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068836/"
         },
         {
-          "title": "Ukraine's foreign minister: Ukraine expects new aid packages, with Patriot interceptors as top priority",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068749/"
+          "title": "Ukraine's air defences down 114 out of 154 Russian drones, with strikes recorded at 19 locations",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068833/"
         },
         {
-          "title": "EU receives Ukraine's €16bn preliminary list of weapons needed for 2027",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068741/"
+          "title": "Russian Embassy sends German chancellor alleged evidence of neo-Nazism in Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068832/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 72,
-      "level": "zvysene",
+      "score": 35,
+      "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "down",
+      "score_change": -37,
       "headlines": [
-        {
-          "title": "Russia accused of involvement in deadly Serbia factory blasts",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
-        },
         {
           "title": "European investigators to help Serbia establish cause of deadly explosion",
           "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-          "link": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
-        },
-        {
-          "title": "Russia seeks role in investigation into explosions at Serbian defence plant",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068788/"
         }
       ]
     },
@@ -98,21 +81,12 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 31,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-          "link": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
-        },
-        {
-          "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-          "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
-        }
-      ]
+      "score": 3,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -28,
+      "headlines": []
     },
     {
       "id": "bulgaria",
@@ -177,16 +151,12 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 27,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
+      "score": 18,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -9,
       "headlines": [
-        {
-          "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-          "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
-        },
         {
           "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
           "link": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
@@ -196,15 +166,15 @@
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 14,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "down",
+      "score_change": -6,
       "headlines": [
         {
-          "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-          "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
+          "title": "Russian Embassy sends German chancellor alleged evidence of neo-Nazism in Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068832/"
         }
       ]
     },
@@ -251,22 +221,32 @@
     {
       "id": "latvia",
       "name": "Lotyssko",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Latvian state security recommends against travelling to Russia and Belarus for holidays",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068851/"
+        }
+      ]
     },
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "US issues ultimatum to Europe over security guarantees for Ukraine – Politico",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068816/"
+        }
+      ]
     },
     {
       "id": "luxembourg",
@@ -291,17 +271,12 @@
     {
       "id": "netherlands",
       "name": "Nizozemsko",
-      "score": 12,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-          "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "poland",
@@ -326,15 +301,15 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 18,
+      "score": 24,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "up",
+      "score_change": 6,
       "headlines": [
         {
-          "title": "Rumunsko sestřelilo ve svém vzdušném prostoru dron",
-          "link": "https://ct24.ceskatelevize.cz/clanek/svet/rumunsko-sestrelilo-ve-svem-vzdusnem-prostoru-dron-380615"
+          "title": "NATO allies deploy anti-drone systems to Romania amid Black Sea attacks – Reuters",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068818/"
         }
       ]
     },
@@ -361,51 +336,60 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 15,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "down",
+      "score_change": -1,
       "headlines": [
         {
-          "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-          "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss"
-        },
-        {
-          "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-          "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
+          "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
+          "link": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row"
         }
       ]
     },
     {
       "id": "sweden",
       "name": "Svedsko",
-      "score": 8,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "US issues ultimatum to Europe over security guarantees for Ukraine – Politico",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068816/"
+        }
+      ]
     }
   ],
   "radiation": {
-    "score": 14,
+    "score": 20,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
+    "trend": "up",
+    "score_change": 6,
     "headlines": [
       {
         "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
         "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Mobile network disruptions reported in Zaporizhzhia after Russian attack",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068794/"
+        "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+        "link": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline"
       },
       {
-        "title": "Russian strikes on Zaporizhzhia kill two, injure 18: accommodation building and university damaged – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/"
+        "title": "Russian attacks cause power outages in six Ukrainian oblasts",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068884/"
+      },
+      {
+        "title": "Mobile communications fully restored in Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068843/"
+      },
+      {
+        "title": "Russia attacked Zaporizhzhia Oblast over 750 times: one killed, children among injured",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068831/"
       }
     ]
   }
