@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:42:05.591034+00:00",
+  "generated_at": "2026-12-22T01:59:47.172689+00:00",
   "overall_score": 15,
   "hotspots": [
     {
@@ -8,8 +8,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "FOTO: Tři roky od tragédie na fakultě. Čtrnáct životů, na které Česko nezapomíná",
@@ -31,43 +31,35 @@
           "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
         },
         {
+          "title": "Russia preparing new missile strikes against Ukraine, Zelenskyy says",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068801/"
+        },
+        {
+          "title": "Two killed and three injured in Russian attack on utility workers in Sloviansk",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068793/"
+        },
+        {
           "title": "Ukraine's foreign minister: Ukraine expects new aid packages, with Patriot interceptors as top priority",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068749/"
         },
         {
-          "title": "EU receives Ukraine's preliminary list of €16 billion in weapons needs for 2027",
+          "title": "EU receives Ukraine's €16bn preliminary list of weapons needed for 2027",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068741/"
-        },
-        {
-          "title": "Ukrainian foreign minister says elections in Ukraine are not bargaining chip between US and Russia",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068724/"
-        },
-        {
-          "title": "Zelenskyy leads in presidential poll, but Zaluzhnyi enjoys higher public trust",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068712/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 69,
+      "score": 72,
       "level": "zvysene",
       "color": "#C98A3B",
       "trend": "up",
-      "score_change": 49,
+      "score_change": 3,
       "headlines": [
         {
           "title": "Russia accused of involvement in deadly Serbia factory blasts",
           "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
-        },
-        {
-          "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-          "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss"
-        },
-        {
-          "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-          "link": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss"
         },
         {
           "title": "European investigators to help Serbia establish cause of deadly explosion",
@@ -76,6 +68,10 @@
         {
           "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
           "link": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
+        },
+        {
+          "title": "Russia seeks role in investigation into explosions at Serbian defence plant",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068788/"
         }
       ]
     },
@@ -105,8 +101,8 @@
       "score": 31,
       "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 28,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
@@ -184,8 +180,8 @@
       "score": 27,
       "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
@@ -258,8 +254,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -268,8 +264,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -298,8 +294,8 @@
       "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
@@ -348,8 +344,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -365,12 +361,16 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 12,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 9,
+      "score_change": 3,
       "headlines": [
+        {
+          "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+          "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss"
+        },
         {
           "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
           "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe"
@@ -396,16 +396,16 @@
     "score_change": 0,
     "headlines": [
       {
+        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Mobile network disruptions reported in Zaporizhzhia after Russian attack",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068794/"
+      },
+      {
         "title": "Russian strikes on Zaporizhzhia kill two, injure 18: accommodation building and university damaged – photos",
         "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/"
-      },
-      {
-        "title": "New power outages reported in seven Ukrainian oblasts",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068713/"
-      },
-      {
-        "title": "Over 140 people injured in Russian attacks are in Zaporizhzhia hospitals, including 13 children",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068707/"
       }
     ]
   }
