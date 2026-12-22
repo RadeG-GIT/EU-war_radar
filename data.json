@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:09:38.097240+00:00",
+  "generated_at": "2026-12-22T18:56:46.979970+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -8,8 +8,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -22,39 +22,43 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russian attacks cause power outages in six Ukrainian oblasts",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068884/"
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Zelenskyy: Ukrainian FP-7 ballistic missile successfully strikes Russian military site – video",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068858/"
+          "title": "Russian attack damages two apartment buildings and shop in Kyiv: people injured",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068962/"
         },
         {
-          "title": "German chancellor says chance for peace in Ukraine could emerge as early as spring",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068836/"
+          "title": "Italy will supply Ukraine with 12 Eurofighter jets and €1bn worth of air defence ammunition – Bloomberg",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068973/"
         },
         {
-          "title": "Ukraine's air defences down 114 out of 154 Russian drones, with strikes recorded at 19 locations",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068833/"
+          "title": "Ukrainian intelligence drones hit bridge used by Russian forces near occupied Henichesk – video",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068963/"
         },
         {
-          "title": "Russian Embassy sends German chancellor alleged evidence of neo-Nazism in Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068832/"
+          "title": "German defence company targeted in arson plot makes drone parts for Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068952/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 35,
-      "level": "mirne",
+      "score": 46,
+      "level": "zvysene",
       "color": "#C98A3B",
-      "trend": "down",
-      "score_change": -37,
+      "trend": "up",
+      "score_change": 11,
       "headlines": [
         {
-          "title": "European investigators to help Serbia establish cause of deadly explosion",
-          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+          "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+          "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss"
+        },
+        {
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -84,8 +88,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -28,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -151,30 +155,29 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 18,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -9,
-      "headlines": [
-        {
-          "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-          "link": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
-        }
-      ]
+      "score_change": -13,
+      "headlines": []
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 8,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -6,
+      "trend": "up",
+      "score_change": 3,
       "headlines": [
         {
-          "title": "Russian Embassy sends German chancellor alleged evidence of neo-Nazism in Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068832/"
+          "title": "German government responds to Russian claims about \"Nazis in Ukraine\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068930/"
+        },
+        {
+          "title": "Bundeswehr otestoval ukrajinský systém DELTA a plánuje začlenit jeho prvky do vlastních IT sítí",
+          "link": "https://ct24.ceskatelevize.cz/clanek/svet/bundeswehr-otestoval-ukrajinsky-system-delta-a-planuje-zaclenit-jeho-prvky-do-vlastnich-it-siti-380689"
         }
       ]
     },
@@ -211,42 +214,41 @@
     {
       "id": "italy",
       "name": "Italie",
-      "score": 4,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 6,
+      "headlines": [
+        {
+          "title": "Italy will supply Ukraine with 12 Eurofighter jets and €1bn worth of air defence ammunition – Bloomberg",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068973/"
+        },
+        {
+          "title": "Bloomberg: Itálie se chystá předat Ukrajině stíhačky Eurofighter",
+          "link": "https://www.novinky.cz/clanek/valka-na-ukrajine-italie-se-chysta-predat-ukrajine-stihacky-eurofighter-40615255"
+        }
+      ]
     },
     {
       "id": "latvia",
       "name": "Lotyssko",
-      "score": 18,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Latvian state security recommends against travelling to Russia and Belarus for holidays",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068851/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 18,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "US issues ultimatum to Europe over security guarantees for Ukraine – Politico",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068816/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "luxembourg",
@@ -274,19 +276,24 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 20,
+      "score": 23,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Video: Šest set min za 22 minut. Polsko se připravuje na případný vpád Rusů",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-video-sest-set-min-za-22-minut-polsko-se-pripravuje-na-pripadny-vpad-rusu-323600"
+        }
+      ]
     },
     {
       "id": "portugal",
@@ -301,17 +308,12 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 24,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 6,
-      "headlines": [
-        {
-          "title": "NATO allies deploy anti-drone systems to Romania amid Black Sea attacks – Reuters",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068818/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "slovakia",
@@ -336,40 +338,30 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 14,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -1,
-      "headlines": [
-        {
-          "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
-          "link": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row"
-        }
-      ]
+      "score_change": -11,
+      "headlines": []
     },
     {
       "id": "sweden",
       "name": "Svedsko",
-      "score": 11,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "US issues ultimatum to Europe over security guarantees for Ukraine – Politico",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068816/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     }
   ],
   "radiation": {
-    "score": 20,
+    "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 6,
+    "trend": "down",
+    "score_change": -3,
     "headlines": [
       {
         "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -380,16 +372,12 @@
         "link": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline"
       },
       {
-        "title": "Russian attacks cause power outages in six Ukrainian oblasts",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068884/"
+        "title": "Russians continue attacking Zaporizhzhia: three killed and 10 injured",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068927/"
       },
       {
-        "title": "Mobile communications fully restored in Zaporizhzhia",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068843/"
-      },
-      {
-        "title": "Russia attacked Zaporizhzhia Oblast over 750 times: one killed, children among injured",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068831/"
+        "title": "Ukraine's General Staff confirms strikes on Syvash railway bridge, Russian repair unit and communications hub",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068943/"
       }
     ]
   }
