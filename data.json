@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:56:46.979970+00:00",
+  "generated_at": "2026-12-23T00:13:58.070186+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -22,40 +22,36 @@
       "score_change": 0,
       "headlines": [
         {
+          "title": "What we know about Ukraine's new ballistic missile",
+          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
           "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russian attack damages two apartment buildings and shop in Kyiv: people injured",
+          "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+          "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "title": "Russian attack on Kyiv damages apartment buildings, shop and business centre: several injured – photos",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068962/"
         },
         {
-          "title": "Italy will supply Ukraine with 12 Eurofighter jets and €1bn worth of air defence ammunition – Bloomberg",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068973/"
-        },
-        {
-          "title": "Ukrainian intelligence drones hit bridge used by Russian forces near occupied Henichesk – video",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068963/"
-        },
-        {
-          "title": "German defence company targeted in arson plot makes drone parts for Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068952/"
+          "title": "Italy denies reports that it may send Eurofighter jets to Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068987/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 46,
-      "level": "zvysene",
+      "score": 33,
+      "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 11,
+      "trend": "down",
+      "score_change": -13,
       "headlines": [
-        {
-          "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-          "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss"
-        },
         {
           "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
           "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
@@ -158,8 +154,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -168,8 +164,8 @@
       "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "German government responds to Russian claims about \"Nazis in Ukraine\"",
@@ -214,12 +210,16 @@
     {
       "id": "italy",
       "name": "Italie",
-      "score": 10,
+      "score": 13,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 6,
+      "score_change": 3,
       "headlines": [
+        {
+          "title": "Italy denies reports that it may send Eurofighter jets to Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068987/"
+        },
         {
           "title": "Italy will supply Ukraine with 12 Eurofighter jets and €1bn worth of air defence ammunition – Bloomberg",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068973/"
@@ -236,8 +236,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -246,8 +246,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -286,8 +286,8 @@
       "score": 23,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Video: Šest set min za 22 minut. Polsko se připravuje na případný vpád Rusů",
@@ -311,8 +311,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -338,12 +338,17 @@
     {
       "id": "spain",
       "name": "Spanelsko",
-      "score": 3,
+      "score": 16,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -11,
-      "headlines": []
+      "trend": "up",
+      "score_change": 13,
+      "headlines": [
+        {
+          "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "sweden",
@@ -351,21 +356,25 @@
       "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     }
   ],
   "radiation": {
-    "score": 17,
+    "score": 23,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -3,
+    "trend": "up",
+    "score_change": 6,
     "headlines": [
       {
         "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
         "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+        "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
       },
       {
         "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
@@ -378,6 +387,10 @@
       {
         "title": "Ukraine's General Staff confirms strikes on Syvash railway bridge, Russian repair unit and communications hub",
         "link": "https://www.pravda.com.ua/eng/news/2026/12/22/8068943/"
+      },
+      {
+        "title": "Amazon sází na jádro. Pro datová centra už zajistil elektřinu ze dvou bloků",
+        "link": "https://www.novinky.cz/clanek/ekonomika-amazon-sazi-na-jadro-pro-datova-centra-uz-zajistil-elektrinu-ze-dvou-bloku-40615094"
       }
     ]
   }
