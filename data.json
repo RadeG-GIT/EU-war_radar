@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-23T11:15:37.645394+00:00",
+  "generated_at": "2026-12-23T18:49:49.539162+00:00",
   "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Zůnovo ministerstvo připravilo pro Babiše návrh odpovědi na dopis šéfa NATO",
-          "link": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zunovo-ministerstvo-pripravilo-pro-babise-navrh-odpovedi-na-dopis-sefa-nato-323650"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -27,15 +22,11 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
+          "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss"
         },
         {
-          "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-          "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss"
-        },
-        {
-          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
           "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -43,7 +34,11 @@
           "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
           "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
         }
       ]
@@ -51,17 +46,12 @@
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 33,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -13,
+      "headlines": []
     },
     {
       "id": "moldova",
@@ -146,48 +136,45 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 10,
+      "score": 21,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 11,
+      "headlines": [
+        {
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 8,
-      "level": "nizke",
-      "color": "#4C8C6B",
+      "score": 32,
+      "level": "mirne",
+      "color": "#C98A3B",
       "trend": "up",
-      "score_change": 3,
+      "score_change": 24,
       "headlines": [
         {
-          "title": "Brzy začnete hořet, vyhrožují Evropě v ruské státní televizi",
-          "link": "https://www.novinky.cz/clanek/valka-na-ukrajine-brzy-zacnete-horet-vyhrozuji-evrope-v-ruske-statni-televizi-40615297"
+          "title": "French Foreign Ministry on latest Russian attacks: Moscow has no desire to negotiate",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069147/"
         }
       ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 17,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 6,
+      "trend": "down",
+      "score_change": -6,
       "headlines": [
         {
-          "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-          "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss"
-        },
-        {
-          "title": "UNICEF choose photo of 2026: portrait of 11-year-old Roman Oleksiv who survived Russian strike on Vinnytsia",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069069/"
-        },
-        {
-          "title": "Brzy začnete hořet, vyhrožují Evropě v ruské státní televizi",
-          "link": "https://www.novinky.cz/clanek/valka-na-ukrajine-brzy-zacnete-horet-vyhrozuji-evrope-v-ruske-statni-televizi-40615297"
+          "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+          "link": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right"
         },
         {
           "title": "Bundeswehr otestoval ukrajinský systém DELTA a plánuje začlenit jeho prvky do vlastních IT sítí",
@@ -231,8 +218,8 @@
       "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -248,12 +235,17 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Lithuania requires Russians and Belarusians to condemn war against Ukraine in writing",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069157/"
+        }
+      ]
     },
     {
       "id": "luxembourg",
@@ -295,8 +287,8 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Video: Šest set min za 22 minut. Polsko se připravuje na případný vpád Rusů",
-          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-video-sest-set-min-za-22-minut-polsko-se-pripravuje-na-pripadny-vpad-rusu-323600"
+          "title": "Poland to deploy drone detection system along border with Russia, Belarus and Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069159/"
         }
       ]
     },
@@ -346,8 +338,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -362,39 +354,27 @@
     }
   ],
   "radiation": {
-    "score": 26,
-    "level": "mirne",
-    "color": "#C98A3B",
-    "trend": "up",
-    "score_change": 3,
+    "score": 17,
+    "level": "nizke",
+    "color": "#4C8C6B",
+    "trend": "down",
+    "score_change": -9,
     "headlines": [
       {
-        "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
-      },
-      {
-        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-        "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+        "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
         "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
       },
       {
-        "title": "Mother and two daughters killed in Russian attack on Zaporizhzhia – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069047/"
+        "title": "Russian forces attack Zaporizhzhia's Dniprovskyi district twice: high-rise building catches fire, five injured",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069174/"
       },
       {
-        "title": "Russian drone strikes petrol station in Zaporizhzhia, killing one person and injuring two others",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069044/"
-      },
-      {
-        "title": "Death toll from Russian strikes on Zaporizhzhia rises – video",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8068996/"
+        "title": "Geneticist and librarian killed in Russian attack on Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069154/"
       }
     ]
   }
