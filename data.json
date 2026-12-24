@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-23T18:49:49.539162+00:00",
+  "generated_at": "2026-12-24T00:01:44.198260+00:00",
   "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Protesty v Izraeli? Násilí a výkřiky ‚smrt Arabům‘ byly výrazně menšinové, tvrdí česká velvyslankyně",
+          "link": "https://www.irozhlas.cz/zpravy-svet/protesty-v-izraeli-nasili-a-vykriky-smrt-arabum-byly-vyrazne-mensinove-tvrdi_2612240010_jho"
+        }
+      ]
     },
     {
       "id": "ukraine",
@@ -22,8 +27,12 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss"
+          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+          "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
         },
         {
           "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
@@ -34,12 +43,8 @@
           "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
           "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-          "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
         }
       ]
     },
@@ -49,8 +54,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -139,8 +144,8 @@
       "score": 21,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -154,8 +159,8 @@
       "score": 32,
       "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 24,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "French Foreign Ministry on latest Russian attacks: Moscow has no desire to negotiate",
@@ -166,16 +171,12 @@
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 11,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -6,
+      "score_change": -3,
       "headlines": [
-        {
-          "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
-          "link": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right"
-        },
         {
           "title": "Bundeswehr otestoval ukrajinský systém DELTA a plánuje začlenit jeho prvky do vlastních IT sítí",
           "link": "https://ct24.ceskatelevize.cz/clanek/svet/bundeswehr-otestoval-ukrajinsky-system-delta-a-planuje-zaclenit-jeho-prvky-do-vlastnich-it-siti-380689"
@@ -238,8 +239,8 @@
       "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Lithuania requires Russians and Belarusians to condemn war against Ukraine in writing",
@@ -354,11 +355,11 @@
     }
   ],
   "radiation": {
-    "score": 17,
+    "score": 20,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -9,
+    "trend": "up",
+    "score_change": 3,
     "headlines": [
       {
         "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
@@ -367,6 +368,10 @@
       {
         "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
         "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+      },
+      {
+        "title": "Russian drone attack on Zaporizhzhia injures 13 people, including two children – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069188/"
       },
       {
         "title": "Russian forces attack Zaporizhzhia's Dniprovskyi district twice: high-rise building catches fire, five injured",
