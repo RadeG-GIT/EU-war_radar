@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:14:50.642592+00:00",
+  "generated_at": "2026-12-24T18:28:36.916629+00:00",
   "overall_score": 11,
   "hotspots": [
     {
@@ -8,8 +8,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-          "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+          "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+          "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
         },
         {
-          "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-          "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss"
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Why I find little comfort in the Christmas truce in Ukraine",
-          "link": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss"
+          "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+          "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-          "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
         },
         {
-          "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-          "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss"
+          "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+          "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
         }
       ]
     },
@@ -56,17 +56,12 @@
     {
       "id": "moldova",
       "name": "Moldova - Podnestri",
-      "score": 18,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Drone debris found in Moldova",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069206/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "austria",
@@ -81,15 +76,19 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 0,
+      "score": 9,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "up",
+      "score_change": 9,
       "headlines": [
         {
-          "title": "EU and E5 countries welcome ceasefire between Ukraine and Russia: \"This ceasefire could be further extended\"",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069241/"
+          "title": "Zelenskyy confirms transfer of ten F-16 fighter jets to Ukraine from Belgium – video",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069337/"
+        },
+        {
+          "title": "Belgium to supply 10 F-16s to Ukraine – defence minister signs agreement",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069312/"
         }
       ]
     },
@@ -146,16 +145,12 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 32,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 11,
+      "score": 21,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -11,
       "headlines": [
-        {
-          "title": "Finland shoots down flying object, probes suspected airspace violation",
-          "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
-        },
         {
           "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
           "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
@@ -165,32 +160,22 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 0,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -32,
-      "headlines": [
-        {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-        }
-      ]
+      "trend": "up",
+      "score_change": 5,
+      "headlines": []
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 8,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Bundeswehr otestoval ukrajinský systém DELTA a plánuje začlenit jeho prvky do vlastních IT sítí",
-          "link": "https://ct24.ceskatelevize.cz/clanek/svet/bundeswehr-otestoval-ukrajinsky-system-delta-a-planuje-zaclenit-jeho-prvky-do-vlastnich-it-siti-380689"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "greece",
@@ -248,8 +233,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -288,8 +273,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -354,11 +339,16 @@
     }
   ],
   "radiation": {
-    "score": 5,
+    "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -15,
-    "headlines": []
+    "trend": "up",
+    "score_change": 3,
+    "headlines": [
+      {
+        "title": "Russian attacks leave Ukrainians in five oblasts without electricity on Christmas Eve",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069299/"
+      }
+    ]
   }
 }
