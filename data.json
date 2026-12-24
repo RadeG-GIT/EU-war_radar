@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:28:36.916629+00:00",
+  "generated_at": "2026-12-24T23:58:46.058310+00:00",
   "overall_score": 11,
   "hotspots": [
     {
@@ -22,16 +22,8 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-          "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss"
-        },
-        {
-          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-          "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
@@ -40,6 +32,14 @@
         {
           "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
           "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+        },
+        {
+          "title": "Putin says Russian military has reported that both sides are observing ceasefire",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069344/"
+        },
+        {
+          "title": "Russian attack on Kyiv kills 16-year-old Ukrainian footballer",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069342/"
         }
       ]
     },
@@ -59,8 +59,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -79,8 +79,8 @@
       "score": 9,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Zelenskyy confirms transfer of ten F-16 fighter jets to Ukraine from Belgium – video",
@@ -145,27 +145,27 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 21,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
       "score_change": -11,
-      "headlines": [
-        {
-          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-          "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
-        }
-      ]
+      "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 5,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 5,
-      "headlines": []
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+          "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "germany",
@@ -173,8 +173,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -342,8 +342,8 @@
     "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 3,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
         "title": "Russian attacks leave Ukrainians in five oblasts without electricity on Christmas Eve",
