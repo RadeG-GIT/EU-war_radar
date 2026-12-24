@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-24T00:01:44.198260+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-24T11:14:50.642592+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Protesty v Izraeli? Násilí a výkřiky ‚smrt Arabům‘ byly výrazně menšinové, tvrdí česká velvyslankyně",
-          "link": "https://www.irozhlas.cz/zpravy-svet/protesty-v-izraeli-nasili-a-vykriky-smrt-arabum-byly-vyrazne-mensinove-tvrdi_2612240010_jho"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -27,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss"
+          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+          "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
         },
         {
-          "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-          "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+          "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+          "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss"
         },
         {
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          "title": "Why I find little comfort in the Christmas truce in Ukraine",
+          "link": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss"
         },
         {
-          "title": "What we know about Ukraine's new ballistic missile",
-          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+          "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
         },
         {
-          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-          "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+          "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+          "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss"
         }
       ]
     },
@@ -61,12 +56,17 @@
     {
       "id": "moldova",
       "name": "Moldova - Podnestri",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Drone debris found in Moldova",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069206/"
+        }
+      ]
     },
     {
       "id": "austria",
@@ -81,12 +81,17 @@
     {
       "id": "belgium",
       "name": "Belgie",
-      "score": 3,
+      "score": 0,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "down",
+      "score_change": -3,
+      "headlines": [
+        {
+          "title": "EU and E5 countries welcome ceasefire between Ukraine and Russia: \"This ceasefire could be further extended\"",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/24/8069241/"
+        }
+      ]
     },
     {
       "id": "bulgaria",
@@ -141,12 +146,16 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 21,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "score": 32,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 11,
       "headlines": [
+        {
+          "title": "Finland shoots down flying object, probes suspected airspace violation",
+          "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
+        },
         {
           "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
           "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
@@ -156,15 +165,15 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 32,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
+      "score": 0,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -32,
       "headlines": [
         {
-          "title": "French Foreign Ministry on latest Russian attacks: Moscow has no desire to negotiate",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069147/"
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -174,8 +183,8 @@
       "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Bundeswehr otestoval ukrajinský systém DELTA a plánuje začlenit jeho prvky do vlastních IT sítí",
@@ -236,17 +245,12 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 18,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Lithuania requires Russians and Belarusians to condemn war against Ukraine in writing",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069157/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "luxembourg",
@@ -281,17 +285,12 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 23,
+      "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Poland to deploy drone detection system along border with Russia, Belarus and Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069159/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "portugal",
@@ -355,32 +354,11 @@
     }
   ],
   "radiation": {
-    "score": 20,
+    "score": 5,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 3,
-    "headlines": [
-      {
-        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-        "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-        "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
-      },
-      {
-        "title": "Russian drone attack on Zaporizhzhia injures 13 people, including two children – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069188/"
-      },
-      {
-        "title": "Russian forces attack Zaporizhzhia's Dniprovskyi district twice: high-rise building catches fire, five injured",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069174/"
-      },
-      {
-        "title": "Geneticist and librarian killed in Russian attack on Zaporizhzhia",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/23/8069154/"
-      }
-    ]
+    "trend": "down",
+    "score_change": -15,
+    "headlines": []
   }
 }
