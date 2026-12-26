@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T05:09:51.337738+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-26T14:45:46.692173+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss"
-        },
-        {
-          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-          "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
-        },
-        {
-          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
-        },
-        {
-          "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
         },
         {
           "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
           "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+        },
+        {
+          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        },
+        {
+          "title": "Lithuania condemns Russian strikes on Ukraine immediately after Christmas ceasefire ends",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069524/"
         }
       ]
     },
@@ -136,27 +136,23 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 57,
-      "level": "zvysene",
+      "score": 38,
+      "level": "mirne",
       "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "down",
+      "score_change": -19,
       "headlines": [
+        {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
           "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
         },
         {
-          "title": "Finnish defence ministry: downing of Russian missile is more serious than incidents with Ukrainian drones",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069452/"
-        },
-        {
-          "title": "NATO secretary general responds to Russian missile shot down over Finland",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069437/"
-        },
-        {
-          "title": "Finnish president says object shot down in Finland was likely Russian Kh-101 cruise missile",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069414/"
+          "title": "Finland determines how long Russian aircraft violated its airspace",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069511/"
         },
         {
           "title": "Objekt sestřelený nad Finskem byl zřejmě ruská střela s náloží, řekl prezident Stubb",
@@ -237,12 +233,17 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 15,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "down",
+      "score_change": -5,
+      "headlines": [
+        {
+          "title": "Lithuania condemns Russian strikes on Ukraine immediately after Christmas ceasefire ends",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069524/"
+        }
+      ]
     },
     {
       "id": "luxembourg",
@@ -346,15 +347,27 @@
     }
   ],
   "radiation": {
-    "score": 18,
+    "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
+    "trend": "down",
+    "score_change": -1,
     "headlines": [
       {
-        "title": "Russians attack civilians as they attempt to flee Orikhiv during ceasefire, killing woman",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/25/8069459/"
+        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title": "Russians hit nine-storey apartment block in Zaporizhzhia: one killed, four injured – photo",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069492/"
+      },
+      {
+        "title": "Russian attacks leave some consumers without electricity in Kyiv and three oblasts",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069495/"
+      },
+      {
+        "title": "Woman killed and two people injured in Russian attacks on Zaporizhzhia Oblast over past 24 hours",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069476/"
       }
     ]
   }
