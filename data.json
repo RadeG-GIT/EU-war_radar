@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:10:49.005356+00:00",
+  "generated_at": "2026-12-26T05:09:51.337738+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+        },
+        {
           "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
           "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
         },
         {
-          "title": "Russia says ceasefire holding as both sides report thousands of violations",
-          "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
+          "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-          "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
-        },
-        {
-          "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-          "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-        },
-        {
-          "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-          "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
         }
       ]
     },
@@ -49,8 +49,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -139,12 +139,12 @@
       "score": 57,
       "level": "zvysene",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 2,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
-          "title": "Finland says it likely shot down an armed Russian cruise missile",
-          "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
         },
         {
           "title": "Finnish defence ministry: downing of Russian missile is more serious than incidents with Ukrainian drones",
@@ -349,8 +349,8 @@
     "score": 18,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 10,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
         "title": "Russians attack civilians as they attempt to flee Orikhiv during ceasefire, killing woman",
