@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:32:34.066650+00:00",
+  "generated_at": "2026-12-27T04:56:28.818601+00:00",
   "overall_score": 12,
   "hotspots": [
     {
@@ -139,8 +139,8 @@
       "score": 41,
       "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Poland and Finland report new Russian military airspace violations",
@@ -170,8 +170,8 @@
       "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Halal butchery in France faces online Islamophobic attacks",
@@ -295,8 +295,8 @@
       "score": 23,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Poland and Finland report new Russian military airspace violations",
