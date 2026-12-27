@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T04:56:28.818601+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-27T15:10:49.061809+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Poland and Finland report new Russian military airspace violations",
-          "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
-        },
-        {
-          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-          "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
-        },
-        {
           "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
           "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+          "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
         },
         {
           "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
           "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
         },
         {
-          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+          "title": "One killed and two injured in Russian drone strike on residential building in Kyiv",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069614/"
+        },
+        {
+          "title": "Belgian defence minister explains delays in repair of F-16 fighter jets for Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069611/"
         }
       ]
     },
@@ -56,12 +56,21 @@
     {
       "id": "moldova",
       "name": "Moldova - Podnestri",
-      "score": 15,
+      "score": 21,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 6,
+      "headlines": [
+        {
+          "title": "Moldovan Foreign Ministry calls on Russia to end war amid new airspace violations",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069604/"
+        },
+        {
+          "title": "Geran-type drone crashes in Moldova, police says – photo",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069599/"
+        }
+      ]
     },
     {
       "id": "austria",
@@ -136,27 +145,15 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 41,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
+      "score": 24,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -17,
       "headlines": [
-        {
-          "title": "Poland and Finland report new Russian military airspace violations",
-          "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
-        },
         {
           "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
           "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
-        },
-        {
-          "title": "Finsko vyšetřuje další možné narušení vzdušného prostoru Ruskem",
-          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-finsko-vysetruje-dalsi-mozne-naruseni-vzdusneho-prostoru-ruskem-40615499"
         },
         {
           "title": "Objekt sestřelený nad Finskem byl zřejmě ruská střela s náloží, řekl prezident Stubb",
@@ -167,17 +164,12 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 14,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Halal butchery in France faces online Islamophobic attacks",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "germany",
@@ -189,8 +181,8 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Rusové chtěli v roce 2027 zpět mezi hokejovou elitu. Na šampionát v Německu je nepustí evropské sankce",
-          "link": "https://www.irozhlas.cz/sport/hokej/rusove-chteli-v-roce-2027-zpet-mezi-hokejovou-elitu-na-sampionat-v-nemecku-je_2612271508_mim"
+          "title": "Fico: Válka na Ukrajině neskončí, dokud bude vyhrávat byznys",
+          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-valka-na-ukrajine-neskonci-dokud-bude-vyhravat-byznys-40615528"
         }
       ]
     },
@@ -247,17 +239,12 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 10,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Lithuania condemns Russian strikes on Ukraine immediately after Christmas ceasefire ends",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/26/8069524/"
-        }
-      ]
+      "trend": "up",
+      "score_change": 5,
+      "headlines": []
     },
     {
       "id": "luxembourg",
@@ -292,15 +279,19 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 23,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "score": 26,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 3,
       "headlines": [
         {
-          "title": "Poland and Finland report new Russian military airspace violations",
-          "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+          "title": "Poland reveals initial findings from investigation at site where Russian drone crashed",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069590/"
+        },
+        {
+          "title": "Flight of Russian drone that crashed in Poland disrupted by Ukrainian electronic warfare – Polish defence minister",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069578/"
         }
       ]
     },
