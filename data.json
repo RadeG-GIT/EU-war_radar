@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T20:28:07.885509+00:00",
-  "overall_score": 13,
+  "generated_at": "2026-12-28T05:26:43.749358+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
@@ -22,8 +22,8 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russian attacks kill at least 13 across Ukraine",
-          "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -46,16 +46,12 @@
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 59,
-      "level": "zvysene",
+      "score": 35,
+      "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 39,
+      "trend": "down",
+      "score_change": -24,
       "headlines": [
-        {
-          "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-        },
         {
           "title": "Significant portion of explosions and fires in Europe have common feature atypical for accidents – WSJ",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069629/"
@@ -68,8 +64,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -6,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -145,16 +141,12 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 35,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 11,
+      "score": 24,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -11,
       "headlines": [
-        {
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-        },
         {
           "title": "Finland confirms that Kh-101 missile violated its airspace",
           "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069647/"
@@ -213,12 +205,17 @@
     {
       "id": "ireland",
       "name": "Irsko",
-      "score": 2,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal"
+        }
+      ]
     },
     {
       "id": "italy",
@@ -286,8 +283,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -6,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -355,8 +352,8 @@
     "score": 11,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 3,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
         "title": "Russian attack on Zaporizhzhia: people injured, buildings damaged",
