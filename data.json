@@ -1,16 +1,25 @@
 {
-  "generated_at": "2026-12-28T05:26:43.749358+00:00",
+  "generated_at": "2026-12-28T18:45:14.443820+00:00",
   "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 3,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 12,
+      "headlines": [
+        {
+          "title": "Případná změna režimu na Kubě je šancí pro Česko, míní Macinka. Okamura americký útok odsoudil",
+          "link": "https://www.irozhlas.cz/zpravy-domov/pripadna-zmena-rezimu-na-kube-je-sanci-pro-cesko-mini-macinka-okamura-americky_2612281927_dns"
+        },
+        {
+          "title": "Nová technika pro výsadkáře zatím čeká ve skladech",
+          "link": "https://ct24.ceskatelevize.cz/clanek/domaci/nova-technika-pro-vysadkare-zatim-ceka-ve-skladech-380784"
+        }
+      ]
     },
     {
       "id": "ukraine",
@@ -22,6 +31,14 @@
       "score_change": 0,
       "headlines": [
         {
+          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+          "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+        },
+        {
+          "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+          "link": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss"
+        },
+        {
           "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
           "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
         },
@@ -30,33 +47,20 @@
           "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
         },
         {
-          "title": "One killed and six injured, child among them, in Russian drone strike on residential building in Kyiv",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069614/"
-        },
-        {
-          "title": "Russian attack causes fire in apartment building in Kyiv",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069635/"
-        },
-        {
-          "title": "Christmas Star Procession 2026 brings together thousands of people all over Ukraine and sets two records in Lviv – photos",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069620/"
+          "title": "Stubb says Putin apologised to Finland for airspace violation by Russian missile",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069794/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 35,
-      "level": "mirne",
-      "color": "#C98A3B",
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -24,
-      "headlines": [
-        {
-          "title": "Significant portion of explosions and fires in Europe have common feature atypical for accidents – WSJ",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069629/"
-        }
-      ]
+      "score_change": -15,
+      "headlines": []
     },
     {
       "id": "moldova",
@@ -141,19 +145,31 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 24,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -11,
+      "score": 49,
+      "level": "zvysene",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 25,
       "headlines": [
         {
-          "title": "Finland confirms that Kh-101 missile violated its airspace",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069647/"
+          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+          "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
         },
         {
-          "title": "Objekt sestřelený nad Finskem byl zřejmě ruská střela s náloží, řekl prezident Stubb",
-          "link": "https://ct24.ceskatelevize.cz/clanek/svet/objekt-sestreleny-nad-finskem-byl-zrejme-ruska-strela-s-nalozi-rekl-prezident-stubb-380745"
+          "title": "Stubb says Putin apologised to Finland for airspace violation by Russian missile",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069794/"
+        },
+        {
+          "title": "Finland says Putin blamed violation of Finnish airspace by Russian Kh-101 missile on technical malfunction",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069778/"
+        },
+        {
+          "title": "Putin tvrdí, že lituje. Přiznal vniknutí ruské rakety nad Finsko",
+          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-nato-posili-dohled-nad-severem-v-lednu-tam-vysle-letoun-vcasne-vystrahy-awacs-323799"
+        },
+        {
+          "title": "Putin dle AFP přiznal, že střela zneškodněná nad Finskem pocházela z Ruska",
+          "link": "https://ct24.ceskatelevize.cz/clanek/svet/putin-dle-afp-priznal-ze-strela-zneskodnena-nad-finskem-pochazela-z-ruska-380800"
         }
       ]
     },
@@ -170,17 +186,12 @@
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 8,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Fico: Válka na Ukrajině neskončí, dokud bude vyhrávat byznys",
-          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-valka-na-ukrajine-neskonci-dokud-bude-vyhravat-byznys-40615528"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "greece",
@@ -205,17 +216,12 @@
     {
       "id": "ireland",
       "name": "Irsko",
-      "score": 5,
+      "score": 2,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "italy",
@@ -349,20 +355,11 @@
     }
   ],
   "radiation": {
-    "score": 11,
+    "score": 5,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
-    "headlines": [
-      {
-        "title": "Russian attack on Zaporizhzhia: people injured, buildings damaged",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069641/"
-      },
-      {
-        "title": "Zelenskyy says where situation with electricity is worst",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/27/8069615/"
-      }
-    ]
+    "trend": "down",
+    "score_change": -6,
+    "headlines": []
   }
 }
