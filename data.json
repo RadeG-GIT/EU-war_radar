@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T12:06:58.210074+00:00",
-  "overall_score": 17,
+  "generated_at": "2026-12-29T22:04:03.434179+00:00",
+  "overall_score": 13,
   "hotspots": [
     {
       "id": "czechia",
@@ -8,8 +8,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Nová technika pro výsadkáře zatím čeká ve skladech",
@@ -27,12 +27,12 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Putin admits Russian cruise missile entered Finnish airspace",
-          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+          "title": "Russian attack on Ukraine kills three people",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
         },
         {
-          "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
-          "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
@@ -43,25 +43,20 @@
           "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
         },
         {
-          "title": "Lithuanian PM agrees that sooner or later it will be necessary to negotiate with Putin",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069884/"
+          "title": "Ukraine to allocate €1bn from EU loan to joint weapons production with partners",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069981/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 64,
-      "level": "zvysene",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 44,
-      "headlines": [
-        {
-          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-          "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
-        }
-      ]
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -44,
+      "headlines": []
     },
     {
       "id": "moldova",
@@ -146,19 +141,27 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 61,
+      "score": 57,
       "level": "zvysene",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 12,
+      "trend": "down",
+      "score_change": -4,
       "headlines": [
         {
-          "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
-          "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+          "title": "Finland boosts air defences after shooting down Russian missile",
+          "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
+        },
+        {
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
           "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+        },
+        {
+          "title": "Tusk explains danger of Stubb's call with Putin, who apologised for missile",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069915/"
         },
         {
           "title": "Putin přiznal, že střela zneškodněná nad Finskem pocházela z Ruska",
@@ -172,28 +175,19 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -21,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 60,
-      "level": "zvysene",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 55,
-      "headlines": [
-        {
-          "title": "At least two dead, several missing in western Germany building collapse",
-          "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
-        },
-        {
-          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-          "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
-        }
-      ]
+      "score": 5,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -55,
+      "headlines": []
     },
     {
       "id": "greece",
@@ -218,17 +212,12 @@
     {
       "id": "ireland",
       "name": "Irsko",
-      "score": 46,
-      "level": "zvysene",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 44,
-      "headlines": [
-        {
-          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
-          "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
-        }
-      ]
+      "score": 2,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -44,
+      "headlines": []
     },
     {
       "id": "italy",
@@ -253,17 +242,12 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 20,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 5,
-      "headlines": [
-        {
-          "title": "Three Russians and two Lithuanians are suspected of circumventing sanctions against Russia",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069892/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -5,
+      "headlines": []
     },
     {
       "id": "luxembourg",
@@ -298,12 +282,17 @@
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 31,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 11,
+      "headlines": [
+        {
+          "title": "Tusk explains danger of Stubb's call with Putin, who apologised for missile",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069915/"
+        }
+      ]
     },
     {
       "id": "portugal",
@@ -318,27 +307,27 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 15,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 26,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 11,
+      "headlines": [
+        {
+          "title": "Ukraine expects deliveries of anti-ballistic missiles from Romania – Zelenskyy",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069932/"
+        }
+      ]
     },
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 14,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
-      "headlines": [
-        {
-          "title": "Slovakia is only EU country to abstain from support statement on US attack on Cuba",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069858/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "slovenia",
@@ -372,23 +361,27 @@
     }
   ],
   "radiation": {
-    "score": 17,
+    "score": 20,
     "level": "nizke",
     "color": "#4C8C6B",
     "trend": "up",
-    "score_change": 12,
+    "score_change": 3,
     "headlines": [
       {
-        "title": "Russians attack petrol station in central Zaporizhzhia: cars and fuel tanker on fire – video, photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069895/"
+        "title": "Russian attack on Ukraine kills three people",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
       },
       {
-        "title": "Russian forces strike accommodation centre in Zaporizhzhia: people injured, more could be under rubble – photos",
+        "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+        "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+      },
+      {
+        "title": "Russian forces strike accommodation centre in Zaporizhzhia: one killed and nine injured – photos",
         "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069877/"
       },
       {
-        "title": "One killed and seven injured in Russian strikes on two districts of Zaporizhzhia – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069867/"
+        "title": "Kuba ohrožovala jaderné elektrárny na Floridě, tvrdí USA na Radě bezpečnosti",
+        "link": "https://www.seznamzpravy.cz/clanek/zahranicni-rada-bezpecnosti-jedna-o-kube-utok-vadi-rusku-a-cine-323938"
       },
       {
         "title": "Obchvaty na Vysočině kvůli Dukovanům musí být hotové do pár let",
