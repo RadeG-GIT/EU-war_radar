@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-29T02:50:55.446422+00:00",
-  "overall_score": 13,
+  "generated_at": "2026-12-29T12:06:58.210074+00:00",
+  "overall_score": 17,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 15,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "down",
+      "score_change": -9,
       "headlines": [
-        {
-          "title": "Případná změna režimu na Kubě je šancí pro Česko, míní Macinka. Okamura americký útok odsoudil",
-          "link": "https://www.irozhlas.cz/zpravy-domov/pripadna-zmena-rezimu-na-kube-je-sanci-pro-cesko-mini-macinka-okamura-americky_2612281927_dns"
-        },
         {
           "title": "Nová technika pro výsadkáře zatím čeká ve skladech",
           "link": "https://ct24.ceskatelevize.cz/clanek/domaci/nova-technika-pro-vysadkare-zatim-ceka-ve-skladech-380784"
@@ -31,36 +27,41 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-          "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+          "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+          "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
         },
         {
-          "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-          "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
         },
         {
-          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-          "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+          "title": "Ukraine on track to connect most renewable energy in almost five years",
+          "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
         },
         {
-          "title": "Zelenskyy points to NASAMS missile delivery delays as Russia prepares to launch massive attack",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069804/"
+          "title": "Lithuanian PM agrees that sooner or later it will be necessary to negotiate with Putin",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069884/"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 64,
+      "level": "zvysene",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 44,
+      "headlines": [
+        {
+          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+          "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+        }
+      ]
     },
     {
       "id": "moldova",
@@ -145,27 +146,19 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 49,
+      "score": 61,
       "level": "zvysene",
       "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "up",
+      "score_change": 12,
       "headlines": [
         {
-          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-          "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+          "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+          "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
         },
         {
-          "title": "Stubb says Putin apologised to Finland for airspace violation by Russian missile",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069794/"
-        },
-        {
-          "title": "Finland says Putin blamed violation of Finnish airspace by Russian Kh-101 missile on technical malfunction",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/28/8069778/"
-        },
-        {
-          "title": "Putin tvrdí, že lituje. Přiznal vniknutí ruské rakety nad Finsko",
-          "link": "https://www.seznamzpravy.cz/clanek/zahranicni-nato-posili-dohled-nad-severem-v-lednu-tam-vysle-letoun-vcasne-vystrahy-awacs-323799"
+          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
         },
         {
           "title": "Putin přiznal, že střela zneškodněná nad Finskem pocházela z Ruska",
@@ -176,27 +169,31 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 26,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 21,
-      "headlines": [
-        {
-          "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-          "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
-        }
-      ]
+      "score": 5,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -21,
+      "headlines": []
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 5,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 60,
+      "level": "zvysene",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 55,
+      "headlines": [
+        {
+          "title": "At least two dead, several missing in western Germany building collapse",
+          "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
+        },
+        {
+          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+          "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+        }
+      ]
     },
     {
       "id": "greece",
@@ -221,12 +218,17 @@
     {
       "id": "ireland",
       "name": "Irsko",
-      "score": 2,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 46,
+      "level": "zvysene",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 44,
+      "headlines": [
+        {
+          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+          "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+        }
+      ]
     },
     {
       "id": "italy",
@@ -251,12 +253,17 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 15,
+      "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 5,
+      "headlines": [
+        {
+          "title": "Three Russians and two Lithuanians are suspected of circumventing sanctions against Russia",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069892/"
+        }
+      ]
     },
     {
       "id": "luxembourg",
@@ -321,12 +328,17 @@
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 5,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Slovakia is only EU country to abstain from support statement on US attack on Cuba",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069858/"
+        }
+      ]
     },
     {
       "id": "slovenia",
@@ -360,11 +372,28 @@
     }
   ],
   "radiation": {
-    "score": 5,
+    "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
-    "headlines": []
+    "trend": "up",
+    "score_change": 12,
+    "headlines": [
+      {
+        "title": "Russians attack petrol station in central Zaporizhzhia: cars and fuel tanker on fire – video, photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069895/"
+      },
+      {
+        "title": "Russian forces strike accommodation centre in Zaporizhzhia: people injured, more could be under rubble – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069877/"
+      },
+      {
+        "title": "One killed and seven injured in Russian strikes on two districts of Zaporizhzhia – photos",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069867/"
+      },
+      {
+        "title": "Obchvaty na Vysočině kvůli Dukovanům musí být hotové do pár let",
+        "link": "https://ct24.ceskatelevize.cz/clanek/regiony/kraj-vysocina/obchvaty-na-vysocine-kvuli-dukovanum-musi-byt-hotove-do-par-let-380801"
+      }
+    ]
   }
 }
