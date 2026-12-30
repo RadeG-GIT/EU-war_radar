@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:04:03.434179+00:00",
-  "overall_score": 13,
+  "generated_at": "2026-12-30T05:35:48.944609+00:00",
+  "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
@@ -27,8 +27,8 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Russian attack on Ukraine kills three people",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
+          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+          "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
         },
         {
           "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
@@ -54,8 +54,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -44,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -141,16 +141,12 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 57,
+      "score": 46,
       "level": "zvysene",
       "color": "#C98A3B",
       "trend": "down",
-      "score_change": -4,
+      "score_change": -11,
       "headlines": [
-        {
-          "title": "Finland boosts air defences after shooting down Russian missile",
-          "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
-        },
         {
           "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
           "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
@@ -185,8 +181,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -55,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -215,8 +211,8 @@
       "score": 2,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -44,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -245,8 +241,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -5,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -285,8 +281,8 @@
       "score": 31,
       "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Tusk explains danger of Stubb's call with Putin, who apologised for missile",
@@ -310,8 +306,8 @@
       "score": 26,
       "level": "mirne",
       "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Ukraine expects deliveries of anti-ballistic missiles from Romania – Zelenskyy",
@@ -325,8 +321,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -361,16 +357,12 @@
     }
   ],
   "radiation": {
-    "score": 20,
+    "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "up",
-    "score_change": 3,
+    "trend": "down",
+    "score_change": -3,
     "headlines": [
-      {
-        "title": "Russian attack on Ukraine kills three people",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
-      },
       {
         "title": "New AI tool spots heart inflammation years before it can cause heart attack",
         "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
