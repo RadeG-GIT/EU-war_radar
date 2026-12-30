@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T05:35:48.944609+00:00",
-  "overall_score": 12,
+  "generated_at": "2026-12-30T16:07:33.692111+00:00",
+  "overall_score": 13,
   "hotspots": [
     {
       "id": "czechia",
@@ -27,24 +27,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-          "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+        },
+        {
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+          "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
           "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-          "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
-        },
-        {
-          "title": "Ukraine on track to connect most renewable energy in almost five years",
-          "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
-        },
-        {
-          "title": "Ukraine to allocate €1bn from EU loan to joint weapons production with partners",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069981/"
+          "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+          "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
         }
       ]
     },
@@ -141,8 +141,8 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 46,
-      "level": "zvysene",
+      "score": 35,
+      "level": "mirne",
       "color": "#C98A3B",
       "trend": "down",
       "score_change": -11,
@@ -156,10 +156,6 @@
           "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
         },
         {
-          "title": "Tusk explains danger of Stubb's call with Putin, who apologised for missile",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069915/"
-        },
-        {
           "title": "Putin přiznal, že střela zneškodněná nad Finskem pocházela z Ruska",
           "link": "https://ct24.ceskatelevize.cz/clanek/svet/putin-dle-afp-priznal-ze-strela-zneskodnena-nad-finskem-pochazela-z-ruska-380800"
         }
@@ -168,22 +164,36 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 5,
+      "score": 19,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 14,
+      "headlines": [
+        {
+          "title": "French general backs idea of intercepting Russian missiles over Ukraine if they threaten NATO countries",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070090/"
+        },
+        {
+          "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
+          "link": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843"
+        }
+      ]
     },
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 5,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
+          "link": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843"
+        }
+      ]
     },
     {
       "id": "greece",
@@ -258,22 +268,32 @@
     {
       "id": "malta",
       "name": "Malta",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
+          "link": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843"
+        }
+      ]
     },
     {
       "id": "netherlands",
       "name": "Nizozemsko",
-      "score": 3,
+      "score": 16,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 13,
+      "headlines": [
+        {
+          "title": "Amsterdam protesters condemn US military strikes on Cuba",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "poland",
@@ -285,8 +305,8 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Tusk explains danger of Stubb's call with Putin, who apologised for missile",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069915/"
+          "title": "Two balloons entered Ukraine from Poland, another seven Russian missiles destroyed – Ukraine's Air Force",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070079/"
         }
       ]
     },
@@ -303,17 +323,12 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 26,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Ukraine expects deliveries of anti-ballistic missiles from Romania – Zelenskyy",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069932/"
-        }
-      ]
+      "score": 15,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -11,
+      "headlines": []
     },
     {
       "id": "slovakia",
@@ -360,20 +375,20 @@
     "score": 17,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -3,
+    "trend": "same",
+    "score_change": 0,
     "headlines": [
       {
-        "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-        "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+        "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+        "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss"
       },
       {
-        "title": "Russian forces strike accommodation centre in Zaporizhzhia: one killed and nine injured – photos",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/29/8069877/"
+        "title": "Man and woman injured in Russian attack on lorry in Zaporizhzhia",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070093/"
       },
       {
-        "title": "Kuba ohrožovala jaderné elektrárny na Floridě, tvrdí USA na Radě bezpečnosti",
-        "link": "https://www.seznamzpravy.cz/clanek/zahranicni-rada-bezpecnosti-jedna-o-kube-utok-vadi-rusku-a-cine-323938"
+        "title": "Nuclear power plants reduce output following Russian attacks on energy system",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070073/"
       },
       {
         "title": "Obchvaty na Vysočině kvůli Dukovanům musí být hotové do pár let",
