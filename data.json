@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-30T16:07:33.692111+00:00",
-  "overall_score": 13,
+  "generated_at": "2026-12-30T21:54:01.858146+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Nová technika pro výsadkáře zatím čeká ve skladech",
-          "link": "https://ct24.ceskatelevize.cz/clanek/domaci/nova-technika-pro-vysadkare-zatim-ceka-ve-skladech-380784"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -27,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
+          "title": "New Ukraine peace talks possible in January, Kremlin says",
+          "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss"
+        },
+        {
           "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
           "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
         },
         {
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Ukrainians hope for respite ahead of new year ceasefire",
+          "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
           "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-          "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
-          "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
         }
       ]
     },
@@ -131,29 +126,30 @@
     {
       "id": "estonia",
       "name": "Estonsko",
-      "score": 15,
+      "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Baltic Sea washes up drone debris on Estonian coast, possibly from Ukrainian drones",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070126/"
+        }
+      ]
     },
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 35,
-      "level": "mirne",
-      "color": "#C98A3B",
+      "score": 24,
+      "level": "nizke",
+      "color": "#4C8C6B",
       "trend": "down",
       "score_change": -11,
       "headlines": [
         {
           "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
           "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-          "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
         },
         {
           "title": "Putin přiznal, že střela zneškodněná nad Finskem pocházela z Ruska",
@@ -164,15 +160,15 @@
     {
       "id": "france",
       "name": "Francie",
-      "score": 19,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 14,
+      "trend": "down",
+      "score_change": -8,
       "headlines": [
         {
-          "title": "French general backs idea of intercepting Russian missiles over Ukraine if they threaten NATO countries",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070090/"
+          "title": "Mélenchon čelí kritice za návrh vyslat po úderu na Kubu námořnictvo do Karibiku",
+          "link": "https://www.novinky.cz/clanek/zahranicni-evropa-melenchon-celi-kritice-za-navrh-vyslat-po-uderu-na-kubu-namornictvo-do-karibiku-40616187"
         },
         {
           "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
@@ -186,8 +182,8 @@
       "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
@@ -271,8 +267,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
@@ -283,32 +279,22 @@
     {
       "id": "netherlands",
       "name": "Nizozemsko",
-      "score": 16,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 13,
-      "headlines": [
-        {
-          "title": "Amsterdam protesters condemn US military strikes on Cuba",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -13,
+      "headlines": []
     },
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 31,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Two balloons entered Ukraine from Poland, another seven Russian missiles destroyed – Ukraine's Air Force",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070079/"
-        }
-      ]
+      "score": 20,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -11,
+      "headlines": []
     },
     {
       "id": "portugal",
@@ -326,8 +312,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -372,23 +358,15 @@
     }
   ],
   "radiation": {
-    "score": 17,
+    "score": 11,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "same",
-    "score_change": 0,
+    "trend": "down",
+    "score_change": -6,
     "headlines": [
       {
         "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
         "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss"
-      },
-      {
-        "title": "Man and woman injured in Russian attack on lorry in Zaporizhzhia",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070093/"
-      },
-      {
-        "title": "Nuclear power plants reduce output following Russian attacks on energy system",
-        "link": "https://www.pravda.com.ua/eng/news/2026/12/30/8070073/"
       },
       {
         "title": "Obchvaty na Vysočině kvůli Dukovanům musí být hotové do pár let",
