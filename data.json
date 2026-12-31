@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:54:01.858146+00:00",
+  "generated_at": "2026-12-31T05:37:36.073830+00:00",
   "overall_score": 11,
   "hotspots": [
     {
@@ -8,8 +8,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -22,24 +22,24 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "New Ukraine peace talks possible in January, Kremlin says",
-          "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss"
-        },
-        {
-          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+          "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
         },
         {
           "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Ukrainians hope for respite ahead of new year ceasefire",
-          "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
           "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Chinese engines are powering new wave of Russian drones, experts say",
+          "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+        },
+        {
+          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+          "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
         }
       ]
     },
@@ -129,8 +129,8 @@
       "score": 18,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Baltic Sea washes up drone debris on Estonian coast, possibly from Ukrainian drones",
@@ -141,16 +141,12 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 24,
+      "score": 13,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
       "score_change": -11,
       "headlines": [
-        {
-          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-          "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "title": "Putin přiznal, že střela zneškodněná nad Finskem pocházela z Ruska",
           "link": "https://ct24.ceskatelevize.cz/clanek/svet/putin-dle-afp-priznal-ze-strela-zneskodnena-nad-finskem-pochazela-z-ruska-380800"
@@ -163,8 +159,8 @@
       "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -8,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Mélenchon čelí kritice za návrh vyslat po úderu na Kubu námořnictvo do Karibiku",
@@ -282,8 +278,8 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -13,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -292,8 +288,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -11,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -358,16 +354,12 @@
     }
   ],
   "radiation": {
-    "score": 11,
+    "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
     "trend": "down",
-    "score_change": -6,
+    "score_change": -3,
     "headlines": [
-      {
-        "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-        "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss"
-      },
       {
         "title": "Obchvaty na Vysočině kvůli Dukovanům musí být hotové do pár let",
         "link": "https://ct24.ceskatelevize.cz/clanek/regiony/kraj-vysocina/obchvaty-na-vysocine-kvuli-dukovanum-musi-byt-hotove-do-par-let-380801"
