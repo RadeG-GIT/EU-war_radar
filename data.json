@@ -1,16 +1,21 @@
 {
-  "generated_at": "2027-01-01T12:19:48.126399+00:00",
+  "generated_at": "2027-01-01T22:00:20.989857+00:00",
   "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 3,
+      "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Problém Česka? Trochu rezignujeme na budoucnost a moc se unavujeme kulturními válkami, říká sociolog",
+          "link": "https://www.irozhlas.cz/zpravy-domov/daniel-prokop-krize-ekonomika-kulturni-valky_2701011801_tec"
+        }
+      ]
     },
     {
       "id": "ukraine",
@@ -22,14 +27,6 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Ukraine reports six civilians killed during new year truce with Russia",
-          "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss"
-        },
-        {
-          "title": "Putin hails war effort as Russians wish for peace",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss"
-        },
-        {
           "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
@@ -40,6 +37,14 @@
         {
           "title": "Chinese engines are powering new wave of Russian drones, experts say",
           "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+        },
+        {
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        },
+        {
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
         }
       ]
     },
@@ -49,8 +54,8 @@
       "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -19,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -86,17 +91,12 @@
     {
       "id": "bulgaria",
       "name": "Bulharsko",
-      "score": 14,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
-      "headlines": [
-        {
-          "title": "Ukraine, Türkiye, Romania and Bulgaria to hold meeting on Black Sea security",
-          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070323/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "croatia",
@@ -121,12 +121,17 @@
     {
       "id": "denmark",
       "name": "Dansko",
-      "score": 4,
+      "score": 7,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Zelenskyy expects Denmark to remain top donor of military aid to Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070385/"
+        }
+      ]
     },
     {
       "id": "estonia",
@@ -141,48 +146,45 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 10,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
-    },
-    {
-      "id": "france",
-      "name": "Francie",
-      "score": 11,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Veverku na ostrově Jersey srazilo auto. Dostalo se jí nadstandardní péče",
-          "link": "https://www.novinky.cz/clanek/koktejl-veverku-na-ostrove-jersey-srazilo-auto-dostalo-se-ji-nadstandardni-pece-40614419"
-        },
-        {
-          "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
-          "link": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843"
-        }
-      ]
-    },
-    {
-      "id": "germany",
-      "name": "Nemecko",
-      "score": 11,
+      "score": 13,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
       "score_change": 3,
       "headlines": [
         {
+          "title": "Finnish president assesses prospects of war in Ukraine ending soon",
+          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070366/"
+        }
+      ]
+    },
+    {
+      "id": "france",
+      "name": "Francie",
+      "score": 19,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "up",
+      "score_change": 8,
+      "headlines": [
+        {
+          "title": "French police investigate new year explosion that injured dozens",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "name": "Nemecko",
+      "score": 8,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -3,
+      "headlines": [
+        {
           "title": "Výbuch při novoroční vatře ve Francii zranil 23 lidí, Německo hlásí dva mrtvé",
           "link": "https://ct24.ceskatelevize.cz/clanek/svet/vybuch-pri-novorocni-vatre-ve-francii-zranil-23-lidi-nizozemsko-hlasi-mrtveho-380880"
-        },
-        {
-          "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
-          "link": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843"
         }
       ]
     },
@@ -199,15 +201,15 @@
     {
       "id": "hungary",
       "name": "Madarsko",
-      "score": 23,
+      "score": 7,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
+      "trend": "down",
+      "score_change": -16,
       "headlines": [
         {
-          "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-          "link": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+          "title": "Magyar v projevu avizoval tvrdou reakci na šíření nenávisti. Maďarskem otřásla vražda romské dívky",
+          "link": "https://www.irozhlas.cz/zpravy-svet/madarsko-novorocni-projev-magyar_2701012230_tec"
         }
       ]
     },
@@ -244,15 +246,15 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 21,
+      "score": 23,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "up",
-      "score_change": 6,
+      "score_change": 2,
       "headlines": [
         {
-          "title": "‚Union in Action, Action in Union.‘ Vedení Evropské unie přebírá Litva, prioritou bude rozpočet i obrana",
-          "link": "https://www.irozhlas.cz/zpravy-svet/vedeni-eu-prebira-litva-rada-eu-pristupova-jednani-ukrajina-bezpecnost_2701011219_tec"
+          "title": "Foreign minister sets out Ukraine's expectations for Lithuania's EU Council presidency",
+          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070369/"
         },
         {
           "title": "Litva přebírá vedení EU, prioritou bude obrana, bezpečnost a konkurenceschopnost",
@@ -273,37 +275,42 @@
     {
       "id": "malta",
       "name": "Malta",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
-          "link": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "netherlands",
       "name": "Nizozemsko",
-      "score": 3,
+      "score": 12,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 20,
+      "score": 23,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Poland sends Russia note of protest backed by photographic evidence after Russian drone crash",
+          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070371/"
+        }
+      ]
     },
     {
       "id": "portugal",
@@ -318,17 +325,12 @@
     {
       "id": "romania",
       "name": "Rumunsko",
-      "score": 24,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 9,
-      "headlines": [
-        {
-          "title": "Ukraine, Türkiye, Romania and Bulgaria to hold meeting on Black Sea security",
-          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070323/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -9,
+      "headlines": []
     },
     {
       "id": "slovakia",
@@ -336,8 +338,8 @@
       "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -377,23 +379,15 @@
     }
   ],
   "radiation": {
-    "score": 30,
-    "level": "mirne",
-    "color": "#C98A3B",
-    "trend": "up",
-    "score_change": 22,
+    "score": 24,
+    "level": "nizke",
+    "color": "#4C8C6B",
+    "trend": "down",
+    "score_change": -6,
     "headlines": [
       {
         "title": "Russian forces attack first responders during evacuation in Donetsk Oblast – State Emergency Service",
         "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070333/"
-      },
-      {
-        "title": "Russian attacks injure one person and damage infrastructure and homes in Zaporizhzhia Oblast",
-        "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070319/"
-      },
-      {
-        "title": "Jaderné elektrárny vyrobily méně elektřiny než předloni",
-        "link": "https://www.novinky.cz/clanek/ekonomika-jaderne-elektrarny-vyrobily-mene-elektriny-nez-predloni-40616343"
       }
     ]
   }
