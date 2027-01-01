@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-31T16:06:11.842523+00:00",
+  "generated_at": "2027-01-01T01:16:22.614316+00:00",
   "overall_score": 12,
   "hotspots": [
     {
       "id": "czechia",
       "name": "Ceska republika",
-      "score": 6,
+      "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
-      "headlines": [
-        {
-          "title": "KOMENTÁŘ: Rok 2026 přinesl v politice těžké zkoušky a posuny nálad - Lukáš Jelínek",
-          "link": "https://www.novinky.cz/clanek/komentare-komentar-rok-2026-prinesl-v-politice-tezke-zkousky-a-posuny-nalad-lukas-jelinek-40615956"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ukraine",
@@ -27,11 +22,11 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss"
+          "title": "2026 in review: Wars, elections and the year’s biggest stories",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss"
         },
         {
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
@@ -43,20 +38,25 @@
           "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
         },
         {
-          "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-          "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low"
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
         }
       ]
     },
     {
       "id": "balkans",
       "name": "Kosovo - Srbsko",
-      "score": 20,
-      "level": "nizke",
-      "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "score": 39,
+      "level": "mirne",
+      "color": "#C98A3B",
+      "trend": "up",
+      "score_change": 19,
+      "headlines": [
+        {
+          "title": "Death toll from blasts at Serbian explosives factory rises to 21",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070286/"
+        }
+      ]
     },
     {
       "id": "moldova",
@@ -134,8 +134,8 @@
       "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
@@ -144,19 +144,23 @@
       "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 8,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -3,
+      "trend": "up",
+      "score_change": 3,
       "headlines": [
+        {
+          "title": "‚Ne všechno se nám podařilo.‘ Francouzský prezident Macron pronesl poslední projev na závěr roku",
+          "link": "https://www.irozhlas.cz/zpravy-svet/macron-pronesl-posledni-projev-na-zaver-roku-mluvil-o-ukrajine-i-domaci-politice_2612312126_vsn"
+        },
         {
           "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
           "link": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843"
@@ -166,16 +170,12 @@
     {
       "id": "germany",
       "name": "Nemecko",
-      "score": 11,
+      "score": 8,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "down",
+      "score_change": -3,
       "headlines": [
-        {
-          "title": "Almost 70% of Germans do not believe war in Ukraine will end in 2027",
-          "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070182/"
-        },
         {
           "title": "Banky v Nizozemsku a Belgii omezují kvůli kyberhrozbám služby. Problémy má Francie, Německo i Malta",
           "link": "https://ct24.ceskatelevize.cz/clanek/svet/banky-v-nizozemsku-a-belgii-omezuji-kvuli-kyberhrozbam-sluzby-problemy-ma-francie-i-malta-380843"
@@ -195,16 +195,12 @@
     {
       "id": "hungary",
       "name": "Madarsko",
-      "score": 34,
-      "level": "mirne",
-      "color": "#C98A3B",
-      "trend": "up",
-      "score_change": 30,
+      "score": 23,
+      "level": "nizke",
+      "color": "#4C8C6B",
+      "trend": "down",
+      "score_change": -11,
       "headlines": [
-        {
-          "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-          "link": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss"
-        },
         {
           "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
           "link": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
@@ -319,12 +315,17 @@
     {
       "id": "slovakia",
       "name": "Slovensko",
-      "score": 5,
+      "score": 14,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 9,
+      "headlines": [
+        {
+          "title": "Slovakia hands over three electric-powered locomotives to Ukraine",
+          "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070266/"
+        }
+      ]
     },
     {
       "id": "slovenia",
@@ -342,8 +343,8 @@
       "score": 6,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "up",
-      "score_change": 3,
+      "trend": "same",
+      "score_change": 0,
       "headlines": [
         {
           "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
@@ -363,11 +364,16 @@
     }
   ],
   "radiation": {
-    "score": 5,
+    "score": 8,
     "level": "nizke",
     "color": "#4C8C6B",
-    "trend": "down",
-    "score_change": -3,
-    "headlines": []
+    "trend": "up",
+    "score_change": 3,
+    "headlines": [
+      {
+        "title": "Bomb disposal experts make safe 500kg Russian aerial bomb in Zaporizhzhia – photo, video",
+        "link": "https://www.pravda.com.ua/eng/news/2026/12/31/8070268/"
+      }
+    ]
   }
 }
