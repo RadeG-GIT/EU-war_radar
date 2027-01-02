@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T05:26:51.618940+00:00",
-  "overall_score": 12,
+  "generated_at": "2027-01-02T15:11:30.731160+00:00",
+  "overall_score": 11,
   "hotspots": [
     {
       "id": "czechia",
@@ -12,8 +12,8 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Problém Česka? Trochu rezignujeme na budoucnost a moc se unavujeme kulturními válkami, říká sociolog",
-          "link": "https://www.irozhlas.cz/zpravy-domov/daniel-prokop-krize-ekonomika-kulturni-valky_2701011801_tec"
+          "title": "Macinka: Česko dlouhodobě kritizuje íránský režim, ale vojenskou operaci považujeme za nepříznivý vývoj",
+          "link": "https://www.irozhlas.cz/zpravy-domov/macinka-cesko-dlouhodobe-kritizuje-iransky-rezim-ale-vojenskou-operaci_2701021332_cen"
         }
       ]
     },
@@ -27,8 +27,8 @@
       "score_change": 0,
       "headlines": [
         {
-          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-          "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -111,27 +111,27 @@
     {
       "id": "cyprus",
       "name": "Kypr",
-      "score": 8,
+      "score": 11,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": []
+      "trend": "up",
+      "score_change": 3,
+      "headlines": [
+        {
+          "title": "Kypr oznámil sestřelení dvou vzdušných cílů",
+          "link": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-iranske-rakety-mirily-i-na-kypr-pisi-media-40616423"
+        }
+      ]
     },
     {
       "id": "denmark",
       "name": "Dansko",
-      "score": 7,
+      "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Zelenskyy expects Denmark to remain top donor of military aid to Ukraine",
-          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070385/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "estonia",
@@ -146,32 +146,22 @@
     {
       "id": "finland",
       "name": "Finsko",
-      "score": 13,
+      "score": 10,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Finnish president assesses prospects of war in Ukraine ending soon",
-          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070366/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "france",
       "name": "Francie",
-      "score": 19,
+      "score": 5,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "French police investigate new year explosion that injured dozens",
-          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss"
-        }
-      ]
+      "trend": "down",
+      "score_change": -14,
+      "headlines": []
     },
     {
       "id": "germany",
@@ -201,17 +191,12 @@
     {
       "id": "hungary",
       "name": "Madarsko",
-      "score": 7,
+      "score": 4,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Magyar v projevu avizoval tvrdou reakci na šíření nenávisti. Maďarskem otřásla vražda romské dívky",
-          "link": "https://www.irozhlas.cz/zpravy-svet/madarsko-novorocni-projev-magyar_2701012230_tec"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "ireland",
@@ -246,17 +231,12 @@
     {
       "id": "lithuania",
       "name": "Litva",
-      "score": 20,
+      "score": 15,
       "level": "nizke",
       "color": "#4C8C6B",
       "trend": "down",
-      "score_change": -3,
-      "headlines": [
-        {
-          "title": "Foreign minister sets out Ukraine's expectations for Lithuania's EU Council presidency",
-          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070369/"
-        }
-      ]
+      "score_change": -5,
+      "headlines": []
     },
     {
       "id": "luxembourg",
@@ -284,24 +264,19 @@
       "score": 3,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "down",
-      "score_change": -9,
+      "trend": "same",
+      "score_change": 0,
       "headlines": []
     },
     {
       "id": "poland",
       "name": "Polsko",
-      "score": 23,
+      "score": 20,
       "level": "nizke",
       "color": "#4C8C6B",
-      "trend": "same",
-      "score_change": 0,
-      "headlines": [
-        {
-          "title": "Poland sends Russia note of protest backed by photographic evidence after Russian drone crash",
-          "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070371/"
-        }
-      ]
+      "trend": "down",
+      "score_change": -3,
+      "headlines": []
     },
     {
       "id": "portugal",
@@ -370,23 +345,15 @@
     }
   ],
   "radiation": {
-    "score": 54,
-    "level": "zvysene",
-    "color": "#C98A3B",
-    "trend": "up",
-    "score_change": 30,
+    "score": 8,
+    "level": "nizke",
+    "color": "#4C8C6B",
+    "trend": "down",
+    "score_change": -46,
     "headlines": [
       {
-        "title": "Russian forces attack first responders during evacuation in Donetsk Oblast – State Emergency Service",
-        "link": "https://www.pravda.com.ua/eng/news/2027/01/01/8070333/"
-      },
-      {
-        "title": "Izraelsko-americké útoky zasáhly v Íránu jaderné zařízení. K úniku radiace podle Teheránu nedošlo",
-        "link": "https://www.irozhlas.cz/zpravy-svet/izraelsko-americke-utoky-zasahly-v-iranu-jaderne-zarizeni-k-uniku-radiace-podle_2701020617_bva"
-      },
-      {
-        "title": "Údery zasáhly íránské podzemní jaderné zařízení Fordó",
-        "link": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-udery-zasahly-iranske-podzemni-jaderne-zarizeni-fordo-40616402"
+        "title": "Zaporizhzhia Nuclear Power Plant suffers another blackout",
+        "link": "https://www.pravda.com.ua/eng/news/2027/01/02/8070454/"
       }
     ]
   }
